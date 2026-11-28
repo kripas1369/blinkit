@@ -1,0 +1,106 @@
+{
+  "ndf_j174727": {
+    "name": "RX J1747.4+6626",
+    "z": 0.141965,
+    "order_sensitivity": {
+      "deg2": {
+        "r_max": 0.53,
+        "tau_cent_obs": 115.3,
+        "tau_rest": 100.9
+      },
+      "deg3": {
+        "r_max": 0.76,
+        "tau_cent_obs": 125.2,
+        "tau_rest": 109.6
+      },
+      "deg4": {
+        "r_max": 0.758,
+        "tau_cent_obs": 110.4,
+        "tau_rest": 96.7
+      }
+    },
+    "frrss_detrended_W1": {
+      "tau_cent_nom_obs": 125.2,
+      "tau_cent_med_obs": 119.3,
+      "err_lo_obs": 48.1,
+      "err_hi_obs": 39.9,
+      "r_max_nom": 0.76,
+      "p_positive_lag": 0.9583,
+      "n_valid": 959
+    }
+  },
+  "ndf_j175824": {
+    "name": "RX J17584+6531",
+    "z": 0.3261,
+    "order_sensitivity": {
+      "deg2": {
+        "r_max": 0.725,
+        "tau_cent_obs": 209.7,
+        "tau_rest": 158.2
+      },
+      "deg3": {
+        "r_max": 0.543,
+        "tau_cent_obs": 194.7,
+        "tau_rest": 146.8
+      },
+      "deg4": {
+        "r_max": 0.648,
+        "tau_cent_obs": 204.5,
+        "tau_rest": 154.2
+      }
+    },
+    "frrss_detrended_W1": {
+      "tau_cent_nom_obs": 194.7,
+      "tau_cent_med_obs": 195.0,
+      "err_lo_obs": 57.5,
+      "err_hi_obs": 49.6,
+      "r_max_nom": 0.543,
+      "p_positive_lag": 0.9912,
+      "n_valid": 911
+    }
+  },
+  "ndf_j180328": {
+    "name": "QSO B1803+6737",
+    "z": 0.134339,
+    "order_sensitivity": {
+      "deg2": {
+        "r_max": 0.267,
+        "tau_cent_obs": 895.3,
+        "tau_rest": 789.2
+      },
+      "deg3": {
+        "r_max": 0.446,
+        "tau_cent_obs": 369.4,
+        "tau_rest": 325.6
+      },
+      "deg4": {
+        "r_max": 0.394,
+        "tau_cent_obs": 350.3,
+        "tau_rest": 308.8
+      }
+    },
+    "frrss_detrended_W1": null
+  },
+  "ndf_j175445": {
+    "name": "2MASX J17544579+6623498",
+    "z": 0.0873,
+    "order_sensitivity": {
+      "deg2": {
+        "r_max": 0.532,
+        "tau_cent_obs": 30.6,
+        "tau_rest": 28.2
+      },
+      "deg3": {
+        "r_max": 0.583,
+        "tau_cent_obs": 35.3,
+        "tau_rest": 32.4
+      },
+      "deg4": {
+        "r_max": 0.63,
+        "tau_cent_obs": 35.3,
+        "tau_rest": 32.4
+      }
+    },
+    "frrss_detrended_W1": null
+  }
+}

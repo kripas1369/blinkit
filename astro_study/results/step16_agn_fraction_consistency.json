@@ -1,0 +1,72 @@
+{
+  "ndf_j174727": {
+    "log10_L5100_tot": 43.78,
+    "log10_L5100_var": 43.434,
+    "L_var_over_L_tot": 0.451,
+    "bands": {
+      "W1": {
+        "tau_rest_days": 105.6,
+        "tau_err_lo": 44.3,
+        "tau_err_hi": 35.1,
+        "pred_tot_days": 148.3,
+        "f_implied_median": 0.486,
+        "f_implied_16": 0.153,
+        "f_implied_84": 0.899,
+        "f_allowed_range": [
+          0.451,
+          1.0
+        ],
+        "fraction_of_MC_consistent_with_bracket": 0.534
+      },
+      "W2": {
+        "tau_rest_days": 135.6,
+        "tau_err_lo": 63.8,
+        "tau_err_hi": 52.0,
+        "pred_tot_days": 185.4,
+        "f_implied_median": 0.491,
+        "f_implied_16": 0.124,
+        "f_implied_84": 1.013,
+        "f_allowed_range": [
+          0.451,
+          1.0
+        ],
+        "fraction_of_MC_consistent_with_bracket": 0.533
+      }
+    }
+  },
+  "ndf_j175824": {
+    "log10_L5100_tot": 44.384,
+    "log10_L5100_var": 44.192,
+    "L_var_over_L_tot": 0.643,
+    "bands": {
+      "W1": {
+        "tau_rest_days": 143.5,
+        "tau_err_lo": 37.9,
+        "tau_err_hi": 37.0,
+        "pred_tot_days": 285.1,
+        "f_implied_median": 0.23,
+        "f_implied_16": 0.12,
+        "f_implied_84": 0.377,
+        "f_allowed_range": [
+          0.643,
+          1.0
+        ],
+        "fraction_of_MC_consistent_with_bracket": 0.01
+      },
+      "W2": {
+        "tau_rest_days": 181.7,
+        "tau_err_lo": 101.9,
+        "tau_err_hi": 101.4,
+        "pred_tot_days": 346.6,
+        "f_implied_median": 0.239,
+        "f_implied_16": 0.038,
+        "f_implied_84": 0.634,
+        "f_allowed_range": [
+          0.643,
+          1.0
+        ],
+        "fraction_of_MC_consistent_with_bracket": 0.157
+      }
+    }
+  }
+}

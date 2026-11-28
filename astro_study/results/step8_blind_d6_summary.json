@@ -1,0 +1,258 @@
+{
+  "NDF": {
+    "field": "NDF",
+    "elapsed_s": 927.6,
+    "n_catalog_extragal": 3780,
+    "n_cal_stars": 1166,
+    "n_detected_ge2_frames": 731,
+    "n_detected_both_2025_2026": 372,
+    "median_dW2_16yr_bright": -0.4533,
+    "mad_dW2_16yr_bright": 0.2427,
+    "median_dW2_intra_bright": -0.0124,
+    "mad_dW2_intra_bright": 0.1417,
+    "n_sec_candidates": 71,
+    "n_intra_candidates": 0,
+    "frames": [
+      {
+        "obs_id": "2025W17_4B_0277_4",
+        "epoch": "early",
+        "mjd": 60791.58,
+        "zp_frame": 0.0591,
+        "n_cal_stars": 380,
+        "n_gal_detected": 272
+      },
+      {
+        "obs_id": "2025W21_1B_0113_4",
+        "epoch": "early",
+        "mjd": 60814.54,
+        "zp_frame": 0.0616,
+        "n_cal_stars": 466,
+        "n_gal_detected": 340
+      },
+      {
+        "obs_id": "2025W24_1A_0370_1",
+        "epoch": "early",
+        "mjd": 60836.82,
+        "zp_frame": 0.0517,
+        "n_cal_stars": 435,
+        "n_gal_detected": 313
+      },
+      {
+        "obs_id": "2025W26_2A_0364_2",
+        "epoch": "early",
+        "mjd": 60854.22,
+        "zp_frame": 0.1181,
+        "n_cal_stars": 349,
+        "n_gal_detected": 252
+      },
+      {
+        "obs_id": "2025W29_1A_0659_1",
+        "epoch": "early",
+        "mjd": 60873.37,
+        "zp_frame": 0.0966,
+        "n_cal_stars": 430,
+        "n_gal_detected": 325
+      },
+      {
+        "obs_id": "2025W32_1A_0054_2",
+        "epoch": "early",
+        "mjd": 60891.24,
+        "zp_frame": 0.0727,
+        "n_cal_stars": 418,
+        "n_gal_detected": 318
+      },
+      {
+        "obs_id": "2025W34_1B_0368_3",
+        "epoch": "early",
+        "mjd": 60906.93,
+        "zp_frame": 0.1309,
+        "n_cal_stars": 348,
+        "n_gal_detected": 263
+      },
+      {
+        "obs_id": "2025W37_2A_0117_4",
+        "epoch": "early",
+        "mjd": 60929.96,
+        "zp_frame": 0.1387,
+        "n_cal_stars": 246,
+        "n_gal_detected": 161
+      },
+      {
+        "obs_id": "2026W21_1A_0507_1",
+        "epoch": "late",
+        "mjd": 61181.32,
+        "zp_frame": 0.0552,
+        "n_cal_stars": 429,
+        "n_gal_detected": 321
+      },
+      {
+        "obs_id": "2026W24_2B_0445_1",
+        "epoch": "late",
+        "mjd": 61204.94,
+        "zp_frame": 0.0978,
+        "n_cal_stars": 440,
+        "n_gal_detected": 371
+      },
+      {
+        "obs_id": "2026W27_2A_0370_2",
+        "epoch": "late",
+        "mjd": 61225.52,
+        "zp_frame": 0.106,
+        "n_cal_stars": 400,
+        "n_gal_detected": 321
+      },
+      {
+        "obs_id": "2026W30_2A_0307_4",
+        "epoch": "late",
+        "mjd": 61245.88,
+        "zp_frame": 0.0573,
+        "n_cal_stars": 417,
+        "n_gal_detected": 283
+      },
+      {
+        "obs_id": "2026W34_1A_0020_2",
+        "epoch": "late",
+        "mjd": 61269.1,
+        "zp_frame": 0.0822,
+        "n_cal_stars": 389,
+        "n_gal_detected": 315
+      },
+      {
+        "obs_id": "2026W36_2A_0321_1",
+        "epoch": "late",
+        "mjd": 61287.7,
+        "zp_frame": 0.1395,
+        "n_cal_stars": 302,
+        "n_gal_detected": 238
+      },
+      {
+        "obs_id": "2026W40_1A_0098_3",
+        "epoch": "late",
+        "mjd": 61311.45,
+        "zp_frame": 0.0814,
+        "n_cal_stars": 419,
+        "n_gal_detected": 354
+      },
+      {
+        "obs_id": "2026W42_2A_0736_4",
+        "epoch": "late",
+        "mjd": 61331.82,
+        "zp_frame": 0.1063,
+        "n_cal_stars": 425,
+        "n_gal_detected": 330
+      }
+    ]
+  },
+  "SDF": {
+    "field": "SDF",
+    "elapsed_s": 394.7,
+    "n_catalog_extragal": 2740,
+    "n_cal_stars": 833,
+    "n_detected_ge2_frames": 428,
+    "n_detected_both_2025_2026": 195,
+    "median_dW2_16yr_bright": -0.4092,
+    "mad_dW2_16yr_bright": 0.2402,
+    "median_dW2_intra_bright": 0.0148,
+    "mad_dW2_intra_bright": 0.147,
+    "n_sec_candidates": 35,
+    "n_intra_candidates": 0,
+    "frames": [
+      {
+        "obs_id": "2025W31_1A_0379_3",
+        "epoch": "early",
+        "mjd": 60885.98,
+        "zp_frame": 0.0542,
+        "n_cal_stars": 324,
+        "n_gal_detected": 265
+      },
+      {
+        "obs_id": "2025W32_2D_0094_3",
+        "epoch": "early",
+        "mjd": 60895.02,
+        "zp_frame": 0.1617,
+        "n_cal_stars": 213,
+        "n_gal_detected": 123
+      },
+      {
+        "obs_id": "2025W34_1B_0474_2",
+        "epoch": "early",
+        "mjd": 60907.51,
+        "zp_frame": 0.0622,
+        "n_cal_stars": 227,
+        "n_gal_detected": 188
+      },
+      {
+        "obs_id": "2025W35_1A_0586_2",
+        "epoch": "early",
+        "mjd": 60915.05,
+        "zp_frame": 0.1337,
+        "n_cal_stars": 232,
+        "n_gal_detected": 170
+      },
+      {
+        "obs_id": "2025W36_2B_0153_2",
+        "epoch": "early",
+        "mjd": 60923.27,
+        "zp_frame": 0.0667,
+        "n_cal_stars": 187,
+        "n_gal_detected": 165
+      },
+      {
+        "obs_id": "2025W37_2A_0123_4",
+        "epoch": "early",
+        "mjd": 60930.0,
+        "zp_frame": 0.135,
+        "n_cal_stars": 250,
+        "n_gal_detected": 183
+      },
+      {
+        "obs_id": "2026W31_1B_0648_4",
+        "epoch": "late",
+        "mjd": 61251.35,
+        "zp_frame": 0.0534,
+        "n_cal_stars": 179,
+        "n_gal_detected": 160
+      },
+      {
+        "obs_id": "2026W32_2A_0740_4",
+        "epoch": "late",
+        "mjd": 61261.87,
+        "zp_frame": 0.0586,
+        "n_cal_stars": 246,
+        "n_gal_detected": 194
+      },
+      {
+        "obs_id": "2026W35_2A_0004_4",
+        "epoch": "late",
+        "mjd": 61279.52,
+        "zp_frame": 0.0592,
+        "n_cal_stars": 312,
+        "n_gal_detected": 277
+      },
+      {
+        "obs_id": "2026W37_1A_0520_1",
+        "epoch": "late",
+        "mjd": 61292.88,
+        "zp_frame": 0.0821,
+        "n_cal_stars": 292,
+        "n_gal_detected": 240
+      },
+      {
+        "obs_id": "2026W40_1A_0182_3",
+        "epoch": "late",
+        "mjd": 61311.82,
+        "zp_frame": 0.0482,
+        "n_cal_stars": 277,
+        "n_gal_detected": 245
+      },
+      {
+        "obs_id": "2026W42_2A_0701_4",
+        "epoch": "late",
+        "mjd": 61331.65,
+        "zp_frame": 0.0875,
+        "n_cal_stars": 294,
+        "n_gal_detected": 265
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "elapsed_s": 556.8,
+  "n_catalog_sdf_extragal": 2740,
+  "n_scanned_ge2_pairs": 2649,
+  "n_detected_snr5_ge2_pairs": 2595,
+  "field_median_dm_mag": -0.0032,
+  "field_mad_dm_mag": 0.0948,
+  "n_transients_found": 2,
+  "pairs": [
+    {
+      "mjd_2025": 60791.68,
+      "mjd_2026": 61156.99,
+      "scale_26_over_25": 1.00417,
+      "n_cal_stars": 537,
+      "star_mad_mag": 0.0304,
+      "n_paired_galaxies": 1684
+    },
+    {
+      "mjd_2025": 60806.69,
+      "mjd_2026": 61171.92,
+      "scale_26_over_25": 0.9975,
+      "n_cal_stars": 504,
+      "star_mad_mag": 0.0253,
+      "n_paired_galaxies": 1661
+    },
+    {
+      "mjd_2025": 60825.99,
+      "mjd_2026": 61191.27,
+      "scale_26_over_25": 0.99681,
+      "n_cal_stars": 591,
+      "star_mad_mag": 0.0256,
+      "n_paired_galaxies": 1964
+    },
+    {
+      "mjd_2025": 60837.2,
+      "mjd_2026": 61202.46,
+      "scale_26_over_25": 1.00296,
+      "n_cal_stars": 529,
+      "star_mad_mag": 0.037,
+      "n_paired_galaxies": 1798
+    },
+    {
+      "mjd_2025": 60861.72,
+      "mjd_2026": 61227.11,
+      "scale_26_over_25": 1.00177,
+      "n_cal_stars": 569,
+      "star_mad_mag": 0.0337,
+      "n_paired_galaxies": 1805
+    },
+    {
+      "mjd_2025": 60870.42,
+      "mjd_2026": 61235.73,
+      "scale_26_over_25": 1.00216,
+      "n_cal_stars": 349,
+      "star_mad_mag": 0.0368,
+      "n_paired_galaxies": 1164
+    }
+  ],
+  "transients": [
+    {
+      "designation": "J052025.95-600648.7",
+      "ra": 80.108132,
+      "dec": -60.113551,
+      "w1": 15.97,
+      "ew1": 0.04,
+      "w2": 15.412,
+      "ew2": 0.065,
+      "w1w2": 0.558,
+      "ext": 0,
+      "var_flg": "1nnn",
+      "gmag": null,
+      "n_pairs": 3,
+      "f25_ujy": 915.6,
+      "f26_ujy": 642.2,
+      "df_ujy": -274.2,
+      "edf_ujy": 34.3,
+      "snr_var": -8.0,
+      "dm_mag_26_minus_25": 0.385,
+      "same_sign_frac": 1.0,
+      "pair_dfs": [
+        -321.7,
+        -214.0,
+        -293.3
+      ]
+    },
+    {
+      "designation": "J050843.41-601438.6",
+      "ra": 77.180911,
+      "dec": -60.244067,
+      "w1": 15.743,
+      "ew1": 0.032,
+      "w2": 15.71,
+      "ew2": 0.063,
+      "w1w2": 0.033,
+      "ext": 0,
+      "var_flg": "0nnn",
+      "gmag": null,
+      "n_pairs": 4,
+      "f25_ujy": 330.2,
+      "f26_ujy": 217.8,
+      "df_ujy": -110.6,
+      "edf_ujy": 27.4,
+      "snr_var": -4.04,
+      "dm_mag_26_minus_25": 0.4518,
+      "same_sign_frac": 1.0,
+      "pair_dfs": [
+        -106.2,
+        -43.3,
+        -172.4,
+        -131.4
+      ]
+    }
+  ]
+}

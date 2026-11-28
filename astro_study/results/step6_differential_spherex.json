@@ -1,0 +1,1092 @@
+{
+  "differential": {
+    "ndf_j174727": {
+      "slug": "ndf_j174727",
+      "label": "RX J1747.4+6626",
+      "ra": 266.863219,
+      "dec": 66.439921,
+      "elapsed_s": 21.5,
+      "ref_stars": [
+        {
+          "designation": "J174718.84+662014.2",
+          "ra": 266.8285275,
+          "dec": 66.3373045,
+          "sep_arcmin": 6.21,
+          "w1mpro": 11.931,
+          "w2mpro": 11.989
+        },
+        {
+          "designation": "J174759.01+663201.9",
+          "ra": 266.9958793,
+          "dec": 66.5338755,
+          "sep_arcmin": 6.47,
+          "w1mpro": 11.996,
+          "w2mpro": 12.04
+        },
+        {
+          "designation": "J174721.36+661627.4",
+          "ra": 266.8390115,
+          "dec": 66.2742949,
+          "sep_arcmin": 9.95,
+          "w1mpro": 11.749,
+          "w2mpro": 11.813
+        },
+        {
+          "designation": "J174830.14+661813.0",
+          "ra": 267.1255839,
+          "dec": 66.3036278,
+          "sep_arcmin": 10.32,
+          "w1mpro": 11.858,
+          "w2mpro": 11.868
+        },
+        {
+          "designation": "J174708.96+662032.5",
+          "ra": 266.7873648,
+          "dec": 66.3423669,
+          "sep_arcmin": 6.13,
+          "w1mpro": 12.197,
+          "w2mpro": 12.244
+        }
+      ],
+      "bands": {
+        "D4_W1": {
+          "ref_star_rms": {
+            "ref0": 0.0396,
+            "ref1": 0.0415,
+            "ref2": 0.2798,
+            "ref3": 0.0354,
+            "ref4": 0.0303
+          },
+          "n_matched_exposures": 42,
+          "epochs": [
+            {
+              "mjd": 60850.07,
+              "year": 2025.477,
+              "n_exp": 7,
+              "m_raw": 14.1444,
+              "dzp_stars": -0.0004,
+              "m_diff": 14.1437,
+              "e_diff": 0.022
+            },
+            {
+              "mjd": 60905.89,
+              "year": 2025.63,
+              "n_exp": 6,
+              "m_raw": 14.21,
+              "dzp_stars": -0.0049,
+              "m_diff": 14.2248,
+              "e_diff": 0.0259
+            },
+            {
+              "mjd": 61014.74,
+              "year": 2025.928,
+              "n_exp": 5,
+              "m_raw": 14.2161,
+              "dzp_stars": 0.008,
+              "m_diff": 14.2018,
+              "e_diff": 0.029
+            },
+            {
+              "mjd": 61073.08,
+              "year": 2026.088,
+              "n_exp": 5,
+              "m_raw": 14.2395,
+              "dzp_stars": 0.0039,
+              "m_diff": 14.2128,
+              "e_diff": 0.0284
+            },
+            {
+              "mjd": 61200.52,
+              "year": 2026.437,
+              "n_exp": 6,
+              "m_raw": 14.0221,
+              "dzp_stars": 0.0075,
+              "m_diff": 14.0038,
+              "e_diff": 0.0253
+            },
+            {
+              "mjd": 61262.36,
+              "year": 2026.606,
+              "n_exp": 7,
+              "m_raw": 13.8852,
+              "dzp_stars": -0.0217,
+              "m_diff": 13.9028,
+              "e_diff": 0.0185
+            },
+            {
+              "mjd": 61323.6,
+              "year": 2026.774,
+              "n_exp": 6,
+              "m_raw": 13.8221,
+              "dzp_stars": -0.0126,
+              "m_diff": 13.8223,
+              "e_diff": 0.0349
+            }
+          ],
+          "summary": {
+            "m_diff_early_2025": 14.1837,
+            "e_early": 0.0145,
+            "m_diff_late_2026": 13.9755,
+            "e_late": 0.0124,
+            "delta_late_minus_early_diff": -0.2082,
+            "sigma_late_minus_early_diff": -10.92,
+            "delta_last_minus_first_diff": -0.3214,
+            "sigma_last_minus_first_diff": -7.79,
+            "star_ensemble_drift_2026_minus_2025": -0.0066,
+            "star_ensemble_epoch_rms": 0.0102
+          }
+        },
+        "D6_W2": {
+          "ref_star_rms": {
+            "ref0": 0.0609,
+            "ref1": 0.0703,
+            "ref2": 0.0615,
+            "ref3": 0.0704,
+            "ref4": 0.1064
+          },
+          "n_matched_exposures": 35,
+          "epochs": [
+            {
+              "mjd": 60823.42,
+              "year": 2025.404,
+              "n_exp": 8,
+              "m_raw": 13.2323,
+              "dzp_stars": -0.0238,
+              "m_diff": 13.2011,
+              "e_diff": 0.0732
+            },
+            {
+              "mjd": 61020.83,
+              "year": 2025.945,
+              "n_exp": 6,
+              "m_raw": 13.2161,
+              "dzp_stars": -0.0134,
+              "m_diff": 13.2299,
+              "e_diff": 0.0742
+            },
+            {
+              "mjd": 61100.46,
+              "year": 2026.163,
+              "n_exp": 5,
+              "m_raw": 13.4489,
+              "dzp_stars": -0.0368,
+              "m_diff": 13.4127,
+              "e_diff": 0.0981
+            },
+            {
+              "mjd": 61184.67,
+              "year": 2026.393,
+              "n_exp": 7,
+              "m_raw": 13.165,
+              "dzp_stars": 0.0,
+              "m_diff": 13.0965,
+              "e_diff": 0.0628
+            },
+            {
+              "mjd": 61240.64,
+              "year": 2026.547,
+              "n_exp": 5,
+              "m_raw": 13.0811,
+              "dzp_stars": 0.0169,
+              "m_diff": 13.0638,
+              "e_diff": 0.0786
+            }
+          ],
+          "summary": {
+            "m_diff_early_2025": 13.2153,
+            "e_early": 0.0521,
+            "m_diff_late_2026": 13.1496,
+            "e_late": 0.0439,
+            "delta_late_minus_early_diff": -0.0657,
+            "sigma_late_minus_early_diff": -0.96,
+            "delta_last_minus_first_diff": -0.1373,
+            "sigma_last_minus_first_diff": -1.28,
+            "star_ensemble_drift_2026_minus_2025": 0.012,
+            "star_ensemble_epoch_rms": 0.0186
+          }
+        }
+      }
+    },
+    "ndf_j175824": {
+      "slug": "ndf_j175824",
+      "label": "RX J17584+6531",
+      "ra": 269.601009,
+      "dec": 65.518756,
+      "elapsed_s": 22.4,
+      "ref_stars": [
+        {
+          "designation": "J175817.86+652924.2",
+          "ra": 269.5744501,
+          "dec": 65.4900574,
+          "sep_arcmin": 1.84,
+          "w1mpro": 11.709,
+          "w2mpro": 11.758
+        },
+        {
+          "designation": "J175922.25+653204.7",
+          "ra": 269.8427424,
+          "dec": 65.534657,
+          "sep_arcmin": 6.09,
+          "w1mpro": 11.789,
+          "w2mpro": 11.803
+        },
+        {
+          "designation": "J175907.81+653325.3",
+          "ra": 269.7825574,
+          "dec": 65.55703,
+          "sep_arcmin": 5.06,
+          "w1mpro": 11.653,
+          "w2mpro": 11.725
+        },
+        {
+          "designation": "J175740.92+653016.5",
+          "ra": 269.4205259,
+          "dec": 65.5045843,
+          "sep_arcmin": 4.57,
+          "w1mpro": 11.507,
+          "w2mpro": 11.553
+        },
+        {
+          "designation": "J175924.26+652834.4",
+          "ra": 269.8511029,
+          "dec": 65.4762263,
+          "sep_arcmin": 6.72,
+          "w1mpro": 11.639,
+          "w2mpro": 11.704
+        }
+      ],
+      "bands": {
+        "D4_W1": {
+          "ref_star_rms": {
+            "ref0": 0.0291,
+            "ref1": 0.0254,
+            "ref2": 0.0229,
+            "ref3": 0.0361,
+            "ref4": 0.0281
+          },
+          "n_matched_exposures": 40,
+          "epochs": [
+            {
+              "mjd": 60820.12,
+              "year": 2025.395,
+              "n_exp": 2,
+              "m_raw": 14.51,
+              "dzp_stars": -0.0023,
+              "m_diff": 14.5073,
+              "e_diff": 0.056
+            },
+            {
+              "mjd": 60921.02,
+              "year": 2025.672,
+              "n_exp": 7,
+              "m_raw": 14.5636,
+              "dzp_stars": 0.0072,
+              "m_diff": 14.5615,
+              "e_diff": 0.0301
+            },
+            {
+              "mjd": 61009.26,
+              "year": 2025.913,
+              "n_exp": 6,
+              "m_raw": 14.6534,
+              "dzp_stars": -0.0052,
+              "m_diff": 14.6313,
+              "e_diff": 0.0427
+            },
+            {
+              "mjd": 61076.83,
+              "year": 2026.098,
+              "n_exp": 7,
+              "m_raw": 14.6859,
+              "dzp_stars": -0.003,
+              "m_diff": 14.6765,
+              "e_diff": 0.0357
+            },
+            {
+              "mjd": 61188.69,
+              "year": 2026.404,
+              "n_exp": 5,
+              "m_raw": 14.73,
+              "dzp_stars": -0.0083,
+              "m_diff": 14.6876,
+              "e_diff": 0.0552
+            },
+            {
+              "mjd": 61265.84,
+              "year": 2026.616,
+              "n_exp": 6,
+              "m_raw": 14.6899,
+              "dzp_stars": 0.0003,
+              "m_diff": 14.6663,
+              "e_diff": 0.0356
+            },
+            {
+              "mjd": 61322.99,
+              "year": 2026.772,
+              "n_exp": 7,
+              "m_raw": 14.6562,
+              "dzp_stars": 0.013,
+              "m_diff": 14.6689,
+              "e_diff": 0.0348
+            }
+          ],
+          "summary": {
+            "m_diff_early_2025": 14.5722,
+            "e_early": 0.0225,
+            "m_diff_late_2026": 14.6726,
+            "e_late": 0.0191,
+            "delta_late_minus_early_diff": 0.1004,
+            "sigma_late_minus_early_diff": 3.4,
+            "delta_last_minus_first_diff": 0.1616,
+            "sigma_last_minus_first_diff": 2.45,
+            "star_ensemble_drift_2026_minus_2025": 0.0006,
+            "star_ensemble_epoch_rms": 0.0069
+          }
+        },
+        "D6_W2": {
+          "ref_star_rms": {
+            "ref0": 0.0529,
+            "ref1": 0.0619,
+            "ref2": 0.0609,
+            "ref3": 0.0509,
+            "ref4": 0.0496
+          },
+          "n_matched_exposures": 39,
+          "epochs": [
+            {
+              "mjd": 60835.72,
+              "year": 2025.438,
+              "n_exp": 5,
+              "m_raw": 13.4052,
+              "dzp_stars": -0.0098,
+              "m_diff": 13.2933,
+              "e_diff": 0.0829
+            },
+            {
+              "mjd": 60894.59,
+              "year": 2025.599,
+              "n_exp": 3,
+              "m_raw": 13.7405,
+              "dzp_stars": -0.0232,
+              "m_diff": 13.6912,
+              "e_diff": 0.1449
+            },
+            {
+              "mjd": 60971.41,
+              "year": 2025.809,
+              "n_exp": 6,
+              "m_raw": 13.6745,
+              "dzp_stars": 0.0192,
+              "m_diff": 13.5798,
+              "e_diff": 0.1049
+            },
+            {
+              "mjd": 61081.01,
+              "year": 2026.11,
+              "n_exp": 5,
+              "m_raw": 13.4302,
+              "dzp_stars": 0.002,
+              "m_diff": 13.4629,
+              "e_diff": 0.1041
+            },
+            {
+              "mjd": 61193.19,
+              "year": 2026.417,
+              "n_exp": 6,
+              "m_raw": 13.5091,
+              "dzp_stars": -0.0027,
+              "m_diff": 13.5319,
+              "e_diff": 0.0931
+            },
+            {
+              "mjd": 61261.37,
+              "year": 2026.603,
+              "n_exp": 4,
+              "m_raw": 13.795,
+              "dzp_stars": 0.0154,
+              "m_diff": 13.7352,
+              "e_diff": 0.136
+            },
+            {
+              "mjd": 61322.43,
+              "year": 2026.771,
+              "n_exp": 5,
+              "m_raw": 13.453,
+              "dzp_stars": -0.0185,
+              "m_diff": 13.5225,
+              "e_diff": 0.0988
+            }
+          ],
+          "summary": {
+            "m_diff_early_2025": 13.4517,
+            "e_early": 0.0593,
+            "m_diff_late_2026": 13.542,
+            "e_late": 0.0524,
+            "delta_late_minus_early_diff": 0.0903,
+            "sigma_late_minus_early_diff": 1.14,
+            "delta_last_minus_first_diff": 0.2292,
+            "sigma_last_minus_first_diff": 1.78,
+            "star_ensemble_drift_2026_minus_2025": 0.0037,
+            "star_ensemble_epoch_rms": 0.0149
+          }
+        }
+      }
+    },
+    "ndf_j175905": {
+      "slug": "ndf_j175905",
+      "label": "WISEA J1759+6520*",
+      "ra": 269.771443,
+      "dec": 65.349219,
+      "elapsed_s": 24.9,
+      "ref_stars": [
+        {
+          "designation": "J175924.26+652834.4",
+          "ra": 269.8511029,
+          "dec": 65.4762263,
+          "sep_arcmin": 7.88,
+          "w1mpro": 11.639,
+          "w2mpro": 11.704
+        },
+        {
+          "designation": "J175908.23+652401.5",
+          "ra": 269.7843239,
+          "dec": 65.400425,
+          "sep_arcmin": 3.09,
+          "w1mpro": 12.366,
+          "w2mpro": 12.388
+        },
+        {
+          "designation": "J180028.32+652134.4",
+          "ra": 270.1180332,
+          "dec": 65.3595756,
+          "sep_arcmin": 8.7,
+          "w1mpro": 11.66,
+          "w2mpro": 11.711
+        },
+        {
+          "designation": "J175947.91+652532.2",
+          "ra": 269.9496369,
+          "dec": 65.4256283,
+          "sep_arcmin": 6.4,
+          "w1mpro": 11.461,
+          "w2mpro": 11.505
+        },
+        {
+          "designation": "J180023.01+652406.1",
+          "ra": 270.0959158,
+          "dec": 65.4017092,
+          "sep_arcmin": 8.71,
+          "w1mpro": 11.971,
+          "w2mpro": 12.002
+        }
+      ],
+      "bands": {
+        "D4_W1": {
+          "ref_star_rms": {
+            "ref0": 0.028,
+            "ref1": 0.0303,
+            "ref2": 0.044,
+            "ref3": 0.0268,
+            "ref4": 0.0297
+          },
+          "n_matched_exposures": 39,
+          "epochs": [
+            {
+              "mjd": 60818.59,
+              "year": 2025.391,
+              "n_exp": 5,
+              "m_raw": 13.4413,
+              "dzp_stars": -0.0137,
+              "m_diff": 13.447,
+              "e_diff": 0.0168
+            },
+            {
+              "mjd": 60930.54,
+              "year": 2025.698,
+              "n_exp": 6,
+              "m_raw": 13.4787,
+              "dzp_stars": 0.0078,
+              "m_diff": 13.432,
+              "e_diff": 0.0395
+            },
+            {
+              "mjd": 61007.69,
+              "year": 2025.909,
+              "n_exp": 4,
+              "m_raw": 13.4575,
+              "dzp_stars": 0.0084,
+              "m_diff": 13.4649,
+              "e_diff": 0.0215
+            },
+            {
+              "mjd": 61085.57,
+              "year": 2026.122,
+              "n_exp": 7,
+              "m_raw": 13.4951,
+              "dzp_stars": -0.018,
+              "m_diff": 13.5142,
+              "e_diff": 0.0288
+            },
+            {
+              "mjd": 61182.49,
+              "year": 2026.387,
+              "n_exp": 5,
+              "m_raw": 13.4518,
+              "dzp_stars": -0.0238,
+              "m_diff": 13.4727,
+              "e_diff": 0.0192
+            },
+            {
+              "mjd": 61283.9,
+              "year": 2026.665,
+              "n_exp": 7,
+              "m_raw": 13.5045,
+              "dzp_stars": 0.013,
+              "m_diff": 13.4591,
+              "e_diff": 0.0454
+            },
+            {
+              "mjd": 61323.14,
+              "year": 2026.772,
+              "n_exp": 5,
+              "m_raw": 13.562,
+              "dzp_stars": 0.0158,
+              "m_diff": 13.5523,
+              "e_diff": 0.0506
+            }
+          ],
+          "summary": {
+            "m_diff_early_2025": 13.4516,
+            "e_early": 0.0126,
+            "m_diff_late_2026": 13.4882,
+            "e_late": 0.0144,
+            "delta_late_minus_early_diff": 0.0367,
+            "sigma_late_minus_early_diff": 1.92,
+            "delta_last_minus_first_diff": 0.1053,
+            "sigma_last_minus_first_diff": 1.98,
+            "star_ensemble_drift_2026_minus_2025": -0.0041,
+            "star_ensemble_epoch_rms": 0.0152
+          }
+        },
+        "D6_W2": {
+          "ref_star_rms": {
+            "ref0": 0.0575,
+            "ref1": 0.1065,
+            "ref2": 0.0668,
+            "ref3": 0.061,
+            "ref4": 0.0735
+          },
+          "n_matched_exposures": 44,
+          "epochs": [
+            {
+              "mjd": 60830.35,
+              "year": 2025.423,
+              "n_exp": 4,
+              "m_raw": 12.4565,
+              "dzp_stars": -0.0182,
+              "m_diff": 12.4161,
+              "e_diff": 0.0498
+            },
+            {
+              "mjd": 60922.33,
+              "year": 2025.675,
+              "n_exp": 5,
+              "m_raw": 12.4677,
+              "dzp_stars": 0.0126,
+              "m_diff": 12.4604,
+              "e_diff": 0.047
+            },
+            {
+              "mjd": 60965.39,
+              "year": 2025.793,
+              "n_exp": 7,
+              "m_raw": 12.5742,
+              "dzp_stars": -0.009,
+              "m_diff": 12.537,
+              "e_diff": 0.0671
+            },
+            {
+              "mjd": 61082.98,
+              "year": 2026.115,
+              "n_exp": 6,
+              "m_raw": 12.6266,
+              "dzp_stars": 0.0217,
+              "m_diff": 12.5684,
+              "e_diff": 0.0532
+            },
+            {
+              "mjd": 61194.51,
+              "year": 2026.42,
+              "n_exp": 8,
+              "m_raw": 12.6052,
+              "dzp_stars": 0.0158,
+              "m_diff": 12.5918,
+              "e_diff": 0.0537
+            },
+            {
+              "mjd": 61258.48,
+              "year": 2026.595,
+              "n_exp": 6,
+              "m_raw": 12.5998,
+              "dzp_stars": -0.0089,
+              "m_diff": 12.5974,
+              "e_diff": 0.0524
+            },
+            {
+              "mjd": 61322.83,
+              "year": 2026.772,
+              "n_exp": 6,
+              "m_raw": 12.6607,
+              "dzp_stars": -0.0194,
+              "m_diff": 12.6279,
+              "e_diff": 0.0512
+            }
+          ],
+          "summary": {
+            "m_diff_early_2025": 12.4596,
+            "e_early": 0.0305,
+            "m_diff_late_2026": 12.597,
+            "e_late": 0.0263,
+            "delta_late_minus_early_diff": 0.1374,
+            "sigma_late_minus_early_diff": 3.41,
+            "delta_last_minus_first_diff": 0.2118,
+            "sigma_last_minus_first_diff": 2.97,
+            "star_ensemble_drift_2026_minus_2025": 0.0072,
+            "star_ensemble_epoch_rms": 0.0158
+          }
+        }
+      }
+    },
+    "sdf_j051659": {
+      "slug": "sdf_j051659",
+      "label": "WISEA J0516-6041*",
+      "ra": 79.24742,
+      "dec": -60.699346,
+      "elapsed_s": 21.3,
+      "ref_stars": [
+        {
+          "designation": "J051601.95-604454.3",
+          "ra": 79.0081259,
+          "dec": -60.7484281,
+          "sep_arcmin": 7.62,
+          "w1mpro": 11.821,
+          "w2mpro": 11.874
+        },
+        {
+          "designation": "J051702.53-603929.2",
+          "ra": 79.2605825,
+          "dec": -60.6581215,
+          "sep_arcmin": 2.5,
+          "w1mpro": 12.251,
+          "w2mpro": 12.272
+        },
+        {
+          "designation": "J051648.97-604704.0",
+          "ra": 79.2040728,
+          "dec": -60.7844447,
+          "sep_arcmin": 5.26,
+          "w1mpro": 12.041,
+          "w2mpro": 12.112
+        },
+        {
+          "designation": "J051750.97-603929.5",
+          "ra": 79.4623949,
+          "dec": -60.6582208,
+          "sep_arcmin": 6.78,
+          "w1mpro": 12.081,
+          "w2mpro": 12.126
+        },
+        {
+          "designation": "J051748.72-603517.8",
+          "ra": 79.4530087,
+          "dec": -60.588283,
+          "sep_arcmin": 8.99,
+          "w1mpro": 11.684,
+          "w2mpro": 11.715
+        }
+      ],
+      "bands": {
+        "D4_W1": {
+          "ref_star_rms": {
+            "ref0": 0.0307,
+            "ref1": 0.0296,
+            "ref2": 0.0802,
+            "ref3": 0.0338,
+            "ref4": 0.038
+          },
+          "n_matched_exposures": 35,
+          "epochs": [
+            {
+              "mjd": 60846.26,
+              "year": 2025.467,
+              "n_exp": 7,
+              "m_raw": 14.2602,
+              "dzp_stars": 0.0001,
+              "m_diff": 14.2344,
+              "e_diff": 0.0365
+            },
+            {
+              "mjd": 60879.94,
+              "year": 2025.559,
+              "n_exp": 3,
+              "m_raw": 14.2341,
+              "dzp_stars": 0.0014,
+              "m_diff": 14.2225,
+              "e_diff": 0.0384
+            },
+            {
+              "mjd": 60979.12,
+              "year": 2025.831,
+              "n_exp": 4,
+              "m_raw": 14.2405,
+              "dzp_stars": -0.015,
+              "m_diff": 14.2455,
+              "e_diff": 0.0326
+            },
+            {
+              "mjd": 61116.62,
+              "year": 2026.207,
+              "n_exp": 6,
+              "m_raw": 14.2234,
+              "dzp_stars": 0.0092,
+              "m_diff": 14.2169,
+              "e_diff": 0.0301
+            },
+            {
+              "mjd": 61193.46,
+              "year": 2026.417,
+              "n_exp": 6,
+              "m_raw": 14.169,
+              "dzp_stars": -0.0072,
+              "m_diff": 14.1625,
+              "e_diff": 0.026
+            },
+            {
+              "mjd": 61264.94,
+              "year": 2026.613,
+              "n_exp": 4,
+              "m_raw": 14.2107,
+              "dzp_stars": -0.0053,
+              "m_diff": 14.2089,
+              "e_diff": 0.0345
+            },
+            {
+              "mjd": 61321.94,
+              "year": 2026.769,
+              "n_exp": 5,
+              "m_raw": 14.2251,
+              "dzp_stars": -0.0029,
+              "m_diff": 14.1833,
+              "e_diff": 0.0284
+            }
+          ],
+          "summary": {
+            "m_diff_early_2025": 14.2354,
+            "e_early": 0.0205,
+            "m_diff_late_2026": 14.1893,
+            "e_late": 0.0146,
+            "delta_late_minus_early_diff": -0.0461,
+            "sigma_late_minus_early_diff": -1.83,
+            "delta_last_minus_first_diff": -0.0511,
+            "sigma_last_minus_first_diff": -1.1,
+            "star_ensemble_drift_2026_minus_2025": 0.0029,
+            "star_ensemble_epoch_rms": 0.007
+          }
+        },
+        "D6_W2": {
+          "ref_star_rms": {
+            "ref0": 0.0821,
+            "ref1": 0.14,
+            "ref2": 0.1216,
+            "ref3": 0.0945,
+            "ref4": 0.071
+          },
+          "n_matched_exposures": 23,
+          "epochs": [
+            {
+              "mjd": 60926.99,
+              "year": 2025.688,
+              "n_exp": 4,
+              "m_raw": 13.7447,
+              "dzp_stars": -0.0168,
+              "m_diff": 13.7292,
+              "e_diff": 0.1346
+            },
+            {
+              "mjd": 61022.39,
+              "year": 2025.949,
+              "n_exp": 2,
+              "m_raw": 13.6893,
+              "dzp_stars": 0.0156,
+              "m_diff": 13.6317,
+              "e_diff": 0.1943
+            },
+            {
+              "mjd": 61063.43,
+              "year": 2026.061,
+              "n_exp": 4,
+              "m_raw": 13.5025,
+              "dzp_stars": -0.0035,
+              "m_diff": 13.4799,
+              "e_diff": 0.1147
+            },
+            {
+              "mjd": 61270.15,
+              "year": 2026.627,
+              "n_exp": 6,
+              "m_raw": 13.464,
+              "dzp_stars": -0.0003,
+              "m_diff": 13.4545,
+              "e_diff": 0.0906
+            },
+            {
+              "mjd": 61321.09,
+              "year": 2026.767,
+              "n_exp": 5,
+              "m_raw": 13.4358,
+              "dzp_stars": 0.0553,
+              "m_diff": 13.3956,
+              "e_diff": 0.0988
+            }
+          ],
+          "summary": {
+            "m_diff_early_2025": 13.6976,
+            "e_early": 0.1106,
+            "m_diff_late_2026": 13.4408,
+            "e_late": 0.0577,
+            "delta_late_minus_early_diff": -0.2567,
+            "sigma_late_minus_early_diff": -2.06,
+            "delta_last_minus_first_diff": -0.3336,
+            "sigma_last_minus_first_diff": -2.0,
+            "star_ensemble_drift_2026_minus_2025": 0.0178,
+            "star_ensemble_epoch_rms": 0.0249
+          }
+        }
+      }
+    }
+  },
+  "variable_difference_sed": {
+    "ndf_j174727": {
+      "label": "RX J1747.4+6626",
+      "z": 0.141965,
+      "bins": [
+        {
+          "detector": 1,
+          "wl_um": 0.802,
+          "df_ujy": 14.22,
+          "err_ujy": 26.58,
+          "snr": 0.53,
+          "n_ch": 5
+        },
+        {
+          "detector": 1,
+          "wl_um": 0.922,
+          "df_ujy": 28.21,
+          "err_ujy": 30.33,
+          "snr": 0.93,
+          "n_ch": 4
+        },
+        {
+          "detector": 2,
+          "wl_um": 1.239,
+          "df_ujy": 60.43,
+          "err_ujy": 18.15,
+          "snr": 3.33,
+          "n_ch": 5
+        },
+        {
+          "detector": 2,
+          "wl_um": 1.501,
+          "df_ujy": 82.25,
+          "err_ujy": 22.7,
+          "snr": 3.62,
+          "n_ch": 4
+        },
+        {
+          "detector": 3,
+          "wl_um": 1.77,
+          "df_ujy": 87.66,
+          "err_ujy": 28.49,
+          "snr": 3.08,
+          "n_ch": 5
+        },
+        {
+          "detector": 3,
+          "wl_um": 2.164,
+          "df_ujy": 129.79,
+          "err_ujy": 17.95,
+          "snr": 7.23,
+          "n_ch": 8
+        },
+        {
+          "detector": 4,
+          "wl_um": 2.66,
+          "df_ujy": 113.57,
+          "err_ujy": 23.93,
+          "snr": 4.75,
+          "n_ch": 5
+        },
+        {
+          "detector": 4,
+          "wl_um": 3.318,
+          "df_ujy": 192.89,
+          "err_ujy": 18.46,
+          "snr": 10.45,
+          "n_ch": 6
+        },
+        {
+          "detector": 5,
+          "wl_um": 3.96,
+          "df_ujy": -55.7,
+          "err_ujy": 56.85,
+          "snr": -0.98,
+          "n_ch": 5
+        },
+        {
+          "detector": 5,
+          "wl_um": 4.244,
+          "df_ujy": -87.91,
+          "err_ujy": 57.63,
+          "snr": -1.53,
+          "n_ch": 6
+        },
+        {
+          "detector": 6,
+          "wl_um": 4.542,
+          "df_ujy": 101.09,
+          "err_ujy": 59.42,
+          "snr": 1.7,
+          "n_ch": 6
+        },
+        {
+          "detector": 6,
+          "wl_um": 4.73,
+          "df_ujy": 49.33,
+          "err_ujy": 83.7,
+          "snr": 0.59,
+          "n_ch": 5
+        }
+      ],
+      "bb_fit": {
+        "direction": "brightening",
+        "T_dust_var_rest_K": 2114.0,
+        "T_err_lo_K": 364.0,
+        "T_err_hi_K": 516.0,
+        "peak_delta_ujy": 140.2,
+        "chi2_red": 4.89,
+        "n_pts": 9
+      }
+    },
+    "ndf_j175824": {
+      "label": "RX J17584+6531",
+      "z": 0.3261,
+      "bins": [
+        {
+          "detector": 1,
+          "wl_um": 0.85,
+          "df_ujy": -18.4,
+          "err_ujy": 24.65,
+          "snr": -0.75,
+          "n_ch": 6
+        },
+        {
+          "detector": 1,
+          "wl_um": 1.007,
+          "df_ujy": 23.17,
+          "err_ujy": 28.12,
+          "snr": 0.82,
+          "n_ch": 6
+        },
+        {
+          "detector": 2,
+          "wl_um": 1.221,
+          "df_ujy": 10.86,
+          "err_ujy": 15.64,
+          "snr": 0.69,
+          "n_ch": 6
+        },
+        {
+          "detector": 2,
+          "wl_um": 1.529,
+          "df_ujy": 27.92,
+          "err_ujy": 25.75,
+          "snr": 1.08,
+          "n_ch": 6
+        },
+        {
+          "detector": 3,
+          "wl_um": 1.808,
+          "df_ujy": -18.51,
+          "err_ujy": 14.8,
+          "snr": -1.25,
+          "n_ch": 6
+        },
+        {
+          "detector": 3,
+          "wl_um": 2.256,
+          "df_ujy": -3.27,
+          "err_ujy": 21.07,
+          "snr": -0.16,
+          "n_ch": 6
+        },
+        {
+          "detector": 4,
+          "wl_um": 2.733,
+          "df_ujy": -49.46,
+          "err_ujy": 19.22,
+          "snr": -2.57,
+          "n_ch": 6
+        },
+        {
+          "detector": 4,
+          "wl_um": 3.445,
+          "df_ujy": -77.55,
+          "err_ujy": 13.97,
+          "snr": -5.55,
+          "n_ch": 7
+        },
+        {
+          "detector": 5,
+          "wl_um": 3.945,
+          "df_ujy": -51.77,
+          "err_ujy": 48.06,
+          "snr": -1.08,
+          "n_ch": 6
+        },
+        {
+          "detector": 5,
+          "wl_um": 4.22,
+          "df_ujy": -104.17,
+          "err_ujy": 51.53,
+          "snr": -2.02,
+          "n_ch": 7
+        },
+        {
+          "detector": 6,
+          "wl_um": 4.569,
+          "df_ujy": -30.69,
+          "err_ujy": 52.41,
+          "snr": -0.59,
+          "n_ch": 6
+        },
+        {
+          "detector": 6,
+          "wl_um": 4.836,
+          "df_ujy": -74.87,
+          "err_ujy": 84.49,
+          "snr": -0.89,
+          "n_ch": 7
+        }
+      ],
+      "bb_fit": {
+        "direction": "fading",
+        "T_dust_var_rest_K": 1306.0,
+        "T_err_lo_K": 206.0,
+        "T_err_hi_K": 234.0,
+        "peak_delta_ujy": -88.0,
+        "chi2_red": 0.72,
+        "n_pts": 9
+      }
+    }
+  }
+}
