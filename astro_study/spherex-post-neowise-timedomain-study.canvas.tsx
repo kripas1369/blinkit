@@ -117,7 +117,7 @@ const DISCOVERIES: DiscoveryTarget[] = [
     zSource: "Euclid DR1 NISP (prob=1.000) + SPHEREx D1 H-alpha (+8.15s)",
     category: "Blind Outburst",
     literatureStatus: "Known Sy1 in SIMBAD; outburst newly detected by blind RLD-LVF scan",
-    ztfAmpG: "Flat 18.98 (2018-25.5), then -0.17m jump at 2025.71",
+    ztfAmpG: "Flat 18.98 (2018-2024.9, sd 0.09m); mid-2025 fade of +0.15-0.18m (2025.25-2025.5), back to baseline by 2025.75; ZTF DR24 ends at 2025.80, so no optical coverage of 2026",
     ztfColorSlope: "Sy1 (broad H-alpha +8.15 sigma at 0.869 um in SPHEREx D1)",
     neowiseAmp: "10.6-yr QUIET (n=8,428: dW1=0.14m, dW2=0.12m)",
     spxDiffD4: "-0.187 +/- 0.019 mag (-9.98 sigma); first->last -0.269m (-7.76s)",
@@ -131,7 +131,7 @@ const DISCOVERIES: DiscoveryTarget[] = [
     tDustVar: "2,280 (-150/+170) K (SPHEREx 2026-2025, chi2r = 1.61)",
     timescales: "14-yr quiescence -> <1 yr innermost sublimation-rim outburst",
     summary:
-      "Blind candidate from our Roll-Locked Annual Differential LVF (+365.25d) scan across 6,251 high-S/N extragalactic sources (10.2 deg^2). The source is a known Seyfert 1 (SIMBAD), so any novelty would be in its outburst, not the AGN. Rock-flat across 8,428 NEOWISE exposures (2014-2024), with a 2025-2026 SPHEREx difference of -9.98 sigma in D4 and 2,280 K hot-rim difference spectrum. The D2-D6 combined significance (>11.4 sigma) assumes the detectors are independent, but they share the same pointing and geometry, so that number is optimistic. Over 24 matched annual pairs (18 QA-kept), it is the most significant galaxy in the population: +182 +/- 21 uJy, SNR +8.6 from 10 covering pairs, 9 of 10 positive. The 2025 level is flat near 680 uJy and the 2026 level is a step up near 870 uJy, not a trend. It is a compact Sy1 (Euclid a = 0.67 arcsec), unlike the extended galaxies that dominate the excess tail. Not yet established as astrophysical: the population shows 5 blind hits against 0 expected from the star rate, and the 2025 epochs repeat across pairs.",
+      "Blind candidate from our Roll-Locked Annual Differential LVF (+365.25d) scan across 6,251 high-S/N extragalactic sources (10.2 deg^2). The source is a known Seyfert 1 (SIMBAD), so any novelty would be in its outburst, not the AGN. Rock-flat across 8,428 NEOWISE exposures (2014-2024), with a 2025-2026 SPHEREx difference of -9.98 sigma in D4 and 2,280 K hot-rim difference spectrum. The D2-D6 combined significance (>11.4 sigma) assumes the detectors are independent, but they share the same pointing and geometry, so that number is optimistic. Over 24 matched annual pairs (18 QA-kept), it is the most significant galaxy in the population: +182 +/- 21 uJy, SNR +8.6 from 10 covering pairs, 9 of 10 positive. Within SPHEREx alone (same-exposure 5-star differential, step 9r check), the 2025 epochs are flat at 14.01 mag in D4 (3.35 um), and the four 2026 epochs fall monotonically from 13.93 to 13.72 mag (-0.21 mag). Four points cannot separate a ramp from a step, so the 2026 shape is not resolved. The star ensemble drifts only -0.002 mag over the same interval. It is a compact Sy1 (Euclid a = 0.67 arcsec), unlike the extended galaxies that dominate the excess tail. Not yet established as astrophysical: the population shows 5 blind hits against 0 expected from the star rate, and the 2025 epochs repeat across pairs.",
     tone: "warning",
   },
   {
