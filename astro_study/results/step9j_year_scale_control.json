@@ -1,0 +1,132 @@
+{
+  "elapsed_s": 405.4,
+  "pairs": [
+    {
+      "pair": 1,
+      "scale": 0.99742,
+      "star_mad_mag": 0.0317,
+      "qa_kept": true,
+      "mjd_2025": 60796.06,
+      "mjd_2026": 61161.36
+    },
+    {
+      "pair": 2,
+      "scale": 0.99789,
+      "star_mad_mag": 0.0333,
+      "qa_kept": true,
+      "mjd_2025": 60815.29,
+      "mjd_2026": 61180.51
+    },
+    {
+      "pair": 3,
+      "scale": 0.99394,
+      "star_mad_mag": 0.0352,
+      "qa_kept": true,
+      "mjd_2025": 60829.76,
+      "mjd_2026": 61194.97
+    },
+    {
+      "pair": 4,
+      "scale": 0.9962,
+      "star_mad_mag": 0.0322,
+      "qa_kept": true,
+      "mjd_2025": 60850.55,
+      "mjd_2026": 61215.74
+    },
+    {
+      "pair": 5,
+      "scale": 0.99895,
+      "star_mad_mag": 0.0313,
+      "qa_kept": true,
+      "mjd_2025": 60869.09,
+      "mjd_2026": 61234.34
+    },
+    {
+      "pair": 6,
+      "scale": 0.99794,
+      "star_mad_mag": 0.0358,
+      "qa_kept": true,
+      "mjd_2025": 60873.85,
+      "mjd_2026": 61239.02
+    }
+  ],
+  "n_pairs_qa_kept": 6,
+  "stars_snr_z_distribution": {
+    "n": 1121,
+    "median": 0.022,
+    "sigma_robust_MAD": 0.785,
+    "std": 0.832,
+    "frac_abs_gt_3": 0.00268,
+    "n_abs_gt_3": 3,
+    "n_abs_gt_4": 0,
+    "expected_abs_gt_3_gaussian": 3.03,
+    "expected_abs_gt_4_gaussian": 0.071
+  },
+  "galaxies_snr_z_distribution": {
+    "n": 3572,
+    "median": 0.02,
+    "sigma_robust_MAD": 0.988,
+    "std": 1.163,
+    "frac_abs_gt_3": 0.0126,
+    "n_abs_gt_3": 45,
+    "n_abs_gt_4": 20,
+    "expected_abs_gt_3_gaussian": 9.64,
+    "expected_abs_gt_4_gaussian": 0.226
+  },
+  "stars_passing_real_criteria": 0,
+  "stars_passing_by_sign": {
+    "positive": 0,
+    "negative": 0
+  },
+  "galaxies_passing_real_criteria": 6,
+  "galaxies_passing_by_sign": {
+    "positive": 4,
+    "negative": 2
+  },
+  "star_hits": [],
+  "galaxy_hits": [
+    {
+      "designation": "J180306.31+674930.6",
+      "snr": 11.99,
+      "dm_mag": -0.477,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175515.77+662415.1",
+      "snr": -7.56,
+      "dm_mag": 0.635,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175556.84+654051.8",
+      "snr": 6.52,
+      "dm_mag": -0.262,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175916.14+653759.4",
+      "snr": -5.89,
+      "dm_mag": 0.54,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175131.72+674736.2",
+      "snr": 4.58,
+      "dm_mag": -0.248,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175301.51+663136.4",
+      "snr": 4.24,
+      "dm_mag": -0.203,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    }
+  ],
+  "note": "Stars are constant sources, so their z-distribution after the per-pair scale is the year-scale noise test. Galaxy hit count should reproduce the real blind run (7) if this pipeline matches step9_v2."
+}
