@@ -1,0 +1,834 @@
+{
+  "n_galaxies": 3780,
+  "n_null_pairs": 6,
+  "null_pair_scales": [
+    1.00375,
+    0.99905,
+    0.95109,
+    0.95376,
+    0.87887,
+    0.888
+  ],
+  "n_null_hits": 116,
+  "n_positive": 89,
+  "n_negative": 27,
+  "null_hits": [
+    {
+      "designation": "J180328.89+673810.5",
+      "snr": 16.17,
+      "dm_mag": -0.339,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180147.28+652629.6",
+      "snr": 11.85,
+      "dm_mag": -0.503,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175457.99+652530.3",
+      "snr": 11.72,
+      "dm_mag": -0.266,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180419.22+653046.3",
+      "snr": 11.48,
+      "dm_mag": -0.474,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180103.05+652557.8",
+      "snr": 11.24,
+      "dm_mag": -0.525,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175134.76+653707.1",
+      "snr": 10.98,
+      "dm_mag": -0.515,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175543.67+654324.9",
+      "snr": 10.79,
+      "dm_mag": -0.287,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175907.73+654155.1",
+      "snr": 10.61,
+      "dm_mag": -0.308,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175650.58+652553.3",
+      "snr": 10.37,
+      "dm_mag": -0.503,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175935.91+672528.9",
+      "snr": -10.31,
+      "dm_mag": 0.693,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175359.68+651306.5",
+      "snr": 9.32,
+      "dm_mag": -0.413,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180350.09+654944.8",
+      "snr": 9.08,
+      "dm_mag": -0.473,
+      "n_pairs": 6,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180309.40+655050.1",
+      "snr": 9.0,
+      "dm_mag": -0.374,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175036.19+672533.1",
+      "snr": -8.92,
+      "dm_mag": 0.45,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175156.51+653612.2",
+      "snr": 8.81,
+      "dm_mag": -0.419,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175925.49+654543.4",
+      "snr": 8.58,
+      "dm_mag": -0.229,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175941.81+653412.4",
+      "snr": 7.92,
+      "dm_mag": -0.435,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180034.93+680058.9",
+      "snr": -7.91,
+      "dm_mag": 0.42,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175253.86+653007.6",
+      "snr": 7.8,
+      "dm_mag": -0.374,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180404.99+674119.1",
+      "snr": -7.72,
+      "dm_mag": 0.299,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175614.11+653258.5",
+      "snr": 7.65,
+      "dm_mag": -0.341,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175837.83+652100.4",
+      "snr": 7.61,
+      "dm_mag": -0.652,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175743.70+674417.5",
+      "snr": -7.56,
+      "dm_mag": 0.374,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175345.29+653957.5",
+      "snr": 7.35,
+      "dm_mag": -0.539,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180244.41+655213.2",
+      "snr": 7.32,
+      "dm_mag": -0.553,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180513.52+653219.2",
+      "snr": 7.23,
+      "dm_mag": -0.529,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J174929.61+671418.9",
+      "snr": -7.22,
+      "dm_mag": 0.36,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180423.24+653836.8",
+      "snr": 7.05,
+      "dm_mag": -0.353,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175946.67+673424.4",
+      "snr": -7.03,
+      "dm_mag": 0.442,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180038.34+653715.8",
+      "snr": 6.99,
+      "dm_mag": -0.488,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175407.79+651149.2",
+      "snr": 6.99,
+      "dm_mag": -0.553,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175551.10+652333.9",
+      "snr": 6.88,
+      "dm_mag": -0.441,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175813.09+655132.5",
+      "snr": 6.88,
+      "dm_mag": -0.368,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180247.29+654859.4",
+      "snr": 6.87,
+      "dm_mag": -0.44,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180028.00+652408.4",
+      "snr": 6.86,
+      "dm_mag": -0.391,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175547.72+652649.7",
+      "snr": 6.84,
+      "dm_mag": -0.402,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175131.47+655534.1",
+      "snr": 6.75,
+      "dm_mag": -0.221,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180447.05+653156.3",
+      "snr": 6.62,
+      "dm_mag": -0.207,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175349.09+671647.2",
+      "snr": -6.57,
+      "dm_mag": 0.212,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175458.40+653418.8",
+      "snr": 6.5,
+      "dm_mag": -0.499,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175821.07+660845.9",
+      "snr": 6.39,
+      "dm_mag": -0.259,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175352.37+652909.4",
+      "snr": 6.21,
+      "dm_mag": -0.379,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175922.20+653244.4",
+      "snr": 6.03,
+      "dm_mag": -0.678,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180314.83+654338.7",
+      "snr": 6.02,
+      "dm_mag": -0.434,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175240.10+653952.2",
+      "snr": 6.0,
+      "dm_mag": -0.262,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180020.41+653938.9",
+      "snr": 5.98,
+      "dm_mag": -0.448,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180015.57+672227.0",
+      "snr": -5.9,
+      "dm_mag": 0.342,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175901.84+654333.8",
+      "snr": 5.87,
+      "dm_mag": -0.546,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180252.63+653822.0",
+      "snr": 5.81,
+      "dm_mag": -0.516,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175811.55+652832.3",
+      "snr": 5.61,
+      "dm_mag": -0.163,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175536.13+653129.1",
+      "snr": 5.53,
+      "dm_mag": -0.522,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175437.42+653529.0",
+      "snr": 5.53,
+      "dm_mag": -0.318,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180432.42+655157.8",
+      "snr": 5.48,
+      "dm_mag": -0.359,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180303.92+653257.2",
+      "snr": 5.45,
+      "dm_mag": -0.35,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180101.92+652340.7",
+      "snr": 5.34,
+      "dm_mag": -0.42,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175817.07+661239.1",
+      "snr": 5.34,
+      "dm_mag": -0.161,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180231.49+655354.5",
+      "snr": 5.33,
+      "dm_mag": -0.475,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175751.86+653110.7",
+      "snr": 5.3,
+      "dm_mag": -0.452,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180325.48+654954.4",
+      "snr": 5.26,
+      "dm_mag": -0.366,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175411.36+654446.2",
+      "snr": 5.17,
+      "dm_mag": -0.214,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180001.92+653237.2",
+      "snr": 5.16,
+      "dm_mag": -0.509,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175638.51+673836.3",
+      "snr": -5.15,
+      "dm_mag": 0.423,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175336.96+653825.8",
+      "snr": 5.12,
+      "dm_mag": -0.382,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180329.06+654928.2",
+      "snr": 5.08,
+      "dm_mag": -0.389,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180103.72+652722.8",
+      "snr": 5.07,
+      "dm_mag": -0.435,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180106.71+673202.8",
+      "snr": -5.07,
+      "dm_mag": 0.472,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175418.87+654000.7",
+      "snr": 5.06,
+      "dm_mag": -0.348,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175929.80+655220.9",
+      "snr": 5.0,
+      "dm_mag": -0.286,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175813.93+654406.4",
+      "snr": 4.95,
+      "dm_mag": -0.25,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180354.76+654708.4",
+      "snr": 4.9,
+      "dm_mag": -0.354,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180158.64+670935.8",
+      "snr": -4.86,
+      "dm_mag": 0.601,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180241.38+653514.0",
+      "snr": 4.82,
+      "dm_mag": -0.467,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180654.49+652221.5",
+      "snr": 4.82,
+      "dm_mag": -0.51,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180418.06+673957.5",
+      "snr": -4.76,
+      "dm_mag": 0.543,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180450.03+654414.5",
+      "snr": 4.75,
+      "dm_mag": -0.424,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175234.72+670943.4",
+      "snr": -4.71,
+      "dm_mag": 0.187,
+      "n_pairs": 6,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175548.88+653102.0",
+      "snr": 4.71,
+      "dm_mag": -0.298,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175820.00+675635.0",
+      "snr": 4.68,
+      "dm_mag": -0.376,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175243.15+653855.5",
+      "snr": 4.65,
+      "dm_mag": -0.443,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J181209.56+672025.1",
+      "snr": -4.64,
+      "dm_mag": 0.52,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180157.02+652855.5",
+      "snr": 4.63,
+      "dm_mag": -0.436,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180022.26+652924.6",
+      "snr": 4.6,
+      "dm_mag": -0.368,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175824.59+660848.6",
+      "snr": 4.58,
+      "dm_mag": -0.205,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180817.46+665809.9",
+      "snr": -4.56,
+      "dm_mag": 0.558,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180140.89+653109.5",
+      "snr": 4.56,
+      "dm_mag": -0.427,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180559.06+675021.7",
+      "snr": -4.56,
+      "dm_mag": 0.214,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180247.07+655251.7",
+      "snr": 4.53,
+      "dm_mag": -0.369,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175957.96+653047.3",
+      "snr": 4.53,
+      "dm_mag": -0.239,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175455.89+653240.6",
+      "snr": 4.53,
+      "dm_mag": -0.48,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175342.09+654239.8",
+      "snr": 4.51,
+      "dm_mag": -0.302,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180257.59+653637.3",
+      "snr": 4.48,
+      "dm_mag": -0.349,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175124.75+671949.8",
+      "snr": -4.47,
+      "dm_mag": 0.193,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175052.98+654456.5",
+      "snr": -4.46,
+      "dm_mag": 0.399,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175426.25+672638.3",
+      "snr": -4.4,
+      "dm_mag": 0.334,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175848.07+653453.4",
+      "snr": 4.39,
+      "dm_mag": -0.505,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175304.31+653228.5",
+      "snr": 4.39,
+      "dm_mag": -0.186,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175441.09+665547.0",
+      "snr": -4.36,
+      "dm_mag": 0.293,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175950.75+652812.0",
+      "snr": 4.34,
+      "dm_mag": -0.213,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180252.95+655040.2",
+      "snr": 4.32,
+      "dm_mag": -0.479,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180323.40+654359.2",
+      "snr": 4.25,
+      "dm_mag": -0.402,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180123.50+673457.3",
+      "snr": 4.21,
+      "dm_mag": -0.29,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175323.08+671713.2",
+      "snr": -4.21,
+      "dm_mag": 0.161,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180346.14+654805.0",
+      "snr": 4.2,
+      "dm_mag": -0.264,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175926.09+653500.4",
+      "snr": 4.18,
+      "dm_mag": -0.332,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J181003.87+654146.4",
+      "snr": 4.16,
+      "dm_mag": -0.417,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J181153.24+672723.2",
+      "snr": -4.14,
+      "dm_mag": 0.278,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180109.99+674341.5",
+      "snr": -4.13,
+      "dm_mag": 0.472,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175709.15+654124.7",
+      "snr": 4.12,
+      "dm_mag": -0.316,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180340.28+654639.3",
+      "snr": 4.11,
+      "dm_mag": -0.423,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180159.16+652516.4",
+      "snr": 4.08,
+      "dm_mag": -0.442,
+      "n_pairs": 5,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175444.58+655523.1",
+      "snr": 4.07,
+      "dm_mag": -0.222,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J174905.64+655445.9",
+      "snr": 4.06,
+      "dm_mag": -0.385,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175923.67+653248.4",
+      "snr": 4.05,
+      "dm_mag": -0.444,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J181111.57+665323.8",
+      "snr": -4.04,
+      "dm_mag": 0.152,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175643.00+674815.5",
+      "snr": -4.03,
+      "dm_mag": 0.605,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175749.91+674533.8",
+      "snr": -4.0,
+      "dm_mag": 0.296,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    }
+  ],
+  "real_run_for_comparison": {
+    "n_transients_qa_cut": 7,
+    "n_positive": 4,
+    "n_negative": 3
+  }
+}

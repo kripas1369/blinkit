@@ -1,0 +1,116 @@
+{
+  "qa_applied": true,
+  "n_galaxies": 3780,
+  "n_null_pairs": 6,
+  "null_pair_scales": [
+    1.00361,
+    1.00319,
+    1.0007,
+    0.99813,
+    1.0044,
+    0.99517
+  ],
+  "null_pair_star_mad_mag": [
+    0.0298,
+    0.0325,
+    0.0332,
+    0.0304,
+    0.0327,
+    0.0255
+  ],
+  "qa_excluded_pair_numbers": [],
+  "n_null_hits": 12,
+  "n_positive": 2,
+  "n_negative": 10,
+  "null_hits": [
+    {
+      "designation": "J180306.31+674930.6",
+      "snr": -9.89,
+      "dm_mag": 0.627,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180037.98+671514.1",
+      "snr": -6.66,
+      "dm_mag": 0.378,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180413.87+673353.1",
+      "snr": 6.34,
+      "dm_mag": -0.35,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175946.19+653113.1",
+      "snr": 5.89,
+      "dm_mag": -0.457,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J174908.25+664324.3",
+      "snr": -5.73,
+      "dm_mag": 0.554,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180237.98+654022.9",
+      "snr": -5.58,
+      "dm_mag": 0.689,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J181120.82+665335.1",
+      "snr": -5.12,
+      "dm_mag": 0.171,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J180212.00+673813.9",
+      "snr": -4.76,
+      "dm_mag": 0.626,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175451.48+670030.5",
+      "snr": -4.44,
+      "dm_mag": 0.329,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J175533.20+660658.4",
+      "snr": -4.41,
+      "dm_mag": 0.654,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J174944.79+655147.0",
+      "snr": -4.12,
+      "dm_mag": 0.376,
+      "n_pairs": 4,
+      "same_sign_frac": 1.0
+    },
+    {
+      "designation": "J174814.94+662350.1",
+      "snr": -4.12,
+      "dm_mag": 0.462,
+      "n_pairs": 3,
+      "same_sign_frac": 1.0
+    }
+  ],
+  "real_run_for_comparison": {
+    "n_transients_qa_cut": 7,
+    "n_positive": 4,
+    "n_negative": 3
+  }
+}

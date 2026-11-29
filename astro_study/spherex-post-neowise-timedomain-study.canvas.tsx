@@ -75,8 +75,8 @@ const DISCOVERIES: DiscoveryTarget[] = [
     tDustVar: "1,301 K (NEOWISE) | 2026-2025 D4 +193 uJy (+10.5s)",
     timescales: "log M_BH ~ 7.4, t_th = 0.08 yr, t_front = 1.6 yr, t_visc = 32 yr",
     summary:
-      "Full changing-look AGN turn-off (2018-2024: -1.11 mag ZTF g, -1.04 mag W1, downward Stern crossing) followed by live re-ignition caught in real time: ZTF g brightened -0.34 mag starting 2024.94, driving a -10.92 sigma same-exposure differential SPHEREx D4 hot-dust surge in 2026 while 5 local stars stayed flat to 0.010 mag.",
-    tone: "success",
+      "Changing-look AGN turn-off (2018-2024: -1.11 mag ZTF g, -1.04 mag W1, downward Stern crossing), followed by a candidate re-ignition: ZTF g brightened -0.34 mag from 2024.94, and a -10.92 sigma same-exposure differential SPHEREx D4 surge appears in one annual (2025 vs 2026) pair while 5 local stars stayed flat to 0.010 mag. The D4 signal comes from a single roll-locked annual pair and has not been tested against the geometry-matched null (see section 4), so it is a candidate, not a confirmed re-ignition.",
+    tone: "info",
   },
   {
     id: "ndf_j175824",
@@ -131,8 +131,8 @@ const DISCOVERIES: DiscoveryTarget[] = [
     tDustVar: "2,280 (-150/+170) K (SPHEREx 2026-2025, chi2r = 1.61)",
     timescales: "14-yr quiescence -> <1 yr innermost sublimation-rim outburst",
     summary:
-      "Flagship detection by our blind Roll-Locked Annual Differential LVF (+365.25d) scan across 6,251 high-S/N extragalactic sources (10.2 deg^2). The source is a known Seyfert 1 (SIMBAD); the new result is its outburst, not the AGN itself. The D2-D6 combined significance assumes independent detectors and is optimistic; D4 alone is -9.98 sigma. Rock-flat across 8,428 NEOWISE exposures (2014-2024), then erupted coherently across 5 independent SPHEREx detectors (D2 +4.0s, D3 +5.4s, D4 +7.6s, D5 +4.3s, D6 +3.3s; >11.4s total) with a 2,280 K hot sublimation-rim difference spectrum.",
-    tone: "success",
+      "Blind candidate from our Roll-Locked Annual Differential LVF (+365.25d) scan across 6,251 high-S/N extragalactic sources (10.2 deg^2). The source is a known Seyfert 1 (SIMBAD), so any novelty would be in its outburst, not the AGN. Rock-flat across 8,428 NEOWISE exposures (2014-2024), with a 2025-2026 SPHEREx difference of -9.98 sigma in D4 and 2,280 K hot-rim difference spectrum. The D2-D6 combined significance (>11.4 sigma) assumes the detectors are independent, but they share the same pointing and geometry, so that number is optimistic. The blind-search detection count is no larger than the geometry-matched null test (section 4), so this event is not established as astrophysical. It was found with 4 usable annual pairs (not 6; see caveat 6).",
+    tone: "warning",
   },
   {
     id: "ndf_j175905",
@@ -317,7 +317,7 @@ export default function SpherexPostNeowiseStudyCanvas() {
           <Pill>10.2 deg^2 (EDF-N + SDF)</Pill>
           <Pill>16.4-Yr Baseline (2010–2026.8)</Pill>
         </Row>
-        <H1>Post-NEOWISE Extragalactic Mid-IR Transients, Stratified Dust Reverberation &amp; Roll-Locked SPHEREx Discovery</H1>
+        <H1>Post-NEOWISE Extragalactic Mid-IR Variability, Stratified Dust Reverberation &amp; Roll-Locked SPHEREx Search</H1>
         <Text tone="secondary">
           Verified literature audit (Nov 2026): arXiv:2602.07129 only studied bright Galactic plane (|b| &lt; 10 deg) FUors/novae.
           Zero prior publications report our extragalactic changing-look AGN transitions, optical-to-SPHEREx dust lags,
@@ -328,9 +328,9 @@ export default function SpherexPostNeowiseStudyCanvas() {
       {/* Headline Metrics */}
       <Grid columns={4} gap={16}>
         <Stat label="Blind RLD-LVF (+365d) Galaxies" value="6,251" tone="info" />
-        <Stat label="RX J1747 Re-Ignition (5-Star Diff D4)" value="-10.92 sigma" tone="success" />
+        <Stat label="RX J1747 candidate re-ignition (5-Star Diff D4, single annual pair)" value="-10.92 sigma" tone="info" />
         <Stat label="RX J17584 detrended W1 lag, rest (Lyu+19 total-light 285 d)" value="144 d (-38/+37)" tone="warning" />
-        <Stat label="Blind outburst detection, known Sy1 2MASS J175556 (D4)" value="-9.98 sigma" tone="success" />
+        <Stat label="Blind candidate 2MASS J175556 (D4; not null-confirmed)" value="-9.98 sigma" tone="warning" />
       </Grid>
 
       <Callout tone="info" title="Validation Architecture">
@@ -474,7 +474,7 @@ export default function SpherexPostNeowiseStudyCanvas() {
               <Text tone="secondary" size="small">
                 Source: 12 clean roll-locked (+365.25d) SPHEREx D4 full-frame pairs calibrated on 349–783 Gaia-confirmed stars per pair
                 (3,656 NDF + 2,595 SDF = 6,251 high-S/N galaxies; field median = -0.004 mag, MAD = 0.095 mag). Empirical 1-yr extragalactic
-                outburst rate (&gt;0.25 mag at 3.4 um): 1 surviving event / 6,251 galaxies = 1.6 x 10^-4 galaxy^-1 yr^-1 (Poisson 1-sigma ~0.3–5.3 x 10^-4; ~0.1 deg^-2 yr^-1). Based on a single vetted event.
+                outburst rate: NOT ESTABLISHED. The blind scan yields 7 transients (4 usable pairs for 2MASS J175556) and the geometry-matched null yields 12 hits in the same 3,780 galaxies, so the blind statistic shows no excess over its false-positive floor. No rate is quoted.
               </Text>
             </Stack>
           </CardBody>
@@ -500,12 +500,13 @@ export default function SpherexPostNeowiseStudyCanvas() {
    2.2 Same-Exposure 5-Star Differential SPHEREx Photometry (0.007-0.013 mag RMS)
    2.3 Roll-Locked Annual Differential LVF (RLD-LVF, dt = 365.25d) Blind Search Technique
 3. Changing-Look AGN & Stratified Dust Reverberation:
-   3.1 RX J1747.4+6626: Turn-Off to Live 2025 ZTF + 2026 SPHEREx (-10.9s) Re-Ignition
+   3.1 RX J1747.4+6626: Turn-Off to Candidate 2025 ZTF + 2026 SPHEREx (-10.9s, single annual pair) Re-Ignition
    3.2 RX J17584+6531: 2.19-mag Optical Collapse, Detrended 144 d W1 Lag vs 285 d Lyu+19 Prediction & 1,306 K Torus Cooling
    3.3 Accretion Disk Timescales (t_th / t_front vs t_visc) & Blazar Zero-Lag Control
 4. Blind 6,251-Galaxy RLD-LVF Post-NEOWISE Survey:
-   4.1 Discovery of 2MASS J17555685+6540522 (10.6-yr Quiet -> -9.98s Hot-Dust Outburst)
-   4.2 Empirical 1-Year Extragalactic Mid-IR Outburst Rate (1 event: 1.6e-4 gal^-1 yr^-1, Poisson 1-sigma 0.3–5.3e-4)
+   4.1 Candidate outburst of 2MASS J17555685+6540522 (10.6-yr Quiet -> -9.98s Hot-Dust Outburst; not null-confirmed)
+   4.2 Extragalactic Mid-IR Outburst Rate: not established (blind statistic at the geometry-matched null floor)
+   4.3 Null test: geometry-matched 1-2 day pairs, 12 hits / 3,780 galaxies vs 7 real
 5. Optically Invisible Obscured Variables & Normal-Galaxy Dust Echoes:
    5.1 WISEA J175905.14+652057.1 (WITHDRAWN as obscured AGN: Euclid says star-forming galaxy; SIMBAD galaxy z=0.366 at 14.8 arcsec; g-H=+3.08 verified)
    5.2 WISEA J174829.31+655424.1 & 2MASX J17544579+6623498 (candidate mid-IR variables; AGN nature not established)
@@ -526,6 +527,8 @@ export default function SpherexPostNeowiseStudyCanvas() {
               ["step6_differential_spherex.json", "Same-exposure 5-star differential LCs + variable BB SED fits"],
               ["step7_dust_lag_iccf.json & step7b_physics_table.json", "Undetrended FR/RSS lags (superseded); cubic-detrended lags in step12/step13 JSON"],
               ["step9*_*.json (NDF, SDF, J175556)", "6,251-galaxy RLD-LVF blind survey + full J175556 follow-up"],
+              ["step9i_null_test.json (geometry-matched null)", "Blind pipeline on 1-2 day geometry-matched pairs: 12 hits / 3,780 galaxies (valid null)"],
+              ["step9i_null_test_noqa.json, _2025_dt60-175_qa_all_excluded.json", "Rejected null versions: calibration-mismatched 2025 pairs (116 hits without QA; all pairs excluded with QA)"],
               ["step10_paper_master_table.json", "Unified publication-ready JSON numbers for LaTeX tables"],
             ]}
           />
@@ -535,7 +538,8 @@ export default function SpherexPostNeowiseStudyCanvas() {
             (3) SPHEREx 3x3 (18.45&quot;) apertures require strict 22&quot; AllWISE neighbor vetting (which cleanly rejected 8/9 NDF and 2/2 SDF blind edge-blend contaminants).
             (4) Blind D6 16-yr candidate vetting (step 8b v2, all 106 candidates, no early stop): 80 rejected as blends, 26 isolated. Of the 26, 17 are SIMBAD-matched, and the 3 with NEOWISE variability (dW2 &gt; 0.3 mag) are all known AGN/QSOs (QSO B1803+6737, SIK2013 J180522.6+654744). The 26 share a common SPHEREx-minus-NEOWISE offset of -0.72 mag (MAD 0.18): a systematic, not 26 transients.
             (5) SPHEREx 2026-2025 variable blackbody fits (1,306 K RX J17584; 2,280 K J175556) are single-epoch-pair spectral fits, not multi-epoch spectral time series.
-            (6) Calibration QA failure found in the blind NDF scan: matched pair 7 has a flux-scale ratio of 0.936 and calibrator-star MAD 0.179 mag (other 12 pairs: 0.025-0.037). The v2 rerun (step9_v2_blind_d4_qa.py) drops it: 9 original transients become 7 (4 lost, 2 new). After the 22 arcsec neighbor cut, exactly one survives, 2MASS J175556 (+184.9 +/- 28.3 uJy, +6.5 sigma from six pairs, same sign in all of them). The outburst is not produced by the bad pair.
+            (6) Calibration QA failure found in the blind NDF scan: matched pair 7 has a flux-scale ratio of 0.936 and calibrator-star MAD 0.179 mag (other 12 pairs: 0.025-0.037). The v2 rerun (step9_v2_blind_d4_qa.py) drops it: 9 original transients become 7 (4 lost, 2 new). After the 22 arcsec neighbor cut, exactly one survives, 2MASS J175556 (+184.9 +/- 28.3 uJy, +6.5 sigma from six pairs, same sign in all of them). The outburst is not produced by the bad pair. Correction: 2MASS J175556 has 4 usable pairs (not 6) in the QA-cut run (pair_dfs +190, +159, +209, +181 uJy).
+            (7) NULL TEST (step9i, scratch/gap_study/step9i_null_test.json): the blind pipeline was run on 6 geometry-matched exposure pairs taken 1-2 days apart (same u,v and wavelength, calibration tight, scales 0.995-1.004, none excluded). It produced 12 hits in 3,780 galaxies (~0.3%), as many as the real blind run's 7. The strongest real candidate, J180306.31+674930.6 (+12 sigma brightening), appears in the null with the opposite sign (-9.9 sigma, fading 0.63 mag). Two cautions on what the null can show: it tests noise only over 1-2 days, not year-scale calibration or systematics between the 2025 and 2026 epochs; and 2025-only pairs 60-175 days apart are not usable as a null because their star calibration scatter is 0.21-0.36 mag. Conclusion: the blind D4 candidates are not confirmed.
           </Callout>
         </Stack>
       </Grid>
