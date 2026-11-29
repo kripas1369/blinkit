@@ -1,0 +1,221 @@
+{
+  "elapsed_s": 1864.7,
+  "n_pairs_selected": 24,
+  "n_pairs_qa_kept": 24,
+  "pairs": [
+    {
+      "pair": 1,
+      "mjd_2025": 60790.29,
+      "dt": 1.76,
+      "scale": 1.00361,
+      "star_mad": 0.0298,
+      "qa_kept": true
+    },
+    {
+      "pair": 2,
+      "mjd_2025": 60799.32,
+      "dt": 1.15,
+      "scale": 1.00319,
+      "star_mad": 0.0325,
+      "qa_kept": true
+    },
+    {
+      "pair": 3,
+      "mjd_2025": 60799.33,
+      "dt": 1.15,
+      "scale": 0.99958,
+      "star_mad": 0.034,
+      "qa_kept": true
+    },
+    {
+      "pair": 4,
+      "mjd_2025": 60809.78,
+      "dt": 1.97,
+      "scale": 1.0007,
+      "star_mad": 0.0332,
+      "qa_kept": true
+    },
+    {
+      "pair": 5,
+      "mjd_2025": 60813.25,
+      "dt": 1.83,
+      "scale": 0.99686,
+      "star_mad": 0.0365,
+      "qa_kept": true
+    },
+    {
+      "pair": 6,
+      "mjd_2025": 60823.51,
+      "dt": 1.83,
+      "scale": 0.99813,
+      "star_mad": 0.0304,
+      "qa_kept": true
+    },
+    {
+      "pair": 7,
+      "mjd_2025": 60823.51,
+      "dt": 1.83,
+      "scale": 1.00066,
+      "star_mad": 0.0315,
+      "qa_kept": true
+    },
+    {
+      "pair": 8,
+      "mjd_2025": 60852.79,
+      "dt": 1.63,
+      "scale": 0.99848,
+      "star_mad": 0.0308,
+      "qa_kept": true
+    },
+    {
+      "pair": 9,
+      "mjd_2025": 60852.99,
+      "dt": 1.77,
+      "scale": 0.99408,
+      "star_mad": 0.0342,
+      "qa_kept": true
+    },
+    {
+      "pair": 10,
+      "mjd_2025": 60869.09,
+      "dt": 1.5,
+      "scale": 0.99832,
+      "star_mad": 0.0332,
+      "qa_kept": true
+    },
+    {
+      "pair": 11,
+      "mjd_2025": 60869.1,
+      "dt": 1.5,
+      "scale": 0.99655,
+      "star_mad": 0.0324,
+      "qa_kept": true
+    },
+    {
+      "pair": 12,
+      "mjd_2025": 60892.53,
+      "dt": 1.36,
+      "scale": 1.00068,
+      "star_mad": 0.0336,
+      "qa_kept": true
+    },
+    {
+      "pair": 13,
+      "mjd_2025": 60893.96,
+      "dt": 1.63,
+      "scale": 1.00102,
+      "star_mad": 0.0324,
+      "qa_kept": true
+    },
+    {
+      "pair": 14,
+      "mjd_2025": 60907.41,
+      "dt": 1.56,
+      "scale": 0.99917,
+      "star_mad": 0.0238,
+      "qa_kept": true
+    },
+    {
+      "pair": 15,
+      "mjd_2025": 60907.41,
+      "dt": 1.56,
+      "scale": 0.99788,
+      "star_mad": 0.0286,
+      "qa_kept": true
+    },
+    {
+      "pair": 16,
+      "mjd_2025": 60918.68,
+      "dt": 1.16,
+      "scale": 1.00055,
+      "star_mad": 0.0286,
+      "qa_kept": true
+    },
+    {
+      "pair": 17,
+      "mjd_2025": 60918.68,
+      "dt": 1.16,
+      "scale": 0.99942,
+      "star_mad": 0.028,
+      "qa_kept": true
+    },
+    {
+      "pair": 18,
+      "mjd_2025": 60934.51,
+      "dt": 1.63,
+      "scale": 0.99759,
+      "star_mad": 0.0289,
+      "qa_kept": true
+    },
+    {
+      "pair": 19,
+      "mjd_2025": 60934.51,
+      "dt": 1.63,
+      "scale": 0.99881,
+      "star_mad": 0.0338,
+      "qa_kept": true
+    },
+    {
+      "pair": 20,
+      "mjd_2025": 60938.52,
+      "dt": 1.97,
+      "scale": 0.99883,
+      "star_mad": 0.0311,
+      "qa_kept": true
+    },
+    {
+      "pair": 21,
+      "mjd_2025": 60938.79,
+      "dt": 1.76,
+      "scale": 1.00016,
+      "star_mad": 0.0261,
+      "qa_kept": true
+    },
+    {
+      "pair": 22,
+      "mjd_2025": 60959.78,
+      "dt": 1.97,
+      "scale": 0.99792,
+      "star_mad": 0.0297,
+      "qa_kept": true
+    },
+    {
+      "pair": 23,
+      "mjd_2025": 60963.71,
+      "dt": 1.97,
+      "scale": 0.99948,
+      "star_mad": 0.0318,
+      "qa_kept": true
+    },
+    {
+      "pair": 24,
+      "mjd_2025": 60963.72,
+      "dt": 1.97,
+      "scale": 0.99891,
+      "star_mad": 0.0304,
+      "qa_kept": true
+    }
+  ],
+  "galaxies_scanned": 3760,
+  "galaxy_null_hits": 2,
+  "galaxy_null_hits_positive": 2,
+  "galaxy_null_hits_negative": 0,
+  "stars_scanned": 1166,
+  "star_null_hits": 0,
+  "star_null_rate": 0.0,
+  "expected_galaxy_hits_from_star_rate": 0.0,
+  "galaxy_null_hit_list": [
+    {
+      "designation": "J175603.87+662935.0",
+      "snr": 4.25,
+      "dm_mag": -0.511,
+      "n_pairs": 16
+    },
+    {
+      "designation": "J180226.58+661037.5",
+      "snr": 4.05,
+      "dm_mag": -0.409,
+      "n_pairs": 14
+    }
+  ]
+}
