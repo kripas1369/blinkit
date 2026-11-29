@@ -1,0 +1,267 @@
+{
+  "elapsed_s": 0.2,
+  "n_exposures_selected": 56,
+  "n_exposures_cached": 56,
+  "n_exposures_qa_kept": 56,
+  "exposure_mjd": [
+    60799.59,
+    60806.59,
+    60815.35,
+    60821.27,
+    60849.46,
+    60856.39,
+    60867.26,
+    60867.26,
+    60878.67,
+    60897.49,
+    60909.1,
+    60912.37,
+    60914.14,
+    60936.27,
+    60940.69,
+    60945.92,
+    60969.83,
+    60978.05,
+    60981.92,
+    60987.69,
+    61013.56,
+    61027.35,
+    61033.93,
+    61049.89,
+    61053.01,
+    61077.93,
+    61105.9,
+    61117.1,
+    61122.13,
+    61124.97,
+    61137.87,
+    61139.84,
+    61161.98,
+    61163.4,
+    61167.0,
+    61183.97,
+    61192.93,
+    61195.03,
+    61207.32,
+    61226.12,
+    61250.56,
+    61252.06,
+    61254.7,
+    61276.02,
+    61287.83,
+    61293.26,
+    61298.89,
+    61308.26,
+    61320.2,
+    61323.26,
+    61324.21,
+    61328.01,
+    61328.48,
+    61331.68,
+    61331.68,
+    61331.74
+  ],
+  "noise_scale_from_stars": {
+    "real_robust_sigma": 2.427,
+    "null2025_robust_sigma": 2.215,
+    "null2026_robust_sigma": 2.165,
+    "pooled_used_for_calibration": 2.275
+  },
+  "stars": {
+    "real": {
+      "n": 1166,
+      "frac_ge3": 0.04202,
+      "frac_ge4": 0.0163,
+      "frac_ge5": 0.00772,
+      "count_ge3": 49,
+      "count_ge4": 19,
+      "count_ge5": 9
+    },
+    "null": {
+      "n": 2314,
+      "frac_ge3": 0.01729,
+      "frac_ge4": 0.00562,
+      "frac_ge5": 0.00346,
+      "count_ge3": 40,
+      "count_ge4": 13,
+      "count_ge5": 8
+    }
+  },
+  "galaxies": {
+    "real": {
+      "n": 3777,
+      "frac_ge3": 0.02171,
+      "frac_ge4": 0.01509,
+      "frac_ge5": 0.0098,
+      "count_ge3": 82,
+      "count_ge4": 57,
+      "count_ge5": 37
+    },
+    "null": {
+      "n": 7495,
+      "frac_ge3": 0.01174,
+      "frac_ge4": 0.00734,
+      "frac_ge5": 0.006,
+      "count_ge3": 88,
+      "count_ge4": 55,
+      "count_ge5": 45
+    },
+    "n_with_z": 3777
+  },
+  "named_sources": {
+    "RX J1747.4+6626": {
+      "z_raw": 11.552,
+      "z_calibrated": 5.077,
+      "delta_flux_ujy": 139.6,
+      "sigma_stat_ujy": 12.1,
+      "percentile_abs_z_galaxies": 99.02,
+      "frac_real_galaxies_abs_zcal_ge_this": 0.0098,
+      "frac_null_galaxy_samples_abs_zcal_ge_this": 0.00587,
+      "n_real_galaxies_with_abs_zcal_ge_this": 37,
+      "n_null_galaxy_samples_with_abs_zcal_ge_this": 44
+    },
+    "RX J17584+6531": {
+      "z_raw": -3.411,
+      "z_calibrated": -1.499,
+      "delta_flux_ujy": -41.2,
+      "sigma_stat_ujy": 12.1,
+      "percentile_abs_z_galaxies": 92.85,
+      "frac_real_galaxies_abs_zcal_ge_this": 0.07149,
+      "frac_null_galaxy_samples_abs_zcal_ge_this": 0.04496,
+      "n_real_galaxies_with_abs_zcal_ge_this": 270,
+      "n_null_galaxy_samples_with_abs_zcal_ge_this": 337
+    },
+    "J175556.84+654051.8": {
+      "z_raw": 14.807,
+      "z_calibrated": 6.508,
+      "delta_flux_ujy": 193.6,
+      "sigma_stat_ujy": 13.1,
+      "percentile_abs_z_galaxies": 99.5,
+      "frac_real_galaxies_abs_zcal_ge_this": 0.00503,
+      "frac_null_galaxy_samples_abs_zcal_ge_this": 0.004,
+      "n_real_galaxies_with_abs_zcal_ge_this": 19,
+      "n_null_galaxy_samples_with_abs_zcal_ge_this": 30
+    },
+    "J180306.31+674930.6": {
+      "z_raw": -12.831,
+      "z_calibrated": -5.64,
+      "delta_flux_ujy": -188.4,
+      "sigma_stat_ujy": 14.7,
+      "percentile_abs_z_galaxies": 99.23,
+      "frac_real_galaxies_abs_zcal_ge_this": 0.00768,
+      "frac_null_galaxy_samples_abs_zcal_ge_this": 0.00467,
+      "n_real_galaxies_with_abs_zcal_ge_this": 29,
+      "n_null_galaxy_samples_with_abs_zcal_ge_this": 35
+    }
+  },
+  "top15_galaxies_by_abs_z_real": [
+    {
+      "designation": "J175810.56+675953.2",
+      "z_cal": -16.33,
+      "delta_flux_ujy": -1333.5,
+      "z_null25": -3.79,
+      "z_null26": 0.49
+    },
+    {
+      "designation": "J175503.79+675108.3",
+      "z_cal": -15.55,
+      "delta_flux_ujy": -2249.7,
+      "z_null25": NaN,
+      "z_null26": NaN
+    },
+    {
+      "designation": "J175925.49+654543.4",
+      "z_cal": 12.83,
+      "delta_flux_ujy": 868.0,
+      "z_null25": -3.29,
+      "z_null26": 1.03
+    },
+    {
+      "designation": "J180007.94+672736.3",
+      "z_cal": -10.94,
+      "delta_flux_ujy": -575.6,
+      "z_null25": -1.04,
+      "z_null26": 2.28
+    },
+    {
+      "designation": "J175051.27+672356.8",
+      "z_cal": 10.86,
+      "delta_flux_ujy": 818.7,
+      "z_null25": NaN,
+      "z_null26": 5.39
+    },
+    {
+      "designation": "J175705.84+675634.8",
+      "z_cal": -10.18,
+      "delta_flux_ujy": -868.5,
+      "z_null25": -1.22,
+      "z_null26": -2.58
+    },
+    {
+      "designation": "J175813.14+675836.3",
+      "z_cal": -9.41,
+      "delta_flux_ujy": -385.2,
+      "z_null25": -0.73,
+      "z_null26": 0.44
+    },
+    {
+      "designation": "J180259.20+673720.0",
+      "z_cal": -8.69,
+      "delta_flux_ujy": -299.8,
+      "z_null25": 2.88,
+      "z_null26": 0.9
+    },
+    {
+      "designation": "J180228.62+675343.7",
+      "z_cal": -8.28,
+      "delta_flux_ujy": -368.6,
+      "z_null25": -1.17,
+      "z_null26": 0.37
+    },
+    {
+      "designation": "J174800.23+663215.5",
+      "z_cal": 8.2,
+      "delta_flux_ujy": 351.2,
+      "z_null25": NaN,
+      "z_null26": -5.44
+    },
+    {
+      "designation": "J175549.36+674655.8",
+      "z_cal": -8.17,
+      "delta_flux_ujy": -524.7,
+      "z_null25": -5.33,
+      "z_null26": 1.2
+    },
+    {
+      "designation": "J175657.86+672948.5",
+      "z_cal": -8.17,
+      "delta_flux_ujy": -498.4,
+      "z_null25": -6.67,
+      "z_null26": -1.14
+    },
+    {
+      "designation": "J175132.17+665231.7",
+      "z_cal": -8.08,
+      "delta_flux_ujy": -301.3,
+      "z_null25": -9.08,
+      "z_null26": 10.81
+    },
+    {
+      "designation": "J174930.77+660646.2",
+      "z_cal": -8.04,
+      "delta_flux_ujy": -249.1,
+      "z_null25": 5.07,
+      "z_null26": 2.75
+    },
+    {
+      "designation": "J175648.46+672657.0",
+      "z_cal": 7.92,
+      "delta_flux_ujy": 409.0,
+      "z_null25": 7.57,
+      "z_null26": 9.0
+    }
+  ],
+  "note": "Epoch-series statistic per source, same photometry as step9o/step9c. Null = alternate exposures within each year. Not a blind detection statistic: z is not a survey rate. Calibration stars are the catalogue stars in the field, not the per-target local refs.",
+  "null_max_abs_zcal_galaxies": 24.632,
+  "real_max_abs_zcal_galaxies": 16.331
+}
