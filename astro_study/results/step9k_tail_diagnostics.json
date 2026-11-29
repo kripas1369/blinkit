@@ -1,0 +1,257 @@
+{
+  "elapsed_s": 392.5,
+  "pairs": [
+    {
+      "pair": 1,
+      "scale": 0.99742,
+      "star_mad": 0.0317,
+      "qa_kept": true
+    },
+    {
+      "pair": 2,
+      "scale": 0.99789,
+      "star_mad": 0.0333,
+      "qa_kept": true
+    },
+    {
+      "pair": 3,
+      "scale": 0.99394,
+      "star_mad": 0.0352,
+      "qa_kept": true
+    },
+    {
+      "pair": 4,
+      "scale": 0.9962,
+      "star_mad": 0.0322,
+      "qa_kept": true
+    },
+    {
+      "pair": 5,
+      "scale": 0.99895,
+      "star_mad": 0.0313,
+      "qa_kept": true
+    },
+    {
+      "pair": 6,
+      "scale": 0.99794,
+      "star_mad": 0.0358,
+      "qa_kept": true
+    }
+  ],
+  "galaxy_pass_count": 7,
+  "galaxy_pass_list": [
+    {
+      "designation": "J180306.31+674930.6",
+      "snr": 11.99,
+      "dm_mag": -0.477,
+      "n_pairs": 4
+    },
+    {
+      "designation": "J175515.77+662415.1",
+      "snr": -7.56,
+      "dm_mag": 0.635,
+      "n_pairs": 4
+    },
+    {
+      "designation": "J175556.84+654051.8",
+      "snr": 6.52,
+      "dm_mag": -0.262,
+      "n_pairs": 4
+    },
+    {
+      "designation": "J175916.14+653759.4",
+      "snr": -5.89,
+      "dm_mag": 0.54,
+      "n_pairs": 4
+    },
+    {
+      "designation": "J175131.72+674736.2",
+      "snr": 4.58,
+      "dm_mag": -0.248,
+      "n_pairs": 5
+    },
+    {
+      "designation": "J175301.51+663136.4",
+      "snr": 4.24,
+      "dm_mag": -0.203,
+      "n_pairs": 4
+    },
+    {
+      "designation": "J175944.21+654811.3",
+      "snr": -4.13,
+      "dm_mag": 0.57,
+      "n_pairs": 4
+    }
+  ],
+  "galaxy_z_sigma_MAD": 0.988,
+  "tail_by_flux": [
+    {
+      "flux_ujy": "200-400",
+      "n": 1790,
+      "frac_abs_z_ge3": 0.0078,
+      "n_abs_z_ge4": 5
+    },
+    {
+      "flux_ujy": "400-700",
+      "n": 616,
+      "frac_abs_z_ge3": 0.0179,
+      "n_abs_z_ge4": 3
+    },
+    {
+      "flux_ujy": "700-1500",
+      "n": 274,
+      "frac_abs_z_ge3": 0.0474,
+      "n_abs_z_ge4": 8
+    },
+    {
+      "flux_ujy": "1500-3000",
+      "n": 72,
+      "frac_abs_z_ge3": 0.0139,
+      "n_abs_z_ge4": 1
+    },
+    {
+      "flux_ujy": "3000-inf",
+      "n": 40,
+      "frac_abs_z_ge3": 0.1,
+      "n_abs_z_ge4": 2
+    }
+  ],
+  "tail_by_w1": [
+    {
+      "w1": "0-14.5",
+      "n": 342,
+      "frac_abs_z_ge3": 0.0263,
+      "n_abs_z_ge4": 2
+    },
+    {
+      "w1": "14.5-15.0",
+      "n": 414,
+      "frac_abs_z_ge3": 0.0072,
+      "n_abs_z_ge4": 2
+    },
+    {
+      "w1": "15.0-15.5",
+      "n": 1132,
+      "frac_abs_z_ge3": 0.0133,
+      "n_abs_z_ge4": 6
+    },
+    {
+      "w1": "15.5-16.0",
+      "n": 1524,
+      "frac_abs_z_ge3": 0.0112,
+      "n_abs_z_ge4": 10
+    },
+    {
+      "w1": "16.0-30",
+      "n": 160,
+      "frac_abs_z_ge3": 0.0063,
+      "n_abs_z_ge4": 0
+    }
+  ],
+  "named_candidates": [
+    {
+      "name": "RX J1747.4+6626",
+      "ra": 266.86322,
+      "dec": 66.43993,
+      "snr_pipeline": 2.97,
+      "dm_mag": -0.292,
+      "n_pairs": 3,
+      "passes_real_criteria": false,
+      "per_pair_df_ujy": [
+        91.1,
+        145.7,
+        285.6
+      ],
+      "mean_flux_ujy": 644.8,
+      "abs_z_percentile_in_galaxy_pop": 93.28
+    },
+    {
+      "name": "RX J17584+6531",
+      "ra": 269.60092,
+      "dec": 65.51875,
+      "snr_pipeline": -3.71,
+      "dm_mag": 0.215,
+      "n_pairs": 4,
+      "passes_real_criteria": false,
+      "per_pair_df_ujy": [
+        -76.3,
+        -101.6,
+        -134.6,
+        -54.1
+      ],
+      "mean_flux_ujy": 444.2,
+      "abs_z_percentile_in_galaxy_pop": 93.81
+    },
+    {
+      "name": "J175556.84+654051.8",
+      "ra": 268.98686,
+      "dec": 65.68109,
+      "snr_pipeline": 6.52,
+      "dm_mag": -0.262,
+      "n_pairs": 4,
+      "passes_real_criteria": true,
+      "per_pair_df_ujy": [
+        189.7,
+        159.1,
+        209.2,
+        181.2
+      ],
+      "mean_flux_ujy": 766.8,
+      "abs_z_percentile_in_galaxy_pop": 94.29
+    },
+    {
+      "name": "J180306.31+674930.6",
+      "ra": 270.776332,
+      "dec": 67.82517,
+      "snr_pipeline": 11.99,
+      "dm_mag": -0.477,
+      "n_pairs": 4,
+      "passes_real_criteria": true,
+      "per_pair_df_ujy": [
+        170.1,
+        409.3,
+        388.5,
+        437.0,
+        308.5
+      ],
+      "mean_flux_ujy": 969.3,
+      "abs_z_percentile_in_galaxy_pop": 94.44
+    },
+    {
+      "name": "J175944.21+654811.3",
+      "ra": 269.934235,
+      "dec": 65.803158,
+      "snr_pipeline": -4.13,
+      "dm_mag": 0.57,
+      "n_pairs": 4,
+      "passes_real_criteria": true,
+      "per_pair_df_ujy": [
+        -73.6,
+        -102.7,
+        -149.2,
+        -47.8
+      ],
+      "mean_flux_ujy": 198.0,
+      "abs_z_percentile_in_galaxy_pop": 93.97
+    },
+    {
+      "name": "J175515.77+662415.1",
+      "ra": 268.815738,
+      "dec": 66.404204,
+      "snr_pipeline": -7.56,
+      "dm_mag": 0.635,
+      "n_pairs": 4,
+      "passes_real_criteria": true,
+      "per_pair_df_ujy": [
+        -167.1,
+        -239.3,
+        -180.1,
+        156.9,
+        -130.0
+      ],
+      "mean_flux_ujy": 350.2,
+      "abs_z_percentile_in_galaxy_pop": 94.37
+    }
+  ],
+  "note": "Named candidates are measured as extra sources in the same frames. Their SNR uses the same criteria as the blind search, so 'passes_real_criteria' can be False even when |SNR| is large (e.g. dm or n_pairs)."
+}

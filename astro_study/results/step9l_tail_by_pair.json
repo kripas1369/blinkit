@@ -1,0 +1,508 @@
+{
+  "per_pair": [
+    {
+      "pair": 1,
+      "galaxies": {
+        "n": 2508,
+        "median": 0.027,
+        "sigma_MAD": 1.15,
+        "n_abs_ge3": 114,
+        "n_abs_ge4": 68
+      },
+      "stars": {
+        "n": 784,
+        "median": 0.003,
+        "sigma_MAD": 1.542,
+        "n_abs_ge3": 73,
+        "n_abs_ge4": 32
+      }
+    },
+    {
+      "pair": 2,
+      "galaxies": {
+        "n": 2408,
+        "median": 0.023,
+        "sigma_MAD": 1.186,
+        "n_abs_ge3": 119,
+        "n_abs_ge4": 74
+      },
+      "stars": {
+        "n": 745,
+        "median": 0.0,
+        "sigma_MAD": 1.603,
+        "n_abs_ge3": 67,
+        "n_abs_ge4": 29
+      }
+    },
+    {
+      "pair": 3,
+      "galaxies": {
+        "n": 2191,
+        "median": 0.015,
+        "sigma_MAD": 1.136,
+        "n_abs_ge3": 103,
+        "n_abs_ge4": 62
+      },
+      "stars": {
+        "n": 694,
+        "median": -0.01,
+        "sigma_MAD": 1.584,
+        "n_abs_ge3": 74,
+        "n_abs_ge4": 30
+      }
+    },
+    {
+      "pair": 4,
+      "galaxies": {
+        "n": 2144,
+        "median": -0.077,
+        "sigma_MAD": 1.226,
+        "n_abs_ge3": 105,
+        "n_abs_ge4": 49
+      },
+      "stars": {
+        "n": 700,
+        "median": 0.0,
+        "sigma_MAD": 1.59,
+        "n_abs_ge3": 55,
+        "n_abs_ge4": 14
+      }
+    },
+    {
+      "pair": 5,
+      "galaxies": {
+        "n": 2457,
+        "median": 0.03,
+        "sigma_MAD": 1.149,
+        "n_abs_ge3": 132,
+        "n_abs_ge4": 72
+      },
+      "stars": {
+        "n": 758,
+        "median": 0.0,
+        "sigma_MAD": 1.459,
+        "n_abs_ge3": 65,
+        "n_abs_ge4": 27
+      }
+    },
+    {
+      "pair": 6,
+      "galaxies": {
+        "n": 2213,
+        "median": 0.009,
+        "sigma_MAD": 1.085,
+        "n_abs_ge3": 103,
+        "n_abs_ge4": 59
+      },
+      "stars": {
+        "n": 672,
+        "median": 0.0,
+        "sigma_MAD": 1.587,
+        "n_abs_ge3": 53,
+        "n_abs_ge4": 23
+      }
+    }
+  ],
+  "galaxy_flux_bins": [
+    {
+      "flux_ujy": "200-400",
+      "n_galaxies": 1846,
+      "per_pair_pooled": {
+        "n": 6808,
+        "median": -0.004,
+        "sigma_MAD": 1.098,
+        "n_abs_ge3": 215,
+        "n_abs_ge4": 92
+      },
+      "galaxies_with_tail_in_ge2_pairs": 29,
+      "galaxies_with_tail_in_1_pair_only": 149
+    },
+    {
+      "flux_ujy": "400-700",
+      "n_galaxies": 636,
+      "per_pair_pooled": {
+        "n": 2408,
+        "median": 0.063,
+        "sigma_MAD": 1.324,
+        "n_abs_ge3": 176,
+        "n_abs_ge4": 93
+      },
+      "galaxies_with_tail_in_ge2_pairs": 32,
+      "galaxies_with_tail_in_1_pair_only": 95
+    },
+    {
+      "flux_ujy": "700-1500",
+      "n_galaxies": 285,
+      "per_pair_pooled": {
+        "n": 1051,
+        "median": -0.02,
+        "sigma_MAD": 1.528,
+        "n_abs_ge3": 131,
+        "n_abs_ge4": 93
+      },
+      "galaxies_with_tail_in_ge2_pairs": 30,
+      "galaxies_with_tail_in_1_pair_only": 46
+    },
+    {
+      "flux_ujy": "1500-3000",
+      "n_galaxies": 74,
+      "per_pair_pooled": {
+        "n": 272,
+        "median": 0.083,
+        "sigma_MAD": 1.486,
+        "n_abs_ge3": 33,
+        "n_abs_ge4": 23
+      },
+      "galaxies_with_tail_in_ge2_pairs": 7,
+      "galaxies_with_tail_in_1_pair_only": 16
+    },
+    {
+      "flux_ujy": "3000-inf",
+      "n_galaxies": 44,
+      "per_pair_pooled": {
+        "n": 159,
+        "median": -0.327,
+        "sigma_MAD": 2.476,
+        "n_abs_ge3": 48,
+        "n_abs_ge4": 37
+      },
+      "galaxies_with_tail_in_ge2_pairs": 13,
+      "galaxies_with_tail_in_1_pair_only": 11
+    }
+  ],
+  "multi_pair_tail_galaxies": [
+    {
+      "designation": "J175255.98+653252.2",
+      "flux_ujy": 1286.6,
+      "n_pairs_with_abs_z_ge3": 6,
+      "z_per_pair": [
+        -12.68,
+        28.08,
+        5.44,
+        4.54,
+        -11.94,
+        10.92
+      ]
+    },
+    {
+      "designation": "J175705.11+671820.9",
+      "flux_ujy": 3103.4,
+      "n_pairs_with_abs_z_ge3": 5,
+      "z_per_pair": [
+        -16.03,
+        -4.13,
+        9.26,
+        -8.02,
+        -5.39,
+        null
+      ]
+    },
+    {
+      "designation": "J180306.31+674930.6",
+      "flux_ujy": 969.3,
+      "n_pairs_with_abs_z_ge3": 4,
+      "z_per_pair": [
+        2.83,
+        6.57,
+        6.54,
+        null,
+        7.89,
+        5.55
+      ]
+    },
+    {
+      "designation": "J175515.77+662415.1",
+      "flux_ujy": 350.2,
+      "n_pairs_with_abs_z_ge3": 4,
+      "z_per_pair": [
+        null,
+        -3.52,
+        -5.41,
+        -3.53,
+        3.27,
+        -2.96
+      ]
+    },
+    {
+      "designation": "J175947.77+653539.0",
+      "flux_ujy": 9790.7,
+      "n_pairs_with_abs_z_ge3": 4,
+      "z_per_pair": [
+        1.94,
+        -14.01,
+        3.04,
+        -45.57,
+        -0.69,
+        -36.79
+      ]
+    },
+    {
+      "designation": "J175504.85+662825.3",
+      "flux_ujy": 1245.3,
+      "n_pairs_with_abs_z_ge3": 4,
+      "z_per_pair": [
+        13.92,
+        -10.78,
+        -5.97,
+        -19.1,
+        null,
+        null
+      ]
+    },
+    {
+      "designation": "J174954.91+664914.8",
+      "flux_ujy": 392.7,
+      "n_pairs_with_abs_z_ge3": 4,
+      "z_per_pair": [
+        4.54,
+        6.3,
+        -3.11,
+        -1.05,
+        5.11,
+        -0.66
+      ]
+    },
+    {
+      "designation": "J175420.18+653147.7",
+      "flux_ujy": 672.1,
+      "n_pairs_with_abs_z_ge3": 4,
+      "z_per_pair": [
+        -9.71,
+        8.55,
+        3.3,
+        1.12,
+        -11.71,
+        0.65
+      ]
+    },
+    {
+      "designation": "J174721.82+664530.6",
+      "flux_ujy": 683.1,
+      "n_pairs_with_abs_z_ge3": 4,
+      "z_per_pair": [
+        -5.0,
+        9.64,
+        2.46,
+        null,
+        27.15,
+        6.11
+      ]
+    },
+    {
+      "designation": "J175729.49+654325.1",
+      "flux_ujy": 560.5,
+      "n_pairs_with_abs_z_ge3": 4,
+      "z_per_pair": [
+        -0.57,
+        -5.02,
+        13.52,
+        null,
+        -3.15,
+        -11.85
+      ]
+    },
+    {
+      "designation": "J180359.43+651436.9",
+      "flux_ujy": 625.3,
+      "n_pairs_with_abs_z_ge3": 4,
+      "z_per_pair": [
+        null,
+        3.67,
+        3.35,
+        null,
+        10.79,
+        13.8
+      ]
+    },
+    {
+      "designation": "J175610.69+672735.9",
+      "flux_ujy": 349.0,
+      "n_pairs_with_abs_z_ge3": 4,
+      "z_per_pair": [
+        -10.79,
+        4.32,
+        2.57,
+        0.64,
+        -5.05,
+        -5.29
+      ]
+    },
+    {
+      "designation": "J180246.70+675927.3",
+      "flux_ujy": 1375.5,
+      "n_pairs_with_abs_z_ge3": 4,
+      "z_per_pair": [
+        -3.91,
+        4.3,
+        null,
+        -13.33,
+        10.86,
+        null
+      ]
+    },
+    {
+      "designation": "J181435.36+663424.1",
+      "flux_ujy": 1492.1,
+      "n_pairs_with_abs_z_ge3": 4,
+      "z_per_pair": [
+        -12.01,
+        2.79,
+        19.25,
+        -8.49,
+        -10.21,
+        null
+      ]
+    },
+    {
+      "designation": "J175534.86+663155.3",
+      "flux_ujy": 559.0,
+      "n_pairs_with_abs_z_ge3": 3,
+      "z_per_pair": [
+        null,
+        -7.79,
+        -3.5,
+        -1.02,
+        1.6,
+        -4.17
+      ]
+    },
+    {
+      "designation": "J174841.42+673302.8",
+      "flux_ujy": 752.2,
+      "n_pairs_with_abs_z_ge3": 3,
+      "z_per_pair": [
+        5.66,
+        5.05,
+        null,
+        null,
+        -14.72,
+        null
+      ]
+    },
+    {
+      "designation": "J175907.73+654155.1",
+      "flux_ujy": 1026.5,
+      "n_pairs_with_abs_z_ge3": 3,
+      "z_per_pair": [
+        12.94,
+        -1.94,
+        -4.65,
+        8.81,
+        null,
+        2.4
+      ]
+    },
+    {
+      "designation": "J174930.77+660646.2",
+      "flux_ujy": 903.3,
+      "n_pairs_with_abs_z_ge3": 3,
+      "z_per_pair": [
+        -8.23,
+        null,
+        2.84,
+        null,
+        -15.75,
+        -7.37
+      ]
+    },
+    {
+      "designation": "J175132.17+665231.7",
+      "flux_ujy": 793.7,
+      "n_pairs_with_abs_z_ge3": 3,
+      "z_per_pair": [
+        null,
+        -10.54,
+        null,
+        16.22,
+        null,
+        -18.04
+      ]
+    },
+    {
+      "designation": "J175312.40+670546.1",
+      "flux_ujy": 980.2,
+      "n_pairs_with_abs_z_ge3": 3,
+      "z_per_pair": [
+        4.4,
+        null,
+        null,
+        null,
+        -14.32,
+        5.39
+      ]
+    },
+    {
+      "designation": "J174807.87+655659.1",
+      "flux_ujy": 574.2,
+      "n_pairs_with_abs_z_ge3": 3,
+      "z_per_pair": [
+        4.17,
+        1.04,
+        5.51,
+        -8.5,
+        null,
+        -1.03
+      ]
+    },
+    {
+      "designation": "J175721.00+670532.7",
+      "flux_ujy": 361.7,
+      "n_pairs_with_abs_z_ge3": 3,
+      "z_per_pair": [
+        -5.17,
+        4.28,
+        null,
+        null,
+        6.05,
+        null
+      ]
+    },
+    {
+      "designation": "J175310.84+671943.3",
+      "flux_ujy": 4364.4,
+      "n_pairs_with_abs_z_ge3": 3,
+      "z_per_pair": [
+        -36.47,
+        null,
+        48.07,
+        null,
+        -1.85,
+        -11.93
+      ]
+    },
+    {
+      "designation": "J174844.36+670656.6",
+      "flux_ujy": 1649.8,
+      "n_pairs_with_abs_z_ge3": 3,
+      "z_per_pair": [
+        null,
+        10.96,
+        null,
+        null,
+        6.02,
+        6.69
+      ]
+    },
+    {
+      "designation": "J175102.06+654018.1",
+      "flux_ujy": 3187.3,
+      "n_pairs_with_abs_z_ge3": 3,
+      "z_per_pair": [
+        -9.01,
+        -5.32,
+        null,
+        2.39,
+        -10.84,
+        null
+      ]
+    }
+  ],
+  "per_pair_common_mode_faint_galaxy_median_z": [
+    -0.004,
+    0.004,
+    -0.005,
+    -0.048,
+    0.014,
+    0.011
+  ]
+}

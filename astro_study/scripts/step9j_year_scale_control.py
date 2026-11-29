@@ -72,7 +72,8 @@ def combine(df_mat, edf_mat, f25_mat, f26_mat, e25_mat, e26_mat, n_t):
             -9.9 if mu_df > 0 else +9.9)
         same = float(np.mean(np.sign(dfv) == np.sign(mu_df)))
         snr_arr[gi] = snr; dm_arr[gi] = dm; same_arr[gi] = same; npair_arr[gi] = n_ok
-        if f_mean > 200.0 and n_ok >= 3 and abs(snr) >= 4.0 and abs(dm) >= 0.12 and same >= 0.75:
+        # Same as step9_v2 transient criteria (no flux cut; the f_mean>200 cut applies only to the population dm stats)
+        if n_ok >= 3 and abs(snr) >= 4.0 and abs(dm) >= 0.12 and same >= 0.75:
             passed[gi] = True
     return snr_arr, dm_arr, same_arr, npair_arr, passed
 

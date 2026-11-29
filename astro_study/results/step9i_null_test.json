@@ -1,7 +1,7 @@
 {
-  "qa_applied": true,
+  "method": "step9j.combine (identical to step9_v2 transient criteria; no flux cut)",
   "n_galaxies": 3780,
-  "n_null_pairs": 6,
+  "n_null_pairs_requested": 6,
   "null_pair_scales": [
     1.00361,
     1.00319,
@@ -25,85 +25,85 @@
   "null_hits": [
     {
       "designation": "J180306.31+674930.6",
-      "snr": -9.89,
-      "dm_mag": 0.627,
+      "snr": -9.92,
+      "dm_mag": 0.477,
       "n_pairs": 4,
       "same_sign_frac": 1.0
     },
     {
       "designation": "J180037.98+671514.1",
-      "snr": -6.66,
-      "dm_mag": 0.378,
+      "snr": -6.77,
+      "dm_mag": 0.38,
       "n_pairs": 3,
       "same_sign_frac": 1.0
     },
     {
       "designation": "J180413.87+673353.1",
-      "snr": 6.34,
-      "dm_mag": -0.35,
+      "snr": 6.32,
+      "dm_mag": -0.388,
       "n_pairs": 4,
       "same_sign_frac": 1.0
     },
     {
       "designation": "J175946.19+653113.1",
-      "snr": 5.89,
-      "dm_mag": -0.457,
+      "snr": 5.88,
+      "dm_mag": -0.535,
       "n_pairs": 3,
       "same_sign_frac": 1.0
     },
     {
       "designation": "J174908.25+664324.3",
-      "snr": -5.73,
-      "dm_mag": 0.554,
+      "snr": -5.76,
+      "dm_mag": 0.481,
       "n_pairs": 3,
       "same_sign_frac": 1.0
     },
     {
       "designation": "J180237.98+654022.9",
-      "snr": -5.58,
-      "dm_mag": 0.689,
+      "snr": -5.62,
+      "dm_mag": 0.741,
       "n_pairs": 4,
       "same_sign_frac": 1.0
     },
     {
       "designation": "J181120.82+665335.1",
-      "snr": -5.12,
-      "dm_mag": 0.171,
+      "snr": -5.29,
+      "dm_mag": 0.177,
       "n_pairs": 3,
       "same_sign_frac": 1.0
     },
     {
       "designation": "J180212.00+673813.9",
       "snr": -4.76,
-      "dm_mag": 0.626,
+      "dm_mag": 0.524,
       "n_pairs": 3,
       "same_sign_frac": 1.0
     },
     {
       "designation": "J175451.48+670030.5",
-      "snr": -4.44,
-      "dm_mag": 0.329,
+      "snr": -4.46,
+      "dm_mag": 0.32,
       "n_pairs": 3,
       "same_sign_frac": 1.0
     },
     {
       "designation": "J175533.20+660658.4",
-      "snr": -4.41,
-      "dm_mag": 0.654,
+      "snr": -4.43,
+      "dm_mag": 0.606,
       "n_pairs": 4,
       "same_sign_frac": 1.0
     },
     {
       "designation": "J174944.79+655147.0",
-      "snr": -4.12,
-      "dm_mag": 0.376,
+      "snr": -4.14,
+      "dm_mag": 0.363,
       "n_pairs": 4,
       "same_sign_frac": 1.0
     },
     {
       "designation": "J174814.94+662350.1",
-      "snr": -4.12,
-      "dm_mag": 0.462,
+      "snr": -4.14,
+      "dm_mag": 0.459,
       "n_pairs": 3,
       "same_sign_frac": 1.0
     }
@@ -112,5 +112,18 @@
     "n_transients_qa_cut": 7,
     "n_positive": 4,
     "n_negative": 3
+  },
+  "star_control_null_pairs": {
+    "n_stars": 1166,
+    "n_hits": 1,
+    "hits": [
+      {
+        "ra": 271.28865,
+        "dec": 67.611988,
+        "snr": -6.02,
+        "dm_mag": 0.132,
+        "n_pairs": 3
+      }
+    ]
   }
 }

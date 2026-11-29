@@ -1,16 +1,14 @@
 #!/usr/bin/env python3
 """
-Step 9i: NULL test for the blind D4 transient search.
+Step 9i: NULL test for the blind D4 transient search (geometry-matched, 1-2 day pairs).
 
-Same measurement pipeline (step9_v2 functions, same calibrator-star flux scaling, same 3780 NDF galaxies,
-same transient criteria: n_pairs>=3, |SNR|>=4.0, |dm|>=0.12, >=75% pairs agree in sign), but the pairs are
-2025-only: early exposures (Apr-Oct 2025) paired with other early exposures 60-175 days later.
-No real change is expected on that timescale for the population, so any "transients" here estimate
-the false-positive rate of the pipeline.
+Rewritten to use EXACTLY the real pipeline's combination and criteria (step9j.combine, which mirrors
+step9_v2): same measurement, same star-based per-pair scale, same star-MAD QA (> 0.06 mag excluded),
+same 3-sigma clip, same S/N>=5-in-one-epoch prefilter, same transient criteria (n>=3, |SNR|>=4,
+|dm|>=0.12, >=75% sign agreement). No extra flux cut.
 
-Caveat (conservative): these pairs do NOT share roll angle or LVF wavelength, so colour-driven
-differences between frames add to the noise. A low false-positive rate here is therefore a strong result;
-a high rate would mean the null is too pessimistic and must be interpreted with care.
+Null pairs share (u, v) and LVF wavelength and are 0.05-2 days apart, so no real change is expected.
+Any hit is a pipeline false positive.
 """
 from __future__ import annotations
 
@@ -23,21 +21,14 @@ import numpy as np
 
 sys.path.insert(0, "/Users/kripaskhatiwadaicloud.com/blinkit/scratch/gap_study")
 import step9_v2_blind_d4_qa as s9  # noqa: E402
+import step9j_year_scale_control as s9j  # noqa: E402
 
 OUT_DIR = s9.OUT_DIR
 N_PAIRS = 6
-# APPLY_QA=True: exclude pairs with star MAD > 0.06 mag (matches real run). False: no-QA first pass.
-APPLY_QA = "--noqa" not in sys.argv
-OUT_NAME = "step9i_null_test.json" if APPLY_QA else "step9i_null_test_noqa.json"
+OUT_NAME = "step9i_null_test.json"
 
 
 def select_null_pairs(n_pairs: int = N_PAIRS):
-    """Geometry-matched NULL pairs: same (u,v) and LVF wavelength, separated by 0.05-2 days.
-
-    A 2025-vs-2026 annual pair is the only geometry-matched epoch difference that the real search can use,
-    so the null must be built from exposures that share the same sky geometry but are days apart. Over such
-    intervals no astrophysical change is expected, so any hit is a pipeline false positive.
-    """
     exps = s9.ds.fetch_target_metadata_band("blind_ndf_center_d4", s9.NDF_RA, s9.NDF_DEC, 4)
     centered = [e for e in exps if 0.25 <= e.u <= 0.75 and 0.25 <= e.v <= 0.75]
     early = sorted([e for e in centered if e.mjd < 60970.0], key=lambda e: e.mjd)
@@ -61,7 +52,6 @@ def select_null_pairs(n_pairs: int = N_PAIRS):
     s9.log(f"  NULL geometry-matched candidate pairs: {len(cands)}")
     cands.sort(key=lambda x: x[1].mjd)
     picked, used = [], set()
-    # spread across the season: one pair per ~12-day bin
     bins: dict[int, list] = {}
     for c in cands:
         bins.setdefault(int((c[1].mjd - 60780.0) // 12.0), []).append(c)
@@ -72,8 +62,7 @@ def select_null_pairs(n_pairs: int = N_PAIRS):
         if len(picked) >= n_pairs:
             break
     for i, (e1, e2) in enumerate(picked):
-        s9.log(f"    Null pair {i+1}: MJD {e1.mjd:.1f} (u={e1.u:.2f},v={e1.v:.2f},wl={e1.pred_wl_um:.2f}) <-> "
-               f"MJD {e2.mjd:.1f} (u={e2.u:.2f},v={e2.v:.2f},wl={e2.pred_wl_um:.2f}) | dt={e2.mjd-e1.mjd:.1f}d")
+        s9.log(f"    Null pair {i+1}: MJD {e1.mjd:.1f} <-> MJD {e2.mjd:.1f} | dt={e2.mjd-e1.mjd:.1f}d")
     return picked
 
 
@@ -88,82 +77,71 @@ def main():
 
     pairs = select_null_pairs()
     n_p = len(pairs)
-    df_mat = np.full((n_p, n_t), np.nan, dtype=np.float32)
-    edf_mat = np.full((n_p, n_t), np.nan, dtype=np.float32)
-    f_mat = np.full((n_p, n_t), np.nan, dtype=np.float32)
-    scales = []
-    star_mads = []
-    excluded = []
+    M = {k: np.full((n_p, n_t), np.nan, dtype=np.float64) for k in ("f1", "e1", "f2", "e2", "df", "edf")}
+    n_s = len(stars)
+    SM = {k: np.full((n_p, n_s), np.nan, dtype=np.float64) for k in ("f1", "e1", "f2", "e2", "df", "edf")}
+    scales, star_mads, excluded = [], [], []
     for pi, (e1, e2) in enumerate(pairs):
-        p1 = s9.TMP_DIR / f"null_p{pi}_a_{e1.obs_id}.fits"
-        p2 = s9.TMP_DIR / f"null_p{pi}_b_{e2.obs_id}.fits"
+        p1 = s9.TMP_DIR / f"null2_p{pi}_a_{e1.obs_id}.fits"
+        p2 = s9.TMP_DIR / f"null2_p{pi}_b_{e2.obs_id}.fits"
         s9.download_s3_fits(e1.s3_key, p1)
-        f1, e1f, sf1, _ = s9.measure_linear_flux_frame(p1, tgt_ra, tgt_dec, star_ra, star_dec)
+        f1, e1f, sf1, se1 = s9.measure_linear_flux_frame(p1, tgt_ra, tgt_dec, star_ra, star_dec)
         p1.unlink(missing_ok=True)
         s9.download_s3_fits(e2.s3_key, p2)
-        f2, e2f, sf2, _ = s9.measure_linear_flux_frame(p2, tgt_ra, tgt_dec, star_ra, star_dec)
+        f2, e2f, sf2, se2 = s9.measure_linear_flux_frame(p2, tgt_ra, tgt_dec, star_ra, star_dec)
         p2.unlink(missing_ok=True)
         ok = np.isfinite(sf1) & np.isfinite(sf2) & (sf1 > 1000.0) & (sf2 > 1000.0)
-        med_r = float(np.median(sf2[ok] / sf1[ok])) if ok.sum() >= 10 else 1.0
-        scales.append(round(med_r, 5))
-        # same star-scatter QA as the real run (step9_v2_blind_d4_qa): pair-level star MAD on matched calibrators
         ratios = sf2[ok] / sf1[ok]
+        med_r = float(np.median(ratios)) if ratios.size >= 10 else 1.0
         s_dm = -2.5 * np.log10(np.clip(ratios / med_r, 0.5, 2.0))
         s_mad = 1.4826 * float(np.median(np.abs(s_dm))) if s_dm.size else float("nan")
-        star_mads.append(round(s_mad, 4))
-        if (not APPLY_QA) or (not np.isfinite(s_mad)) or s_mad > 0.06:
-            s9.log(f"  null pair {pi+1}: star MAD {s_mad:.3f} -> {'EXCLUDED' if APPLY_QA else 'kept (no-QA run)'}")
-            if APPLY_QA:
-                excluded.append(pi + 1)
-                continue
+        scales.append(round(med_r, 5)); star_mads.append(round(s_mad, 4))
+        qa_bad = (not np.isfinite(s_mad)) or s_mad > 0.06
+        if qa_bad:
+            excluded.append(pi + 1)
+            s9.log(f"  null pair {pi+1}: star MAD {s_mad:.3f} -> EXCLUDED")
+            continue
         f2c, e2c = f2 / med_r, e2f / med_r
+        sf2c, se2c = sf2 / med_r, se2 / med_r
+        sboth = np.isfinite(sf1) & np.isfinite(sf2c) & (se1 > 0) & (se2c > 0)
+        SM["f1"][pi, sboth] = sf1[sboth]; SM["e1"][pi, sboth] = se1[sboth]
+        SM["f2"][pi, sboth] = sf2c[sboth]; SM["e2"][pi, sboth] = se2c[sboth]
+        SM["df"][pi, sboth] = sf2c[sboth] - sf1[sboth]
+        SM["edf"][pi, sboth] = np.hypot(se1[sboth], se2c[sboth])
         both = np.isfinite(f1) & np.isfinite(f2c) & (e1f > 0) & (e2c > 0)
-        df_mat[pi, both] = f2c[both] - f1[both]
-        edf_mat[pi, both] = np.hypot(e1f[both], e2c[both])
-        f_mat[pi, both] = f1[both]
-        s9.log(f"  null pair {pi+1}: scale={med_r:.4f} paired={int(both.sum())}")
+        M["f1"][pi, both] = f1[both]; M["e1"][pi, both] = e1f[both]
+        M["f2"][pi, both] = f2c[both]; M["e2"][pi, both] = e2c[both]
+        M["df"][pi, both] = f2c[both] - f1[both]
+        M["edf"][pi, both] = np.hypot(e1f[both], e2c[both])
+        s9.log(f"  null pair {pi+1}: scale={med_r:.4f} star_MAD={s_mad:.3f} paired={int(both.sum())}")
 
-    # same combination + criteria as step9_v2
+    snr, dm, same, npair, passed = s9j.combine(M["df"], M["edf"], M["f1"], M["f2"], M["e1"], M["e2"], n_t)
+    # SAME criteria applied to calibrator stars (constant sources) as a within-run control
+    s_snr, s_dm, s_same, s_np, s_pass = s9j.combine(SM["df"], SM["edf"], SM["f1"], SM["f2"], SM["e1"], SM["e2"], n_s)
+    star_hits = [{"ra": round(float(star_ra[i]), 6), "dec": round(float(star_dec[i]), 6),
+                  "snr": round(float(s_snr[i]), 2), "dm_mag": round(float(s_dm[i]), 3), "n_pairs": int(s_np[i])}
+                 for i in np.where(s_pass)[0]]
+    s9.log(f"  STAR control on the same null pairs: {len(star_hits)} hits from {n_s} stars")
     hits = []
-    for gi, t in enumerate(targets):
-        ok = np.isfinite(df_mat[:, gi]) & np.isfinite(edf_mat[:, gi]) & (edf_mat[:, gi] > 0)
-        if ok.sum() < 3:
-            continue
-        dfv = df_mat[ok, gi]; edf = edf_mat[ok, gi]
-        if ok.sum() >= 3:
-            med = float(np.median(dfv))
-            mad = max(1.4826 * float(np.median(np.abs(dfv - med))), float(np.median(edf)))
-            keep = np.abs(dfv - med) <= 3.0 * np.maximum(edf, mad)
-            if keep.sum() >= 2:
-                dfv, edf = dfv[keep], edf[keep]
-        wdf = 1.0 / edf ** 2
-        mu_df = float(np.sum(wdf * dfv) / np.sum(wdf))
-        err_stat = float(1.0 / math.sqrt(np.sum(wdf)))
-        err_scat = float(np.std(dfv, ddof=1) / math.sqrt(len(dfv))) if len(dfv) >= 2 else err_stat
-        err = math.hypot(max(err_stat, err_scat), 0.015 * float(np.nanmean(f_mat[ok, gi])))
-        snr = mu_df / err
-        f_mean = float(np.nanmean(f_mat[ok, gi]))
-        if f_mean <= 200.0:
-            continue
-        dm = -2.5 * math.log10(max(f_mean + mu_df, 1.0) / max(f_mean, 1.0))
-        same = float(np.mean(np.sign(dfv) == np.sign(mu_df)))
-        if len(dfv) >= 3 and abs(snr) >= 4.0 and abs(dm) >= 0.12 and same >= 0.75:
-            hits.append({"designation": t["designation"], "snr": round(snr, 2), "dm_mag": round(dm, 3),
-                         "n_pairs": int(len(dfv)), "same_sign_frac": round(same, 2)})
-
+    for gi in np.where(passed)[0]:
+        hits.append({"designation": targets[gi]["designation"], "snr": round(float(snr[gi]), 2),
+                     "dm_mag": round(float(dm[gi]), 3), "n_pairs": int(npair[gi]),
+                     "same_sign_frac": round(float(same[gi]), 2)})
     n_pos = sum(1 for h in hits if h["snr"] > 0)
-    n_neg = len(hits) - n_pos
     summary = {
-        "qa_applied": APPLY_QA, "n_galaxies": n_t, "n_null_pairs": n_p,
-        "null_pair_scales": scales, "null_pair_star_mad_mag": star_mads, "qa_excluded_pair_numbers": excluded,
-        "n_null_hits": len(hits), "n_positive": n_pos, "n_negative": n_neg,
+        "method": "step9j.combine (identical to step9_v2 transient criteria; no flux cut)",
+        "n_galaxies": n_t, "n_null_pairs_requested": n_p,
+        "null_pair_scales": scales, "null_pair_star_mad_mag": star_mads,
+        "qa_excluded_pair_numbers": excluded,
+        "n_null_hits": len(hits), "n_positive": n_pos, "n_negative": len(hits) - n_pos,
         "null_hits": sorted(hits, key=lambda h: -abs(h["snr"])),
         "real_run_for_comparison": {"n_transients_qa_cut": 7, "n_positive": 4, "n_negative": 3},
+        "star_control_null_pairs": {"n_stars": int(n_s), "n_hits": len(star_hits), "hits": star_hits},
     }
     (OUT_DIR / OUT_NAME).write_text(json.dumps(summary, indent=2))
-    s9.log(f"NULL TEST (QA={APPLY_QA}): {len(hits)} false transients from {n_t} galaxies with {n_p} 2025-only pairs "
-           f"(positive {n_pos}, negative {n_neg}); excluded pairs {excluded}")
-    for h in summary["null_hits"][:20]:
+    s9.log(f"NULL TEST (fixed criteria): {len(hits)} hits from {n_t} galaxies with {n_p} pairs "
+           f"(positive {n_pos}, negative {len(hits)-n_pos}); excluded pairs {excluded}")
+    for h in summary["null_hits"]:
         s9.log(f"  {h}")
     s9.log(f"saved {OUT_NAME}")
 

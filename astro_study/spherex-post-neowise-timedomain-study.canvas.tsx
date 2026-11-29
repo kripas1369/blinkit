@@ -64,7 +64,7 @@ const DISCOVERIES: DiscoveryTarget[] = [
     ztfAmpG: "1.11 mag (18.09 -> 19.20 -> 18.81)",
     ztfColorSlope: "dg/dr = 1.42, r_bwb = +0.919, alpha = -0.08",
     neowiseAmp: "dW1 = 1.04m (108s), dW2 = 1.03m (64s)",
-    spxDiffD4: "-0.208 +/- 0.019 mag (-10.92 sigma); first->last -0.321m (-7.79s)",
+    spxDiffD4: "Split-epoch coadd (step3, unmatched geometry): -0.208 +/- 0.019 mag (-10.92 sigma). NOT reproduced by roll-locked pairs: +2.97 sigma from 3 usable pairs (dm -0.29 mag)",
     spxDiffD6: "-0.066 +/- 0.068 mag (-0.96 sigma); hotter inner rim leads",
     starRms: "0.0102 mag (5-star drift -0.0066m)",
     iccfW1Rest: "106 (-44/+35) d rest, cubic-detrended FR/RSS (R = 0.089 pc); deg-2/4 detrend give 101/97 d. Undetrended 126 d was trend-driven. Lyu+19 prediction 148 d; self-consistency (step 16): lag implies AGN = 49% of high-state 5100 A light, allowed range >= 45% (consistent, 53% of MC draws).",
@@ -75,8 +75,8 @@ const DISCOVERIES: DiscoveryTarget[] = [
     tDustVar: "1,301 K (NEOWISE) | 2026-2025 D4 +193 uJy (+10.5s)",
     timescales: "log M_BH ~ 7.4, t_th = 0.08 yr, t_front = 1.6 yr, t_visc = 32 yr",
     summary:
-      "Changing-look AGN turn-off (2018-2024: -1.11 mag ZTF g, -1.04 mag W1, downward Stern crossing), followed by a candidate re-ignition: ZTF g brightened -0.34 mag from 2024.94, and a -10.92 sigma same-exposure differential SPHEREx D4 surge appears in one annual (2025 vs 2026) pair while 5 local stars stayed flat to 0.010 mag. The D4 signal comes from a single roll-locked annual pair and has not been tested against the geometry-matched null (see section 4), so it is a candidate, not a confirmed re-ignition.",
-    tone: "info",
+      "Changing-look AGN turn-off (2018-2024: -1.11 mag ZTF g, -1.04 mag W1, downward Stern crossing), followed by a possible re-ignition: ZTF g brightened -0.34 mag from 2024.94. The -10.92 sigma SPHEREx D4 surge in the original analysis comes from a split-epoch coadd (all 2025 exposures vs all 2026 exposures, no roll or LVF matching), so its calibration is not the roll-locked calibration. In the roll-locked pipeline, the target is covered by only 3 of 6 pairs and gives +2.97 sigma (dm -0.29 mag). Its 2026 flux rises across those pairs (660, 710, 826 uJy) while 2025 is flat (569, 564, 540 uJy). This is a lead that needs more 2026 epochs, not a confirmed re-ignition.",
+    tone: "warning",
   },
   {
     id: "ndf_j175824",
@@ -328,7 +328,7 @@ export default function SpherexPostNeowiseStudyCanvas() {
       {/* Headline Metrics */}
       <Grid columns={4} gap={16}>
         <Stat label="Blind RLD-LVF (+365d) Galaxies" value="6,251" tone="info" />
-        <Stat label="RX J1747 candidate re-ignition (5-Star Diff D4, single annual pair)" value="-10.92 sigma" tone="info" />
+        <Stat label="RX J1747 D4 split-epoch coadd (not reproduced in roll-locked pairs: +2.97 sigma)" value="-10.92 sigma" tone="warning" />
         <Stat label="RX J17584 detrended W1 lag, rest (Lyu+19 total-light 285 d)" value="144 d (-38/+37)" tone="warning" />
         <Stat label="Blind candidate 2MASS J175556 (D4; not null-confirmed)" value="-9.98 sigma" tone="warning" />
       </Grid>
@@ -500,7 +500,7 @@ export default function SpherexPostNeowiseStudyCanvas() {
    2.2 Same-Exposure 5-Star Differential SPHEREx Photometry (0.007-0.013 mag RMS)
    2.3 Roll-Locked Annual Differential LVF (RLD-LVF, dt = 365.25d) Blind Search Technique
 3. Changing-Look AGN & Stratified Dust Reverberation:
-   3.1 RX J1747.4+6626: Turn-Off to Candidate 2025 ZTF + 2026 SPHEREx (-10.9s, single annual pair) Re-Ignition
+   3.1 RX J1747.4+6626: ZTF Turn-Off; 2026 SPHEREx D4 re-ignition is a lead only (coadd -10.9s not reproduced; roll-locked pairs +2.97s from 3 pairs)
    3.2 RX J17584+6531: 2.19-mag Optical Collapse, Detrended 144 d W1 Lag vs 285 d Lyu+19 Prediction & 1,306 K Torus Cooling
    3.3 Accretion Disk Timescales (t_th / t_front vs t_visc) & Blazar Zero-Lag Control
 4. Blind 6,251-Galaxy RLD-LVF Post-NEOWISE Survey:
@@ -539,8 +539,10 @@ export default function SpherexPostNeowiseStudyCanvas() {
             (4) Blind D6 16-yr candidate vetting (step 8b v2, all 106 candidates, no early stop): 80 rejected as blends, 26 isolated. Of the 26, 17 are SIMBAD-matched, and the 3 with NEOWISE variability (dW2 &gt; 0.3 mag) are all known AGN/QSOs (QSO B1803+6737, SIK2013 J180522.6+654744). The 26 share a common SPHEREx-minus-NEOWISE offset of -0.72 mag (MAD 0.18): a systematic, not 26 transients.
             (5) SPHEREx 2026-2025 variable blackbody fits (1,306 K RX J17584; 2,280 K J175556) are single-epoch-pair spectral fits, not multi-epoch spectral time series.
             (6) Calibration QA failure found in the blind NDF scan: matched pair 7 has a flux-scale ratio of 0.936 and calibrator-star MAD 0.179 mag (other 12 pairs: 0.025-0.037). The v2 rerun (step9_v2_blind_d4_qa.py) drops it: 9 original transients become 7 (4 lost, 2 new). After the 22 arcsec neighbor cut, exactly one survives, 2MASS J175556 (+184.9 +/- 28.3 uJy, +6.5 sigma from six pairs, same sign in all of them). The outburst is not produced by the bad pair. Correction: 2MASS J175556 has 4 usable pairs (not 6) in the QA-cut run (pair_dfs +190, +159, +209, +181 uJy).
-            (7) NULL TEST (step9i, scratch/gap_study/step9i_null_test.json): the blind pipeline was run on 6 geometry-matched exposure pairs taken 1-2 days apart (same u,v and wavelength, calibration tight, scales 0.995-1.004, none excluded). It produced 12 hits in 3,780 galaxies (~0.3%), as many as the real blind run's 7. The strongest real candidate, J180306.31+674930.6 (+12 sigma brightening), appears in the null with the opposite sign (-9.9 sigma, fading 0.63 mag). Two cautions on what the null can show: it tests noise only over 1-2 days, not year-scale calibration or systematics between the 2025 and 2026 epochs; and 2025-only pairs 60-175 days apart are not usable as a null because their star calibration scatter is 0.21-0.36 mag. Conclusion: the blind D4 candidates are not confirmed.
-            (8) YEAR-SCALE CONTROL (step9j, same six 2025-2026 pairs, same QA and criteria): calibrator stars give a z-scatter of 0.79 with zero beyond |z| of 4 (0.07 expected), so the per-source noise model holds for point sources. Galaxies have a core scatter of 0.99 but a heavy tail: 20 beyond |z| of 4 (0.2 expected) and 45 beyond |z| of 3 (10 expected). The same heavy tail appears at 1-2 days in the null, so it is not specific to the annual epochs. Galaxy-specific (extended-source) systematics are the most likely cause, and the blind hits are drawn from that tail. This control reproduces the pair calibration exactly, but passes 6 galaxies instead of 7 (J175944.21+654811.3 at SNR -4.13 drops out); the cause is not yet traced.
+            (7) NULL TEST (step9i, scratch/gap_study/step9i_null_test.json): the blind pipeline was run on 6 geometry-matched exposure pairs taken 1-2 days apart (same u,v and wavelength, calibration tight, scales 0.995-1.004, none excluded). It produced 12 hits in 3,780 galaxies (~0.3%), as many as the real blind run's 7. The strongest real candidate, J180306.31+674930.6 (+12 sigma brightening), appears in the null with the opposite sign (-9.9 sigma, fading 0.63 mag). Two cautions on what the null can show: it tests noise only over 1-2 days, not year-scale calibration or systematics between the 2025 and 2026 epochs; and 2025-only pairs 60-175 days apart are not usable as a null because their star calibration scatter is 0.21-0.36 mag. Star control on the same null pairs with the same criteria: 1 hit in 1,166 stars (0.09 percent) versus 12 in 3,780 galaxies (0.32 percent). The star rate predicts about 3 galaxy hits, so the excess is galaxy-specific. Conclusion: the blind D4 candidates are not confirmed.
+            (8) YEAR-SCALE CONTROL (CORRECTED; supersedes the earlier version of this caveat) (step9j, same six 2025-2026 pairs, same QA and criteria): per pair, the residuals (df/edf) have robust scatter of about 1.15 for galaxies and about 1.5 for calibrator stars, and 2 to 5 percent of both lie beyond |z| of 4 in every pair (Gaussian: 0.006 percent). So the quoted per-pair errors are too small for both source types. The earlier claim that the noise model holds for point sources was wrong: the combined star z looked small only because of the 1.5 percent systematic floor. Galaxies still show an excess over stars at year scale: 7 pass the criteria versus 0 expected from the star rate. Galaxies with a tail in two or more pairs number 111, versus about 89 if pairs were independent (not conclusive, since pairs share geometry). The galaxy tail is strongest at 700-1500 uJy (4.7 percent beyond |z| of 3).
+            (9) RX J1747.4+6626 CHECK. The roll-locked pipeline covers it in only 3 of 6 pairs (pairs 2, 4, 6 fall outside its frames). Those 3 give +2.97 sigma (df +91, +146, +286 uJy; dm -0.29 mag), not -10.92 sigma. The -10.92 sigma comes from the split-epoch coadd in step3_spherex_timedomain.py, which pools all 2025 against all 2026 exposures without geometry matching. A per-frame light curve (step9m) could not resolve it: frame-to-frame star scatter is 0.11-0.26 mag, and the network dropped after 15 frames, leaving one 2026 point. Verdict: not reproduced.
+            (10) REPLICA FIX. The earlier null (step9i) and year-scale control (step9j, step9k) applied an extra flux cut (f_mean above 200 uJy) that the real search does not use. They now use the real criteria. The galaxy count reproduces the real run exactly (7). The null with the fixed criteria still gives 12 hits. The superseded null file is kept as step9i_null_test_fmean200cut_SUPERSEDED.json.
           </Callout>
         </Stack>
       </Grid>
