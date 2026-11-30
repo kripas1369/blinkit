@@ -116,9 +116,9 @@ Roll-locked vs unpaired systematics (0.03 vs 0.16 mag), multi-det false-positive
 
 ## Suggested order for the next working session
 
-1. Expand B2 Discussion with t_th / t_front numbers from STATUS §9.
-2. Add reference list + retry SIMBAD when CDS is back.
+1. Polish `PAPER1_DRAFT_RXJ1747.md` prose toward submission (Discussion + refs now filled; NED catalog refs added).
+2. Retry SIMBAD when CDS is back (NED already recovered 8 catalog refs; none are lag/CL papers).
 3. Optional B3: request 2026 spectrum.
-4. Polish figures/captions for journal style if needed.
+4. Optional: journal-style figure polish / LaTeX conversion.
 
-**Immediate next action:** fill Discussion timescales + references in `PAPER1_DRAFT_RXJ1747.md`.
+**Immediate next action:** prose polish / LaTeX, or B3 spectrum request text.

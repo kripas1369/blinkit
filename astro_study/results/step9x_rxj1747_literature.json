@@ -29,16 +29,21 @@
     }
   ],
   "ned": {
-    "status": "error",
-    "error": "HTTP Error 400: Bad Request"
+    "status": "ok_2026-11-30",
+    "preferred_name": "GALEXASC J174727.20+662623.5",
+    "objid": 7581885,
+    "redshift": 0.1391,
+    "n_references": 8,
+    "reference_file": "astro_study/results/raw/ned_rxj1747_refs.json",
+    "note": "8 NED refs are ROSAT NEP / LQAC / catalog papers; none are dust-lag or CL time-domain studies."
   },
   "papers_mentioning_object": [],
   "verdict": {
     "prior_dust_lag_paper_found": false,
-    "note": "Scan arXiv hits for dust/reverberation/lag dedicated to this object.",
+    "note": "arXiv + NED bibliography checked; SIMBAD still down.",
     "prior_dust_lag_or_clagn_hits": [],
-    "summary": "No arXiv paper found that measures a dust reverberation lag or changing-look classification specifically for RX J1747.4+6626. Object may still appear in X-ray/ROSAT catalogs without time-domain analysis.",
-    "simbad_status": "error"
+    "summary": "No arXiv or NED-listed paper measures a dust reverberation lag or changing-look classification specifically for RX J1747.4+6626. Object appears in ROSAT NEP / LQAC catalog literature only.",
+    "simbad_status": "CDS unavailable 2026-11-30"
   },
   "arxiv_extra": [
     {

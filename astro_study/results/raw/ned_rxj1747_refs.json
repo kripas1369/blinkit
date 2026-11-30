@@ -1,0 +1,45 @@
+{
+  "query": "RX J1747.4+6626",
+  "ned_preferred_name": "GALEXASC J174727.20+662623.5",
+  "ned_objid": 7581885,
+  "ned_redshift": 0.1391,
+  "ned_redshift_ref": "2003ApJS..149...29G",
+  "n_references": 8,
+  "retrieved": "2026-11-30",
+  "simbad_status": "CDS still unavailable",
+  "references": [
+    {
+      "bibcode": "2015A&A...583A..75S",
+      "note": "LQAC-3 / quasar catalog cross-ID (Souchay+); not a dust-lag paper"
+    },
+    {
+      "bibcode": "2012A&A...537A..99S",
+      "note": "LQAC-2 catalog (Souchay+); not a dust-lag paper"
+    },
+    {
+      "bibcode": "2009A&A...505..385A",
+      "note": "NED-listed catalog paper; not a dust-lag / CL-AGN study of this object"
+    },
+    {
+      "bibcode": "2009A&A...494..799S",
+      "note": "LQAC catalog (Souchay+); not a dust-lag paper"
+    },
+    {
+      "bibcode": "2006ApJS..162..304H",
+      "note": "Henry+ ROSAT NEP optical identification paper (catalog context)"
+    },
+    {
+      "bibcode": "2004ApJ...617..192M",
+      "note": "Mullis+ NEP / X-ray cluster or AGN context; not dust reverberation"
+    },
+    {
+      "bibcode": "2003ApJS..149...29G",
+      "note": "Gioia+ ROSAT North Ecliptic Pole Survey X-ray catalog (redshift source in NED)"
+    },
+    {
+      "bibcode": "2000IAUC.7432B...1V",
+      "note": "IAU Circular; not a dust-lag paper"
+    }
+  ],
+  "verdict": "NED lists 8 catalog / survey references. None are dedicated dust-reverberation lag or changing-look time-domain papers for RX J1747.4+6626. Consistent with arXiv scan (step9x)."
+}

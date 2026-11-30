@@ -69,9 +69,30 @@ Z_coh(D1–D4) = +8.05. Optical: Δg = −0.41 mag, Δr = −0.29 mag (2024.5→
 
 ## 6. Discussion
 
-The 2018–2024 optical and W1 fade followed by 2025–2026 re-brightening is consistent with a CL-AGN cycle in a known Sy1. The lag–mass match argues that the mid-IR response is dust reprocessing at the expected hot-dust scale (~0.09 pc from τ_rest). Timescales should be compared to thermal and front-propagation estimates in the final draft (t_th / t_front; numbers TBD from STATUS §9).
+### 6.1 Changing-look cycle
 
-**What we do not claim:** a new AGN; a spectroscopic CL confirmation in 2026 (no new spectrum yet); that D3 or D5 alone drive the result.
+The 2018–2024 optical and W1 fade (−1.11 mag in ZTF g; −1.04 mag in W1) followed by 2025–2026 re-brightening is consistent with a CL-AGN cycle in a known Sy1. Optical and near/mid-IR move together in sense and year-scale timing (**Figure 1**); the SPHEREx roll-locked SED (**Figure 3**) shows the rise is not confined to a single detector.
+
+### 6.2 Dust size and Lyu+19
+
+The rest-frame W1 lag implies a light-travel dust radius R_dust = c τ_rest ≈ **0.089 pc** (step15). That size matches the Lyu et al. (2019) prediction from the DESI virial mass to ~2% (**Figure 2**). The earlier total-light Lyu+19 estimate (~148 d) over-predicted because it ignored the variable AGN fraction; the DESI-calibrated L_bol-based prediction (107.6 d) is the one we quote.
+
+### 6.3 Disk timescales (order-of-magnitude)
+
+For a thin disc at ~100 R_g with α = 0.05 and H/R = 0.05 (step7b physics table; log M_BH ≈ 7.3–7.4):
+
+| Timescale | Value | vs observed CL cycle (~6 yr fade; ~1–2 yr re-brightening) |
+|---|---|---|
+| t_dyn | ~1.5 d | far too short |
+| t_th (thermal) | ~0.08 yr | too short for the multi-year fade |
+| t_front (heating/cooling front) | ~1.6 yr | comparable to the re-brightening window |
+| t_visc | ~32 yr | longer than the observed fade |
+
+The year-scale continuum change is therefore too slow for local thermal adjustment at 100 R_g and too fast for a pure local viscous time there; a propagating front (or a change in accretion rate that crosses the UV-emitting region on ~year scales) is the more natural match. The MIR lag itself remains a geometric light-travel delay, not a disk viscous time.
+
+### 6.4 What we do not claim
+
+A new AGN; a spectroscopic CL confirmation in 2026 (DESI spectra are 2021 only); that D3 or D5 alone drive the multi-detector result.
 
 ---
 
@@ -81,13 +102,35 @@ The 2018–2024 optical and W1 fade followed by 2025–2026 re-brightening is co
 2. D5 uses MAD ≤ 0.12; 8/1150 stars reach |SNR| ≥ 3.71 — supportive only.
 3. D2/D4 aperture ratios are low; see §5.
 4. No 2026 optical spectrum yet (optional upgrade).
-5. SIMBAD bibliography still unavailable at drafting; arXiv shows no prior dust-lag paper naming this object (`step9x`).
+5. SIMBAD still unavailable; NED lists 8 catalog refs (ROSAT NEP / LQAC) and none are dust-lag or CL time-domain papers; arXiv likewise clear (`step9x` + `raw/ned_rxj1747_refs.json`).
 
 ---
 
 ## 8. Conclusions
 
 RX J1747.4+6626 shows a DESI-calibrated Lyu+19-consistent W1 lag and a coherent SPHEREx multi-detector 2025–2026 re-brightening confirmed in the optical. This is a publishable case study of dust reverberation and re-ignition in a known Sy1, not a discovery paper.
+
+---
+
+## References (starter list; to be completed in journal style)
+
+**Methods / context**
+- Greene, J. E., & Ho, L. C. 2005, ApJ, 630, 122
+- Lyu, J., Rieke, G. H., & Smith, P. S. 2019, ApJ, 886, 33
+- Peterson, B. M., et al. 1998, PASP, 110, 660 (ICCF / FR/RSS methods)
+- Mainzer, A., et al. 2014, ApJ, 792, 30 (NEOWISE)
+- Bellm, E. C., et al. 2019, PASP, 131, 018002 (ZTF)
+- DESI Collaboration 2024/2025, DESI DR1 papers (zpix / emfit / agngal)
+- Crill, B. P., et al. 2020, SPIE (SPHEREx overview; replace with DR1 data paper when citing photometry)
+- Förster, F., et al. 2021, AJ (ALeRCE broker; confirm exact citation)
+
+**Object catalog history (NED; not prior lag papers)**
+- Gioia, I. M., et al. 2003, ApJS, 149, 29 (ROSAT NEP; NED redshift ref `2003ApJS..149...29G`)
+- Henry, J. P., et al. 2006, ApJS, 162, 304 (`2006ApJS..162..304H`)
+- Mullis, C. R., et al. 2004, ApJ, 617, 192 (`2004ApJ...617..192M`)
+- Souchay, J., et al. LQAC series (`2009A&A...494..799S`, `2012A&A...537A..99S`, `2015A&A...583A..75S`)
+
+SIMBAD bibliography still pending CDS recovery.
 
 ---
 
