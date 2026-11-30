@@ -1,0 +1,711 @@
+{
+  "target": "RX J1747.4+6626",
+  "alerce_oids": [
+    "ZTF18aawihcn",
+    "ZTF25aceqzsh"
+  ],
+  "n_detections": 1447,
+  "mjd_range": [
+    58313.24601850007,
+    61076.51068289997
+  ],
+  "year_range": [
+    2018.532,
+    2026.097
+  ],
+  "rebrightening": {
+    "g_2024p5": {
+      "band": "g",
+      "year": 2024.5,
+      "n": 116,
+      "wmean": 19.031,
+      "median": 19.033,
+      "sd": 0.066,
+      "err_of_mean": 0.0062,
+      "mjd_mean": 60475.83
+    },
+    "g_2026p0": {
+      "band": "g",
+      "year": 2026.0,
+      "n": 9,
+      "wmean": 18.624,
+      "median": 18.614,
+      "sd": 0.06,
+      "err_of_mean": 0.0283,
+      "mjd_mean": 61061.08
+    },
+    "r_2024p5": {
+      "band": "r",
+      "year": 2024.5,
+      "n": 36,
+      "wmean": 18.528,
+      "median": 18.532,
+      "sd": 0.042,
+      "err_of_mean": 0.0106,
+      "mjd_mean": 60496.96
+    },
+    "r_2026p0": {
+      "band": "r",
+      "year": 2026.0,
+      "n": 11,
+      "wmean": 18.235,
+      "median": 18.236,
+      "sd": 0.026,
+      "err_of_mean": 0.0163,
+      "mjd_mean": 61063.7
+    },
+    "delta_g": -0.407,
+    "delta_r": -0.293,
+    "note": "negative delta = brightening"
+  },
+  "spherex_d1_roll_locked": {
+    "detector": "D1",
+    "wl_um": 0.97,
+    "f25_ujy": 263.7,
+    "f26_ujy": 326.0,
+    "df_ujy": 61.8,
+    "err_ujy": 25.1,
+    "dm_mag": -0.23,
+    "snr": 2.46,
+    "m_ab_2025": 17.847,
+    "m_ab_2026": 17.617,
+    "note": "AB from 23.9-2.5log10(f_uJy); SPHEREx native is MJy/sr aperture sum, not identical to ZTF PSF mag. Use for timeline shape only, not absolute colour."
+  },
+  "comparison": {
+    "optical_g_brightening_mag": 0.407,
+    "spherex_d1_brightening_mag": 0.23,
+    "note": "Both show brightening 2025->2026; absolute mag systems differ (ZTF PSF vs SPHEREx aperture AB). Direction and timescale agree."
+  },
+  "quarters": [
+    {
+      "band": "g",
+      "year": 2018.5,
+      "n": 6,
+      "wmean": 18.183,
+      "median": 18.181,
+      "sd": 0.027,
+      "err_of_mean": 0.0118,
+      "mjd_mean": 58329.33
+    },
+    {
+      "band": "g",
+      "year": 2018.75,
+      "n": 7,
+      "wmean": 18.327,
+      "median": 18.352,
+      "sd": 0.044,
+      "err_of_mean": 0.0161,
+      "mjd_mean": 58383.05
+    },
+    {
+      "band": "g",
+      "year": 2019.0,
+      "n": 4,
+      "wmean": 18.369,
+      "median": 18.369,
+      "sd": 0.026,
+      "err_of_mean": 0.0297,
+      "mjd_mean": 58504.55
+    },
+    {
+      "band": "g",
+      "year": 2019.25,
+      "n": 8,
+      "wmean": 18.32,
+      "median": 18.333,
+      "sd": 0.072,
+      "err_of_mean": 0.0147,
+      "mjd_mean": 58589.56
+    },
+    {
+      "band": "g",
+      "year": 2019.5,
+      "n": 27,
+      "wmean": 18.368,
+      "median": 18.415,
+      "sd": 0.092,
+      "err_of_mean": 0.0093,
+      "mjd_mean": 58691.7
+    },
+    {
+      "band": "g",
+      "year": 2019.75,
+      "n": 91,
+      "wmean": 18.35,
+      "median": 18.351,
+      "sd": 0.058,
+      "err_of_mean": 0.0057,
+      "mjd_mean": 58752.82
+    },
+    {
+      "band": "g",
+      "year": 2020.0,
+      "n": 13,
+      "wmean": 18.3,
+      "median": 18.308,
+      "sd": 0.087,
+      "err_of_mean": 0.0144,
+      "mjd_mean": 58852.09
+    },
+    {
+      "band": "g",
+      "year": 2020.25,
+      "n": 36,
+      "wmean": 18.321,
+      "median": 18.425,
+      "sd": 0.12,
+      "err_of_mean": 0.007,
+      "mjd_mean": 58951.85
+    },
+    {
+      "band": "g",
+      "year": 2020.5,
+      "n": 64,
+      "wmean": 18.546,
+      "median": 18.561,
+      "sd": 0.054,
+      "err_of_mean": 0.0073,
+      "mjd_mean": 59030.92
+    },
+    {
+      "band": "g",
+      "year": 2020.75,
+      "n": 35,
+      "wmean": 18.516,
+      "median": 18.517,
+      "sd": 0.06,
+      "err_of_mean": 0.0115,
+      "mjd_mean": 59121.14
+    },
+    {
+      "band": "g",
+      "year": 2021.0,
+      "n": 8,
+      "wmean": 18.657,
+      "median": 18.669,
+      "sd": 0.065,
+      "err_of_mean": 0.0268,
+      "mjd_mean": 59237.35
+    },
+    {
+      "band": "g",
+      "year": 2021.25,
+      "n": 28,
+      "wmean": 18.781,
+      "median": 18.81,
+      "sd": 0.092,
+      "err_of_mean": 0.0181,
+      "mjd_mean": 59310.91
+    },
+    {
+      "band": "g",
+      "year": 2021.5,
+      "n": 36,
+      "wmean": 18.808,
+      "median": 18.834,
+      "sd": 0.071,
+      "err_of_mean": 0.0155,
+      "mjd_mean": 59399.79
+    },
+    {
+      "band": "g",
+      "year": 2021.75,
+      "n": 30,
+      "wmean": 18.886,
+      "median": 18.882,
+      "sd": 0.068,
+      "err_of_mean": 0.0189,
+      "mjd_mean": 59485.54
+    },
+    {
+      "band": "g",
+      "year": 2022.0,
+      "n": 3,
+      "wmean": 19.321,
+      "median": 19.327,
+      "sd": 0.047,
+      "err_of_mean": 0.1234,
+      "mjd_mean": 59616.51
+    },
+    {
+      "band": "g",
+      "year": 2022.25,
+      "n": 19,
+      "wmean": 19.011,
+      "median": 19.056,
+      "sd": 0.151,
+      "err_of_mean": 0.0302,
+      "mjd_mean": 59678.68
+    },
+    {
+      "band": "g",
+      "year": 2022.5,
+      "n": 34,
+      "wmean": 18.821,
+      "median": 18.848,
+      "sd": 0.069,
+      "err_of_mean": 0.0144,
+      "mjd_mean": 59761.5
+    },
+    {
+      "band": "g",
+      "year": 2022.75,
+      "n": 33,
+      "wmean": 18.803,
+      "median": 18.811,
+      "sd": 0.058,
+      "err_of_mean": 0.0164,
+      "mjd_mean": 59853.72
+    },
+    {
+      "band": "g",
+      "year": 2023.0,
+      "n": 3,
+      "wmean": 18.936,
+      "median": 18.951,
+      "sd": 0.052,
+      "err_of_mean": 0.0821,
+      "mjd_mean": 59973.85
+    },
+    {
+      "band": "g",
+      "year": 2023.25,
+      "n": 17,
+      "wmean": 18.934,
+      "median": 18.992,
+      "sd": 0.084,
+      "err_of_mean": 0.0271,
+      "mjd_mean": 60047.89
+    },
+    {
+      "band": "g",
+      "year": 2023.5,
+      "n": 35,
+      "wmean": 18.886,
+      "median": 18.888,
+      "sd": 0.098,
+      "err_of_mean": 0.017,
+      "mjd_mean": 60128.43
+    },
+    {
+      "band": "g",
+      "year": 2023.75,
+      "n": 29,
+      "wmean": 18.98,
+      "median": 18.972,
+      "sd": 0.094,
+      "err_of_mean": 0.0219,
+      "mjd_mean": 60218.13
+    },
+    {
+      "band": "g",
+      "year": 2024.0,
+      "n": 4,
+      "wmean": 19.046,
+      "median": 19.05,
+      "sd": 0.06,
+      "err_of_mean": 0.0597,
+      "mjd_mean": 60332.17
+    },
+    {
+      "band": "g",
+      "year": 2024.25,
+      "n": 22,
+      "wmean": 19.008,
+      "median": 19.007,
+      "sd": 0.077,
+      "err_of_mean": 0.0218,
+      "mjd_mean": 60418.29
+    },
+    {
+      "band": "g",
+      "year": 2024.5,
+      "n": 116,
+      "wmean": 19.031,
+      "median": 19.033,
+      "sd": 0.066,
+      "err_of_mean": 0.0062,
+      "mjd_mean": 60475.83
+    },
+    {
+      "band": "g",
+      "year": 2024.75,
+      "n": 26,
+      "wmean": 18.864,
+      "median": 18.862,
+      "sd": 0.1,
+      "err_of_mean": 0.0202,
+      "mjd_mean": 60578.05
+    },
+    {
+      "band": "g",
+      "year": 2025.0,
+      "n": 6,
+      "wmean": 18.784,
+      "median": 18.789,
+      "sd": 0.035,
+      "err_of_mean": 0.0485,
+      "mjd_mean": 60688.94
+    },
+    {
+      "band": "g",
+      "year": 2025.25,
+      "n": 18,
+      "wmean": 18.704,
+      "median": 18.699,
+      "sd": 0.087,
+      "err_of_mean": 0.0212,
+      "mjd_mean": 60768.9
+    },
+    {
+      "band": "g",
+      "year": 2025.5,
+      "n": 35,
+      "wmean": 18.753,
+      "median": 18.784,
+      "sd": 0.107,
+      "err_of_mean": 0.0131,
+      "mjd_mean": 60854.83
+    },
+    {
+      "band": "g",
+      "year": 2025.75,
+      "n": 32,
+      "wmean": 18.797,
+      "median": 18.834,
+      "sd": 0.088,
+      "err_of_mean": 0.018,
+      "mjd_mean": 60948.71
+    },
+    {
+      "band": "g",
+      "year": 2026.0,
+      "n": 9,
+      "wmean": 18.624,
+      "median": 18.614,
+      "sd": 0.06,
+      "err_of_mean": 0.0283,
+      "mjd_mean": 61061.08
+    },
+    {
+      "band": "i",
+      "year": 2019.75,
+      "n": 1,
+      "wmean": 17.546,
+      "median": 17.546,
+      "sd": 0.0,
+      "err_of_mean": 0.0262,
+      "mjd_mean": 58758.27
+    },
+    {
+      "band": "i",
+      "year": 2024.25,
+      "n": 3,
+      "wmean": 17.994,
+      "median": 17.993,
+      "sd": 0.01,
+      "err_of_mean": 0.0217,
+      "mjd_mean": 60437.4
+    },
+    {
+      "band": "i",
+      "year": 2024.75,
+      "n": 3,
+      "wmean": 17.947,
+      "median": 17.944,
+      "sd": 0.014,
+      "err_of_mean": 0.026,
+      "mjd_mean": 60576.27
+    },
+    {
+      "band": "r",
+      "year": 2018.75,
+      "n": 1,
+      "wmean": 18.04,
+      "median": 18.04,
+      "sd": 0.0,
+      "err_of_mean": 0.0242,
+      "mjd_mean": 58373.13
+    },
+    {
+      "band": "r",
+      "year": 2019.25,
+      "n": 3,
+      "wmean": 18.039,
+      "median": 18.065,
+      "sd": 0.031,
+      "err_of_mean": 0.0168,
+      "mjd_mean": 58586.09
+    },
+    {
+      "band": "r",
+      "year": 2019.5,
+      "n": 11,
+      "wmean": 18.103,
+      "median": 18.1,
+      "sd": 0.049,
+      "err_of_mean": 0.0114,
+      "mjd_mean": 58700.8
+    },
+    {
+      "band": "r",
+      "year": 2019.75,
+      "n": 28,
+      "wmean": 18.086,
+      "median": 18.087,
+      "sd": 0.044,
+      "err_of_mean": 0.0073,
+      "mjd_mean": 58744.54
+    },
+    {
+      "band": "r",
+      "year": 2020.0,
+      "n": 1,
+      "wmean": 18.094,
+      "median": 18.094,
+      "sd": 0.0,
+      "err_of_mean": 0.0609,
+      "mjd_mean": 58805.08
+    },
+    {
+      "band": "r",
+      "year": 2020.25,
+      "n": 18,
+      "wmean": 18.115,
+      "median": 18.112,
+      "sd": 0.041,
+      "err_of_mean": 0.0082,
+      "mjd_mean": 58970.87
+    },
+    {
+      "band": "r",
+      "year": 2020.5,
+      "n": 59,
+      "wmean": 18.186,
+      "median": 18.199,
+      "sd": 0.042,
+      "err_of_mean": 0.005,
+      "mjd_mean": 59031.32
+    },
+    {
+      "band": "r",
+      "year": 2020.75,
+      "n": 25,
+      "wmean": 18.173,
+      "median": 18.192,
+      "sd": 0.047,
+      "err_of_mean": 0.0093,
+      "mjd_mean": 59126.72
+    },
+    {
+      "band": "r",
+      "year": 2021.0,
+      "n": 7,
+      "wmean": 18.248,
+      "median": 18.242,
+      "sd": 0.073,
+      "err_of_mean": 0.0196,
+      "mjd_mean": 59222.54
+    },
+    {
+      "band": "r",
+      "year": 2021.25,
+      "n": 33,
+      "wmean": 18.383,
+      "median": 18.405,
+      "sd": 0.053,
+      "err_of_mean": 0.0106,
+      "mjd_mean": 59311.21
+    },
+    {
+      "band": "r",
+      "year": 2021.5,
+      "n": 33,
+      "wmean": 18.394,
+      "median": 18.404,
+      "sd": 0.052,
+      "err_of_mean": 0.0104,
+      "mjd_mean": 59396.8
+    },
+    {
+      "band": "r",
+      "year": 2021.75,
+      "n": 30,
+      "wmean": 18.447,
+      "median": 18.44,
+      "sd": 0.053,
+      "err_of_mean": 0.012,
+      "mjd_mean": 59484.75
+    },
+    {
+      "band": "r",
+      "year": 2022.0,
+      "n": 3,
+      "wmean": 18.699,
+      "median": 18.737,
+      "sd": 0.084,
+      "err_of_mean": 0.0615,
+      "mjd_mean": 59616.46
+    },
+    {
+      "band": "r",
+      "year": 2022.25,
+      "n": 22,
+      "wmean": 18.543,
+      "median": 18.568,
+      "sd": 0.119,
+      "err_of_mean": 0.0155,
+      "mjd_mean": 59680.41
+    },
+    {
+      "band": "r",
+      "year": 2022.5,
+      "n": 36,
+      "wmean": 18.422,
+      "median": 18.434,
+      "sd": 0.049,
+      "err_of_mean": 0.0091,
+      "mjd_mean": 59758.1
+    },
+    {
+      "band": "r",
+      "year": 2022.75,
+      "n": 25,
+      "wmean": 18.398,
+      "median": 18.4,
+      "sd": 0.037,
+      "err_of_mean": 0.0115,
+      "mjd_mean": 59848.33
+    },
+    {
+      "band": "r",
+      "year": 2023.0,
+      "n": 6,
+      "wmean": 18.458,
+      "median": 18.462,
+      "sd": 0.058,
+      "err_of_mean": 0.032,
+      "mjd_mean": 59965.28
+    },
+    {
+      "band": "r",
+      "year": 2023.25,
+      "n": 18,
+      "wmean": 18.533,
+      "median": 18.543,
+      "sd": 0.064,
+      "err_of_mean": 0.0163,
+      "mjd_mean": 60046.87
+    },
+    {
+      "band": "r",
+      "year": 2023.5,
+      "n": 31,
+      "wmean": 18.457,
+      "median": 18.468,
+      "sd": 0.045,
+      "err_of_mean": 0.0107,
+      "mjd_mean": 60129.63
+    },
+    {
+      "band": "r",
+      "year": 2023.75,
+      "n": 28,
+      "wmean": 18.511,
+      "median": 18.521,
+      "sd": 0.046,
+      "err_of_mean": 0.0121,
+      "mjd_mean": 60217.36
+    },
+    {
+      "band": "r",
+      "year": 2024.0,
+      "n": 4,
+      "wmean": 18.575,
+      "median": 18.582,
+      "sd": 0.04,
+      "err_of_mean": 0.0357,
+      "mjd_mean": 60332.17
+    },
+    {
+      "band": "r",
+      "year": 2024.25,
+      "n": 17,
+      "wmean": 18.557,
+      "median": 18.535,
+      "sd": 0.062,
+      "err_of_mean": 0.0153,
+      "mjd_mean": 60419.9
+    },
+    {
+      "band": "r",
+      "year": 2024.5,
+      "n": 36,
+      "wmean": 18.528,
+      "median": 18.532,
+      "sd": 0.042,
+      "err_of_mean": 0.0106,
+      "mjd_mean": 60496.96
+    },
+    {
+      "band": "r",
+      "year": 2024.75,
+      "n": 28,
+      "wmean": 18.435,
+      "median": 18.433,
+      "sd": 0.088,
+      "err_of_mean": 0.0125,
+      "mjd_mean": 60583.22
+    },
+    {
+      "band": "r",
+      "year": 2025.0,
+      "n": 5,
+      "wmean": 18.408,
+      "median": 18.405,
+      "sd": 0.011,
+      "err_of_mean": 0.0304,
+      "mjd_mean": 60700.93
+    },
+    {
+      "band": "r",
+      "year": 2025.25,
+      "n": 15,
+      "wmean": 18.34,
+      "median": 18.315,
+      "sd": 0.067,
+      "err_of_mean": 0.013,
+      "mjd_mean": 60761.59
+    },
+    {
+      "band": "r",
+      "year": 2025.5,
+      "n": 32,
+      "wmean": 18.354,
+      "median": 18.369,
+      "sd": 0.073,
+      "err_of_mean": 0.0081,
+      "mjd_mean": 60855.13
+    },
+    {
+      "band": "r",
+      "year": 2025.75,
+      "n": 31,
+      "wmean": 18.364,
+      "median": 18.368,
+      "sd": 0.046,
+      "err_of_mean": 0.0097,
+      "mjd_mean": 60949.34
+    },
+    {
+      "band": "r",
+      "year": 2026.0,
+      "n": 11,
+      "wmean": 18.235,
+      "median": 18.236,
+      "sd": 0.026,
+      "err_of_mean": 0.0163,
+      "mjd_mean": 61063.7
+    }
+  ]
+}

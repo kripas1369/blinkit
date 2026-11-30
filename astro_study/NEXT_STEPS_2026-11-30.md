@@ -31,34 +31,38 @@ Absolute F(5×5)/F(3×3) is >1 on every detector (1.01–1.46), as expected for 
 - [ ] Add a short host model: constant extended host + variable nuclear point source predicts df5/df3 ≈ 1; show D2/D4 are consistent with noise given their pair scatter.
 - [ ] In the paper, lead with D1 + D5 + D6 aperture results; treat D4 as supportive mid-IR with a caveat.
 
-### A2. Rebuild the D1–D6 difference SED (one QA policy)
+### A2. Rebuild the D1–D6 difference SED (one QA policy) — DONE 30 Nov
 
-**Why:** D1–D4 used MAD ≤ 0.06; D5–D6 used 0.12. The paper needs one table with star percentiles on every point.
+**Output:** `results/step9v_rxj1747_sed_table.json` + `.csv`
 
-**Do:**
-- [ ] Produce a single SED table: λ, ΔF, σ, z_cal, n_pairs, mad_cut, n_stars_with_|z|≥this, ap_ratio.
-- [ ] Quote **D6** as the clean LW anchor (0/1,121 stars at |SNR| ≥ 3.32).
-- [ ] Mark D3 as “2–3 pairs only”.
-- [ ] Script: extend `step9t` or add `step9v_rxj1747_sed_table.py`; output JSON + CSV for the figure.
+| Det | λ | n | ΔF (µJy) | SNR | stars ≥\|SNR\| | Flag |
+|---|---|---|---|---|---|---|
+| D1 | 0.97 | 6 | +62 | +2.46 | 7/1153 | PRIMARY |
+| D2 | 1.35 | 6 | +111 | +4.09 | 1/1164 | PRIMARY |
+| D3 | 2.00 | 2 | +281 | +6.81 | 0/1044 | SUPPORTIVE_FEW_PAIRS |
+| D4 | 3.37 | 4 | +92 | +2.74 | 3/1112 | PRIMARY |
+| D5 | 4.09 | 6 | +298 | +3.71 | 8/1150 | SUPPORTIVE_STAR_TAIL |
+| D6 | 4.77 | 6 | +280 | +3.32 | **0/1121** | PRIMARY_LW |
 
-### A3. Overlay ZTF/ALeRCE and SPHEREx D1
+Z_coh (D1–D4) = +8.05, all positive. Paper should quote D1/D2/D4 + D6; caveat D3 (2 pairs) and D5 (star tail).
 
-**Why:** optical and D1 (0.9 µm) should be shown on one timeline.
+### A3. Overlay ZTF/ALeRCE and SPHEREx D1 — DONE 30 Nov
 
-**Do:**
-- [ ] Pull full ALeRCE light curve for `ZTF18aawihcn` + `ZTF25aceqzsh` (already partially done).
-- [ ] Convert SPHEREx D1 differential mags to a common system (note Vega vs AB).
-- [ ] Plot 2018–2026: turn-off then re-brightening; mark SPHEREx 2025/2026 epochs.
+**Output:** `results/step9w_rxj1747_optical_spx_overlay.json` + `.csv` (+ raw ALeRCE LCs)
 
-### A4. Literature / SIMBAD bibliography for RX J1747
+- 1,447 ZTF detections (2018.53–2026.10) from `ZTF18aawihcn` + `ZTF25aceqzsh`
+- Re-brightening 2024.5 → 2026.0: **g −0.41 mag**, **r −0.29 mag**
+- SPHEREx D1 roll-locked: **−0.23 mag** (2025→2026)
+- Direction and timescale agree; absolute mag systems differ (ZTF PSF vs SPHEREx aperture AB) — state that in the figure caption
 
-**Why:** must confirm no prior dust-lag paper on this object.
+### A4. Literature / SIMBAD bibliography for RX J1747 — DONE 30 Nov (services partially down)
 
-**Do:**
-- [ ] Retry SIMBAD (was down).
-- [ ] arXiv phrase search: “RX J1747.4+6626”, “J174727”, dust lag / reverberation.
-- [ ] NED references if TAP allows.
-- [ ] Fink returned empty (already checked) — note “no public ZTF alert” in methods.
+**Output:** `results/step9x_rxj1747_literature.json`
+
+- arXiv: no hits for exact object names; no dust-lag / CL-AGN paper found for this object
+- SIMBAD TAP/script and NED TAP: unavailable / 400; ADS: needs token
+- Fink: empty (earlier)
+- **Verdict for paper:** no prior dedicated dust-reverberation lag paper found on arXiv for RX J1747.4+6626. Retry SIMBAD when CDS is back; do not claim “first ever mention” of the AGN itself (it is a known ROSAT Sy1)
 
 ---
 
@@ -98,12 +102,20 @@ Roll-locked vs unpaired systematics (0.03 vs 0.16 mag), multi-det false-positive
 
 ---
 
+## Status of Phase A (30 Nov)
+
+| Item | Status |
+|---|---|
+| A1 aperture | Partly done — D1/D5/D6 nuclear-stable; D2/D4 caveat remains for text |
+| A2 SED table | **Done** |
+| A3 optical–D1 overlay | **Done** |
+| A4 literature | **Done** (arXiv clean; SIMBAD still down) |
+
 ## Suggested order for the next working session
 
-1. Finish A1 host/noise note for D2/D4 ratios (1–2 h).
-2. Build A2 SED table + CSV (1–2 h).
-3. Build A3 combined light-curve figure data (2–3 h).
-4. A4 literature check (30–60 min).
-5. Draft B2 text skeleton + B1 figure scripts.
+1. **B1 figure scripts** from the CSV/JSON products (light curve, SED, lag, aperture).
+2. **B2 draft letter skeleton** using PAPER_ASSESSMENT + STATUS §9.
+3. Short A1 host/noise paragraph for D2/D4 in the draft (no new data needed).
+4. Retry SIMBAD when CDS is back.
 
-**Immediate next action:** finish A1 (host/noise interpretation of D2/D4) and produce A2 SED table — then the science content is ready to write.
+**Immediate next action:** B1 — make the four paper figures from `step9v` / `step9w` / lag JSON products.

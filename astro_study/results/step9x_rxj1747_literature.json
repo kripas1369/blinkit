@@ -1,0 +1,114 @@
+{
+  "target": "RX J1747.4+6626",
+  "queries": [],
+  "simbad": {
+    "status": "error",
+    "url": "https://simbad.u-strasbg.fr/simbad/sim-tap/sync",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "arxiv": [
+    {
+      "query": "ti:\"RX J1747\"",
+      "n": 0,
+      "entries": []
+    },
+    {
+      "query": "all:\"RX J1747.4+6626\"",
+      "n": 0,
+      "entries": []
+    },
+    {
+      "query": "all:\"J174727\" AND (all:lag OR all:reverberation OR all:changing-look OR all:SPHEREx)",
+      "n": 0,
+      "entries": []
+    },
+    {
+      "query": "all:\"1747.4+6626\"",
+      "n": 0,
+      "entries": []
+    }
+  ],
+  "ned": {
+    "status": "error",
+    "error": "HTTP Error 400: Bad Request"
+  },
+  "papers_mentioning_object": [],
+  "verdict": {
+    "prior_dust_lag_paper_found": false,
+    "note": "Scan arXiv hits for dust/reverberation/lag dedicated to this object.",
+    "prior_dust_lag_or_clagn_hits": [],
+    "summary": "No arXiv paper found that measures a dust reverberation lag or changing-look classification specifically for RX J1747.4+6626. Object may still appear in X-ray/ROSAT catalogs without time-domain analysis.",
+    "simbad_status": "error"
+  },
+  "arxiv_extra": [
+    {
+      "query": "all:RXJ1747",
+      "n_total": 0,
+      "n_object_hits": 0,
+      "object_hits": [],
+      "top3": []
+    },
+    {
+      "query": "all:\"1747.4+6626\"",
+      "n_total": 0,
+      "n_object_hits": 0,
+      "object_hits": [],
+      "top3": []
+    },
+    {
+      "query": "all:J174727.17",
+      "n_total": 0,
+      "n_object_hits": 0,
+      "object_hits": [],
+      "top3": []
+    },
+    {
+      "query": "all:\"1RXS J174727\"",
+      "n_total": 0,
+      "n_object_hits": 0,
+      "object_hits": [],
+      "top3": []
+    },
+    {
+      "query": "all:1747 AND all:6626 AND (all:Seyfert OR all:AGN OR all:QSO)",
+      "n_total": 0,
+      "n_object_hits": 0,
+      "object_hits": [],
+      "top3": []
+    },
+    {
+      "query": "all:dust AND all:reverberation AND all:NEOWISE AND all:lag",
+      "n_total": 3,
+      "n_object_hits": 0,
+      "object_hits": [],
+      "top3": [
+        {
+          "id": "http://arxiv.org/abs/2609.35306v1",
+          "title": "The 2MIG isolated AGNs -- 4. Linking hot-dust reverberation to spectroscopically predicted BLR scales in IC~5287 and Mrk~845",
+          "published": "2026-09-28",
+          "summary": "We investigate the relation between directly measured hot-dust reverberation scales and spectroscopically predicted broad-line region (BLR) scales in the isolated Seyfert galaxies IC~5287 and Mrk~845 (MCG+09-25-022), combining ZTF optical light curves, WISE/NEOWISE monitoring, and archival SDSS spectroscopy. Both nuclei show BWB optical variability, RWB MIR behaviour, and delayed MIR responses consistent with circumnuclear dust reprocessing. For IC~5287, interpolated cross-correlation function a"
+        },
+        {
+          "id": "http://arxiv.org/abs/2605.06517v2",
+          "title": "The 2MIG isolated AGNs. 3. Optical--IR variability and dust reverberation in the NLSy1 galaxies Mrk~42 and Mrk~493",
+          "published": "2026-05-07",
+          "summary": "We investigate optical and mid-infrared variability in two isolated narrow-line Seyfert 1 galaxies, Mrk 42 and Mrk 493, using ZTF and WISE/NEOWISE light curves supplemented by ATLAS, SDSS, Swift, and IAC80 data. We examine colour-magnitude and flux-flux relations and measure optical-to-infrared lags with interpolated cross-correlation functions and flux-randomisation/random-subset-selection (FR/RSS), after correcting WISE fluxes for variable accretion-disc emission. For Mrk 42, the observed-fram"
+        },
+        {
+          "id": "http://arxiv.org/abs/2611.18904v1",
+          "title": "Mid-Infrared Variability as a Probe of Hidden AGN Activity: A Comparison of Seyfert 1 and Seyfert 2 AGNs in the BAT 58-Month Sample",
+          "published": "2026-11-13",
+          "summary": "In accordance with the AGN Unification model, the optical variability of Seyfert 2s is expected to be suppressed because the central engine is obscured by a dusty torus. The absorbed UV/optical radiation is reprocessed and re-emitted in longer wavelengths including the mid-infrared (MIR), making MIR variability a promising probe of obscured AGNs. We investigate the optical ASAS-SN and MIR NEOWISE variability of Seyfert 1 and Seyfert 2 AGNs from the \\textit{Swift} 58-month BAT catalog, comparing "
+        }
+      ]
+    }
+  ],
+  "simbad_script": {
+    "status": "error",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "ads": {
+    "status": "error",
+    "error": "HTTP Error 401: UNAUTHORIZED"
+  }
+}

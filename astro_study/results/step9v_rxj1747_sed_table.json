@@ -1,0 +1,465 @@
+{
+  "target": {
+    "name": "RX J1747.4+6626",
+    "ra": 266.86322,
+    "dec": 66.43993,
+    "z": 0.14197
+  },
+  "qa_policy": {
+    "D1_D4": "star MAD <= 0.06 mag (strict, same as blind pipeline)",
+    "D5_D6": "star MAD <= 0.12 mag (LW extension; D5 has star tail, D6 clean)",
+    "combination": "inverse-variance + scatter, 1.5% systematic floor, 3-sigma clip (step9j)"
+  },
+  "paper_recommended_points": [
+    {
+      "det": 1,
+      "flag": "PRIMARY"
+    },
+    {
+      "det": 2,
+      "flag": "PRIMARY"
+    },
+    {
+      "det": 3,
+      "flag": "SUPPORTIVE_FEW_PAIRS"
+    },
+    {
+      "det": 4,
+      "flag": "PRIMARY"
+    },
+    {
+      "det": 5,
+      "flag": "SUPPORTIVE_STAR_TAIL"
+    },
+    {
+      "det": 6,
+      "flag": "PRIMARY_LW"
+    }
+  ],
+  "coherent_D1_D4_strict": {
+    "n_det": 4,
+    "z_list": [
+      2.46,
+      4.09,
+      6.81,
+      2.74
+    ],
+    "Z_coh": 8.05,
+    "n_same_sign": 4,
+    "all_positive": true
+  },
+  "sed_rows": [
+    {
+      "detector": 1,
+      "label": "D1 (0.75-1.10 um)",
+      "wl_um_nominal": 0.92,
+      "wl_um_mean_pairs": 0.97,
+      "wl_range_um": "0.75-1.10",
+      "mad_cut": 0.06,
+      "n_pairs_measured": 10,
+      "n_pairs_qa_kept": 10,
+      "median_star_mad": 0.0288,
+      "mjd_2025_range": [
+        60796.0,
+        60952.04
+      ],
+      "mjd_2026_range": [
+        61161.09,
+        61317.22
+      ],
+      "rx_j1747": {
+        "n_pairs": 6,
+        "mu25_ujy": 263.7,
+        "mu26_ujy": 326.0,
+        "df_ujy": 61.8,
+        "err_ujy": 25.1,
+        "snr": 2.46,
+        "dm_mag": -0.23,
+        "same_sign_frac": 1.0,
+        "ap_ratio_df5_df3": 1.619,
+        "pair_dfs": [
+          115.2,
+          46.0,
+          90.9,
+          46.5,
+          61.4,
+          14.7
+        ],
+        "n_stars_scanned": 1153,
+        "n_stars_with_abs_snr_ge_this": 7,
+        "star_percentile": 99.39,
+        "n_galaxies_scanned": 2629,
+        "n_galaxies_with_abs_snr_ge_this": 112,
+        "galaxy_percentile": 95.74,
+        "paper_flag": "PRIMARY"
+      },
+      "star_snr_robust_sigma": 0.697,
+      "n_star_blind_hits_snr4": 3,
+      "n_galaxy_blind_hits_snr4": 17
+    },
+    {
+      "detector": 2,
+      "label": "D2 (1.11-1.65 um)",
+      "wl_um_nominal": 1.38,
+      "wl_um_mean_pairs": 1.354,
+      "wl_range_um": "1.11-1.65",
+      "mad_cut": 0.06,
+      "n_pairs_measured": 10,
+      "n_pairs_qa_kept": 10,
+      "median_star_mad": 0.0387,
+      "mjd_2025_range": [
+        60805.57,
+        60966.64
+      ],
+      "mjd_2026_range": [
+        61170.8,
+        61331.88
+      ],
+      "rx_j1747": {
+        "n_pairs": 6,
+        "mu25_ujy": 350.8,
+        "mu26_ujy": 461.3,
+        "df_ujy": 111.1,
+        "err_ujy": 27.2,
+        "snr": 4.09,
+        "dm_mag": -0.297,
+        "same_sign_frac": 1.0,
+        "ap_ratio_df5_df3": 0.301,
+        "pair_dfs": [
+          111.4,
+          70.5,
+          226.2,
+          55.4,
+          63.8,
+          139.7
+        ],
+        "n_stars_scanned": 1164,
+        "n_stars_with_abs_snr_ge_this": 1,
+        "star_percentile": 99.91,
+        "n_galaxies_scanned": 3409,
+        "n_galaxies_with_abs_snr_ge_this": 15,
+        "galaxy_percentile": 99.56,
+        "paper_flag": "PRIMARY"
+      },
+      "star_snr_robust_sigma": 0.919,
+      "n_star_blind_hits_snr4": 1,
+      "n_galaxy_blind_hits_snr4": 16
+    },
+    {
+      "detector": 3,
+      "label": "D3 (1.66-2.43 um)",
+      "wl_um_nominal": 2.04,
+      "wl_um_mean_pairs": 1.995,
+      "wl_range_um": "1.66-2.43",
+      "mad_cut": 0.06,
+      "n_pairs_measured": 10,
+      "n_pairs_qa_kept": 7,
+      "median_star_mad": 0.0363,
+      "mjd_2025_range": [
+        60816.1,
+        60961.13
+      ],
+      "mjd_2026_range": [
+        61181.39,
+        61326.25
+      ],
+      "rx_j1747": {
+        "n_pairs": 2,
+        "mu25_ujy": 478.5,
+        "mu26_ujy": 759.3,
+        "df_ujy": 281.1,
+        "err_ujy": 41.3,
+        "snr": 6.81,
+        "dm_mag": -0.501,
+        "same_sign_frac": 1.0,
+        "ap_ratio_df5_df3": null,
+        "pair_dfs": [
+          298.9,
+          264.2
+        ],
+        "n_stars_scanned": 1044,
+        "n_stars_with_abs_snr_ge_this": 0,
+        "star_percentile": 100.0,
+        "n_galaxies_scanned": 3186,
+        "n_galaxies_with_abs_snr_ge_this": 7,
+        "galaxy_percentile": 99.78,
+        "paper_flag": "SUPPORTIVE_FEW_PAIRS"
+      },
+      "star_snr_robust_sigma": 0.875,
+      "n_star_blind_hits_snr4": 1,
+      "n_galaxy_blind_hits_snr4": 26
+    },
+    {
+      "detector": 4,
+      "label": "D4 (2.42-3.80 um)",
+      "wl_um_nominal": 3.1,
+      "wl_um_mean_pairs": 3.372,
+      "wl_range_um": "2.42-3.80",
+      "mad_cut": 0.06,
+      "n_pairs_measured": 10,
+      "n_pairs_qa_kept": 8,
+      "median_star_mad": 0.0362,
+      "mjd_2025_range": [
+        60796.0,
+        60965.95
+      ],
+      "mjd_2026_range": [
+        61161.09,
+        61331.74
+      ],
+      "rx_j1747": {
+        "n_pairs": 4,
+        "mu25_ujy": 633.2,
+        "mu26_ujy": 718.0,
+        "df_ujy": 92.1,
+        "err_ujy": 33.7,
+        "snr": 2.74,
+        "dm_mag": -0.136,
+        "same_sign_frac": 1.0,
+        "ap_ratio_df5_df3": 0.424,
+        "pair_dfs": [
+          101.2,
+          32.7,
+          45.7,
+          173.7
+        ],
+        "n_stars_scanned": 1112,
+        "n_stars_with_abs_snr_ge_this": 3,
+        "star_percentile": 99.73,
+        "n_galaxies_scanned": 3572,
+        "n_galaxies_with_abs_snr_ge_this": 65,
+        "galaxy_percentile": 98.18,
+        "paper_flag": "PRIMARY"
+      },
+      "star_snr_robust_sigma": 0.786,
+      "n_star_blind_hits_snr4": 0,
+      "n_galaxy_blind_hits_snr4": 9
+    },
+    {
+      "detector": 5,
+      "label": "D5 (3.82-4.43 um)",
+      "wl_um_nominal": 4.12,
+      "wl_um_mean_pairs": 4.086,
+      "wl_range_um": "3.82-4.43",
+      "mad_cut": 0.12,
+      "n_pairs_measured": 10,
+      "n_pairs_qa_kept": 10,
+      "median_star_mad": 0.0776,
+      "mjd_2025_range": [
+        60805.57,
+        60966.64
+      ],
+      "mjd_2026_range": [
+        61170.8,
+        61331.88
+      ],
+      "rx_j1747": {
+        "n_pairs": 6,
+        "mu25_ujy": 677.7,
+        "mu26_ujy": 969.2,
+        "df_ujy": 298.3,
+        "err_ujy": 80.4,
+        "snr": 3.71,
+        "dm_mag": -0.388,
+        "same_sign_frac": 1.0,
+        "ap_ratio_df5_df3": 1.297,
+        "pair_dfs": [
+          85.3,
+          82.8,
+          516.9,
+          361.9,
+          252.2,
+          507.9
+        ],
+        "n_stars_scanned": 1150,
+        "n_stars_with_abs_snr_ge_this": 8,
+        "star_percentile": 99.3,
+        "n_galaxies_scanned": 2248,
+        "n_galaxies_with_abs_snr_ge_this": 7,
+        "galaxy_percentile": 99.69,
+        "paper_flag": "SUPPORTIVE_STAR_TAIL"
+      },
+      "star_snr_robust_sigma": 1.082,
+      "n_star_blind_hits_snr4": 6,
+      "n_galaxy_blind_hits_snr4": 3
+    },
+    {
+      "detector": 6,
+      "label": "D6 (4.44-4.98 um)",
+      "wl_um_nominal": 4.71,
+      "wl_um_mean_pairs": 4.774,
+      "wl_range_um": "4.44-4.98",
+      "mad_cut": 0.12,
+      "n_pairs_measured": 10,
+      "n_pairs_qa_kept": 10,
+      "median_star_mad": 0.0883,
+      "mjd_2025_range": [
+        60792.33,
+        60961.13
+      ],
+      "mjd_2026_range": [
+        61157.63,
+        61326.25
+      ],
+      "rx_j1747": {
+        "n_pairs": 6,
+        "mu25_ujy": 684.4,
+        "mu26_ujy": 963.6,
+        "df_ujy": 279.8,
+        "err_ujy": 84.3,
+        "snr": 3.32,
+        "dm_mag": -0.371,
+        "same_sign_frac": 1.0,
+        "ap_ratio_df5_df3": 0.934,
+        "pair_dfs": [
+          539.3,
+          62.4,
+          235.6,
+          286.9,
+          522.8,
+          176.9
+        ],
+        "n_stars_scanned": 1121,
+        "n_stars_with_abs_snr_ge_this": 0,
+        "star_percentile": 100.0,
+        "n_galaxies_scanned": 792,
+        "n_galaxies_with_abs_snr_ge_this": 2,
+        "galaxy_percentile": 99.75,
+        "paper_flag": "PRIMARY_LW"
+      },
+      "star_snr_robust_sigma": 0.89,
+      "n_star_blind_hits_snr4": 0,
+      "n_galaxy_blind_hits_snr4": 1
+    },
+    {
+      "detector": 5,
+      "label": "D5",
+      "wl_um_nominal": 4.12,
+      "wl_range_um": "3.82-4.43",
+      "mad_cut": 0.06,
+      "n_pairs_qa_kept": 0,
+      "rx_j1747": null,
+      "note": "strict MAD<=0.06 (expected few/no pairs for LW)"
+    },
+    {
+      "detector": 6,
+      "label": "D6",
+      "wl_um_nominal": 4.71,
+      "wl_range_um": "4.44-4.98",
+      "mad_cut": 0.06,
+      "n_pairs_qa_kept": 0,
+      "rx_j1747": null,
+      "note": "strict MAD<=0.06 (expected few/no pairs for LW)"
+    }
+  ],
+  "paper_table": [
+    {
+      "detector": "D1",
+      "wl_um": 0.97,
+      "wl_range_um": "0.75-1.10",
+      "mad_cut": 0.06,
+      "n_pairs": 6,
+      "mu25_ujy": 263.7,
+      "mu26_ujy": 326.0,
+      "df_ujy": 61.8,
+      "err_ujy": 25.1,
+      "dm_mag": -0.23,
+      "snr": 2.46,
+      "ap_ratio_df5_df3": 1.619,
+      "n_stars_ge_snr": 7,
+      "n_stars_scanned": 1153,
+      "star_percentile": 99.39,
+      "paper_flag": "PRIMARY"
+    },
+    {
+      "detector": "D2",
+      "wl_um": 1.354,
+      "wl_range_um": "1.11-1.65",
+      "mad_cut": 0.06,
+      "n_pairs": 6,
+      "mu25_ujy": 350.8,
+      "mu26_ujy": 461.3,
+      "df_ujy": 111.1,
+      "err_ujy": 27.2,
+      "dm_mag": -0.297,
+      "snr": 4.09,
+      "ap_ratio_df5_df3": 0.301,
+      "n_stars_ge_snr": 1,
+      "n_stars_scanned": 1164,
+      "star_percentile": 99.91,
+      "paper_flag": "PRIMARY"
+    },
+    {
+      "detector": "D3",
+      "wl_um": 1.995,
+      "wl_range_um": "1.66-2.43",
+      "mad_cut": 0.06,
+      "n_pairs": 2,
+      "mu25_ujy": 478.5,
+      "mu26_ujy": 759.3,
+      "df_ujy": 281.1,
+      "err_ujy": 41.3,
+      "dm_mag": -0.501,
+      "snr": 6.81,
+      "ap_ratio_df5_df3": null,
+      "n_stars_ge_snr": 0,
+      "n_stars_scanned": 1044,
+      "star_percentile": 100.0,
+      "paper_flag": "SUPPORTIVE_FEW_PAIRS"
+    },
+    {
+      "detector": "D4",
+      "wl_um": 3.372,
+      "wl_range_um": "2.42-3.80",
+      "mad_cut": 0.06,
+      "n_pairs": 4,
+      "mu25_ujy": 633.2,
+      "mu26_ujy": 718.0,
+      "df_ujy": 92.1,
+      "err_ujy": 33.7,
+      "dm_mag": -0.136,
+      "snr": 2.74,
+      "ap_ratio_df5_df3": 0.424,
+      "n_stars_ge_snr": 3,
+      "n_stars_scanned": 1112,
+      "star_percentile": 99.73,
+      "paper_flag": "PRIMARY"
+    },
+    {
+      "detector": "D5",
+      "wl_um": 4.086,
+      "wl_range_um": "3.82-4.43",
+      "mad_cut": 0.12,
+      "n_pairs": 6,
+      "mu25_ujy": 677.7,
+      "mu26_ujy": 969.2,
+      "df_ujy": 298.3,
+      "err_ujy": 80.4,
+      "dm_mag": -0.388,
+      "snr": 3.71,
+      "ap_ratio_df5_df3": 1.297,
+      "n_stars_ge_snr": 8,
+      "n_stars_scanned": 1150,
+      "star_percentile": 99.3,
+      "paper_flag": "SUPPORTIVE_STAR_TAIL"
+    },
+    {
+      "detector": "D6",
+      "wl_um": 4.774,
+      "wl_range_um": "4.44-4.98",
+      "mad_cut": 0.12,
+      "n_pairs": 6,
+      "mu25_ujy": 684.4,
+      "mu26_ujy": 963.6,
+      "df_ujy": 279.8,
+      "err_ujy": 84.3,
+      "dm_mag": -0.371,
+      "snr": 3.32,
+      "ap_ratio_df5_df3": 0.934,
+      "n_stars_ge_snr": 0,
+      "n_stars_scanned": 1121,
+      "star_percentile": 100.0,
+      "paper_flag": "PRIMARY_LW"
+    }
+  ]
+}
