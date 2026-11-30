@@ -1,0 +1,15 @@
+{
+  "target": "RX J1747.4+6626",
+  "figures": {
+    "paper1_fig1_multimission_lc.png": "Multi-mission light curve. Top: ZTF/ALeRCE g and r quarterly means with SPHEREx D1 roll-locked AB magnitudes (aperture AB for timeline shape only; not colour-matched to ZTF PSF). Bottom: NEOWISE-R W1/W2 Vega epochs and SPHEREx D4/D6 Vega. Shaded band marks the 2025\u20132026 SPHEREx window.",
+    "paper1_fig2_iccf_lag.png": "Cubic-detrended ICCF for optical vs W1. Nominal centroid 105.6 d rest (105.6 (\u221244/+35) d) matches Lyu+2019 prediction 107.6 d from DESI DR1 virial log M_BH = 7.34. Circular-shift FAP = 0.",
+    "paper1_fig3_difference_sed.png": "Roll-locked (+365.25 d) difference SED D1\u2013D6. Primary points D1/D2/D4 and D6 (0/1121 stars). D3 supportive (2 pairs); D5 supportive (star tail under MAD\u22640.12). Z_coh(D1\u2013D4)=+8.05.",
+    "paper1_fig4_aperture_ratios.png": "Aperture test. Left: median df5/df3 per detector; D1/D5/D6 near unity. Right: per-pair df3 vs df5. D2/D4 lower ratios are consistent with host dilution / noise; absolute F5/F3 > 1 on every detector."
+  },
+  "outputs": [
+    "/Users/kripaskhatiwadaicloud.com/blinkit/astro_study/figures/paper1_fig1_multimission_lc.png",
+    "/Users/kripaskhatiwadaicloud.com/blinkit/astro_study/figures/paper1_fig2_iccf_lag.png",
+    "/Users/kripaskhatiwadaicloud.com/blinkit/astro_study/figures/paper1_fig3_difference_sed.png",
+    "/Users/kripaskhatiwadaicloud.com/blinkit/astro_study/figures/paper1_fig4_aperture_ratios.png"
+  ]
+}

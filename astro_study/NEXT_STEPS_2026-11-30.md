@@ -68,19 +68,22 @@ Z_coh (D1–D4) = +8.05, all positive. Paper should quote D1/D2/D4 + D6; caveat 
 
 ## Phase B — paper draft (after A1–A4)
 
-### B1. Four figures
-1. Multi-mission light curve (ZTF g/r + NEOWISE W1/W2 + SPHEREx D1/D4/D6).
-2. ICCF lag posterior (cubic-detrended W1) with Lyu+19 DESI prediction marked.
-3. Roll-locked D1–D6 difference SED with star-percentile error bars.
-4. Optional: aperture ratio panel (df5 vs df3 per detector).
+### B1. Four figures — DONE 30 Nov
 
-### B2. Draft structure (ApJL / MNRAS Letter)
-1. Intro: CL-AGN / dust lag / SPHEREx opportunity.
-2. Data: NEOWISE, ZTF/ALeRCE, SPHEREx DR1 Deep, DESI DR1.
-3. Lag analysis + DESI virial mass → Lyu+19 match.
-4. Roll-locked multi-detector 2025–2026 re-brightening + optical confirmation.
-5. Discussion: turn-off then re-ignition; timescales vs t_th / t_front.
-6. Caveats: D3 pair count, D5 QA, aperture, no 2026 spectrum.
+**Script:** `scripts/step9y_rxj1747_paper_figures.py`  
+**Outputs:** `figures/paper1_fig{1..4}_*.png` + `figures/paper1_figure_captions.json`  
+**Raw NEOWISE archive:** `results/raw/neowise_rxj1747.json`
+
+1. Multi-mission light curve (ZTF g/r + NEOWISE W1/W2 + SPHEREx D1/D4/D6).
+2. ICCF lag (cubic-detrended W1) with Lyu+19 DESI prediction marked.
+3. Roll-locked D1–D6 difference SED with SNR labels.
+4. Aperture ratio panel (df5 vs df3 per detector).
+
+### B2. Draft letter skeleton — DONE 30 Nov
+
+**File:** `PAPER1_DRAFT_RXJ1747.md` (abstract + §§1–8 + figure list; A1 host/noise paragraph included in §5).
+
+Remaining for a submission-ready draft: expand Discussion timescales (t_th / t_front numbers), polish prose, add references, retry SIMBAD.
 
 ### B3. Optional upgrade (does not block submission)
 - Request a **2026 optical spectrum** (NOT / Palomar / Keck) for a spectroscopic CL confirmation.
@@ -113,9 +116,9 @@ Roll-locked vs unpaired systematics (0.03 vs 0.16 mag), multi-det false-positive
 
 ## Suggested order for the next working session
 
-1. **B1 figure scripts** from the CSV/JSON products (light curve, SED, lag, aperture).
-2. **B2 draft letter skeleton** using PAPER_ASSESSMENT + STATUS §9.
-3. Short A1 host/noise paragraph for D2/D4 in the draft (no new data needed).
-4. Retry SIMBAD when CDS is back.
+1. Expand B2 Discussion with t_th / t_front numbers from STATUS §9.
+2. Add reference list + retry SIMBAD when CDS is back.
+3. Optional B3: request 2026 spectrum.
+4. Polish figures/captions for journal style if needed.
 
-**Immediate next action:** B1 — make the four paper figures from `step9v` / `step9w` / lag JSON products.
+**Immediate next action:** fill Discussion timescales + references in `PAPER1_DRAFT_RXJ1747.md`.

@@ -54,7 +54,7 @@ Coherent 6-detector Z_coh (D1–D4 strict QA) = **+8.05**, rank 6 of 3,780 galax
 - [ ] Host-subtracted aperture test (or PSF photometry) to settle the df5/df3 ratios.
 - [ ] Compare the 2026 ZTF brightening amplitude with the SPHEREx D1 amplitude on a common AB/Vega system.
 - [ ] Literature search specifically for prior dust-lag papers on RX J1747 (SIMBAD bibliography still blocked as of this session).
-- [ ] Draft figures: (1) ZTF+NEOWISE+SPHEREx light curves, (2) ICCF lag posterior, (3) roll-locked D1–D6 difference SED, (4) Lyu+19 prediction vs measured lag.
+- [x] Draft figures (B1, 30 Nov): `figures/paper1_fig1_multimission_lc.png`, `fig2_iccf_lag.png`, `fig3_difference_sed.png`, `fig4_aperture_ratios.png` (+ captions JSON).
 
 ### Estimated paper type
 ApJL / MNRAS Letter / RNAAS (if shortened) / PASP technical+science note. Roughly 4–6 pages.
