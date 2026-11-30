@@ -61,22 +61,22 @@ const DISCOVERIES: DiscoveryTarget[] = [
     zSource: "Euclid DR1 NISP (qso, prob 1.000), DESI DR1 0.14197 (zwarn 0), SIMBAD 0.1391",
     category: "CL-AGN",
     literatureStatus: "Known ROSAT X-ray AGN (SIMBAD Sy1; Veron-Cetty 2006/2010; no changing-look classification found in SIMBAD bibliography, arXiv, or the ZTF CL-AGN papers checked)",
-    ztfAmpG: "1.11 mag (18.09 -> 19.20 -> 18.81)",
+    ztfAmpG: "Turn-off 1.11 mag (18.09->19.20); ALeRCE re-brightening 2024.5->2026.0: g -0.42m, r -0.30m (to 18.61/18.24)",
     ztfColorSlope: "dg/dr = 1.42, r_bwb = +0.919, alpha = -0.08",
     neowiseAmp: "dW1 = 1.04m (108s), dW2 = 1.03m (64s)",
-    spxDiffD4: "Split-epoch coadd (step3, unmatched geometry): -0.208 +/- 0.019 mag (-10.92 sigma), not reproduced. Roll-locked pairs (24 matched, 9 covering, QA-kept): +187 +/- 42 uJy, SNR +4.46, all 9 differences positive; 2026 flux rises from ~650 to ~900 uJy while 2025 stays ~520-650 uJy",
-    spxDiffD6: "-0.066 +/- 0.068 mag (-0.96 sigma); hotter inner rim leads",
+    spxDiffD4: "Split-epoch coadd -10.92s WITHDRAWN. Roll-locked D4 (step9t, 4 indep pairs): +2.74s, dm -0.136. Multi-det Z_coh (D1-D4) = +8.05, SW+LW agree, 0 stars at this level",
+    spxDiffD6: "Roll-locked D6 (MAD<=0.12): +3.32s, dm -0.371, 0/1121 stars at this level; D5 +3.71s (8 stars, supportive only)",
     starRms: "0.0102 mag (5-star drift -0.0066m)",
-    iccfW1Rest: "106 (-44/+35) d rest, cubic-detrended FR/RSS (R = 0.089 pc); deg-2/4 detrend give 101/97 d. Undetrended 126 d was trend-driven. Lyu+19 prediction 148 d; self-consistency (step 16): lag implies AGN = 49% of high-state 5100 A light, allowed range >= 45% (consistent, 53% of MC draws).",
+    iccfW1Rest: "105.6 (-44/+35) d rest. DESI DR1 virial M_BH (GH05 from broad Ha): log M_BH=7.34, log L5100=43.47 -> Lyu+19 tau_W1 = 107.6 d (matches). Earlier total-light Lyu+19 148 d over-predicted because it ignored the variable fraction.",
     iccfW2Rest: "136 (-64/+52) d rest, detrended (FAP ~ 0); consistent with W1, R = 0.114 pc.",
     iccfRmax: "0.76 detrended W1 (FAP ~ 0, 1,000 circular shifts); 0.70 detrended W2",
     euclidMorph: "Compact QSO host, a = 0.77\", e = 0.117, spe_class = qso",
     euclidGH: "+0.345 AB (unobscured)",
-    tDustVar: "1,301 K (NEOWISE) | 2026-2025 D4 +193 uJy (+10.5s)",
-    timescales: "log M_BH ~ 7.4, t_th = 0.08 yr, t_front = 1.6 yr, t_visc = 32 yr",
+    tDustVar: "1,301 K (NEOWISE) | roll-locked D1-D6 brightening (paper candidate; see PAPER_ASSESSMENT)",
+    timescales: "DESI log M_BH = 7.34, Edd ~ 0.10, t_th = 0.08 yr, t_front = 1.6 yr, t_visc = 32 yr",
     summary:
-      "Changing-look AGN turn-off (2018-2024: -1.11 mag ZTF g, -1.04 mag W1, downward Stern crossing), followed by a possible re-ignition: ZTF g brightened -0.34 mag from 2024.94. The -10.92 sigma SPHEREx D4 surge in the original analysis comes from a split-epoch coadd (all 2025 exposures vs all 2026 exposures, no roll or LVF matching), so its calibration is not the roll-locked calibration. With 24 matched annual pairs, the target is covered by 9 (QA-kept). Its difference is +187 +/- 42 uJy (SNR +4.46), positive in all 9. Its 2026 flux climbs from about 650 uJy in May to about 900 uJy by October, while 2025 stays about 520-650 uJy. Ranked against the 3,760 catalog galaxies on the same pairs, it is among the top handful, but the population tail already contains galaxies at similar significance (see caveat 11). This is a lead, not a confirmed re-ignition.",
-    tone: "warning",
+      "PAPER-WORTHY CASE STUDY of a known Sy1 (not a new discovery). Turn-off 2018-2024 (-1.11 mag ZTF g, -1.04 mag W1), then 2025-2026 re-brightening: ALeRCE ZTF g/r brighten by 0.42/0.30 mag from 2024.5 to 2026.0, and SPHEREx roll-locked independent-date pairs brighten coherently from D1 (0.9 um, +2.5s) through D6 (4.7 um, +3.3s). Multi-detector Z_coh = +8.05 (D1-D4 strict QA), SW and LW focal planes agree, 0 calibrator stars at this level. DESI DR1 broad-Ha virial mass gives Lyu+2019 tau_W1 = 107.6 d, matching the measured cubic-detrended lag 105.6 d. Caveats: D3 has only 2 pairs; D5 needs a looser QA cut and has 8 stars at its SNR; aperture ratios are mixed (0.3-1.6) and need a host/PSF discussion; no 2026 spectrum yet. See PAPER_ASSESSMENT_2026-11-29.md.",
+    tone: "success",
   },
   {
     id: "ndf_j175824",
@@ -328,9 +328,9 @@ export default function SpherexPostNeowiseStudyCanvas() {
       {/* Headline Metrics */}
       <Grid columns={4} gap={16}>
         <Stat label="Blind RLD-LVF (+365d) Galaxies" value="6,251" tone="info" />
-        <Stat label="RX J1747 D4 split-epoch coadd (not reproduced in roll-locked pairs: +2.97 sigma)" value="-10.92 sigma" tone="warning" />
-        <Stat label="RX J17584 detrended W1 lag, rest (Lyu+19 total-light 285 d)" value="144 d (-38/+37)" tone="warning" />
-        <Stat label="Blind candidate 2MASS J175556: top of 24-pair population, aperture-stable, above 24-pair null max (4.3 sigma)" value="8.6 sigma (10 pairs)" tone="warning" />
+        <Stat label="RX J1747 multi-det Z_coh (D1-D4 roll-locked, SW+LW agree, 0 stars)" value="+8.05" tone="success" />
+        <Stat label="RX J1747 lag vs DESI-calibrated Lyu+19 prediction (105.6 vs 107.6 d)" value="match" tone="success" />
+        <Stat label="2MASS J175556 still a lead only (unpaired -9.98s not a detection; multi-det rank 14)" value="Z_coh +5.4" tone="warning" />
       </Grid>
 
       <Callout tone="info" title="Validation Architecture">
@@ -545,6 +545,8 @@ export default function SpherexPostNeowiseStudyCanvas() {
             (10) REPLICA FIX. The earlier null (step9i) and year-scale control (step9j, step9k) applied an extra flux cut (f_mean above 200 uJy) that the real search does not use. They now use the real criteria. The galaxy count reproduces the real run exactly (7). The null with the fixed criteria still gives 12 hits. The superseded null file is kept as step9i_null_test_fmean200cut_SUPERSEDED.json.
             (11) 24-PAIR CHECK (step9n, step9o). Matched annual pairs (dt 365 +/- 15 d, du/dv at most 0.05, dlambda at most 0.02 um, one use per exposure) give 24 pairs, 18 QA-kept. The full blind run on these pairs gives 5 galaxy hits (+2/-3), against 0 expected from the star rate (0 of 1,166 stars). Source by source: the blind +12 sigma candidate J180306.31+674930.6 falls to +0.35 sigma over 9 pairs (two pairs near -500 uJy) and is withdrawn. RX J17584+6531 is -2.97 sigma over 14 pairs, not significant. RX J1747.4+6626 is +4.46 sigma over 9 pairs, and the population already contains galaxies at similar significance: a lead. 2MASS J175556 is +8.6 sigma over 10 pairs, the single most significant galaxy: the strongest candidate, still unconfirmed. Caveats: the pairs repeat 2025 epochs, so they are not independent, and the population tail is heavy (caveat 8).
             (12) 24-PAIR NULL AND APERTURE TEST (step9q, step9p). The geometry-matched null on 24 pairs (0.05-2 d, 18 QA-kept) gives 2 galaxy hits (both positive, SNR 4.25 and 4.05) out of 3,760, and 0 star hits out of 1,166. The real 24-pair run gives 5 galaxy hits, of which 3 have |SNR| of 5 or more, against 0 at that level in the null. The null is strongly pair-set dependent: the earlier 6-pair null gave 12 hits, so the null rate is uncertain. APERTURE (3x3 vs 5x5, same 24 pairs): 2MASS J175556 has a median df(5x5)/df(3x3) of 1.20 (spread 0.34), consistent with a point-like nuclear change, and its signal is positive in both apertures. The population hits J175504.85 (sign flips between apertures, ratio -0.45) and J175451.48 (ratio -0.22) are not aperture-stable, so they look systematic. RX J1747 has ratio 0.88. The SNR values in this test use inverse-variance errors only (no scatter term, no 1.5% floor), so they are inflated and must not be compared with the pipeline SNRs. The 5x5 aperture needs more clean pixels, so J175556 covers 7 pairs here instead of 10. Verdict: J175556 is the only population hit that is both above the null tail and aperture-stable. It remains a candidate pending an independent (optical or additional-epoch) check.
+            (13) POPULATION EPOCH-SERIES TEST (step9s). The same 2026-minus-2025 epoch statistic used for J175556 was applied to all 3,780 NDF galaxies and 1,166 calibrator stars on 56 unpaired D4 exposures. After local same-exposure calibration and outlier clipping, stars show a larger real-versus-null excess (2.4x at |z| of 3) than galaxies (1.9x). The year-scale tail is therefore systematic. J175556 calibrated z = +6.5 (rank 19) is not distinguishable from that background. The unpaired -9.98 sigma D4 figure is not a detection significance. Unpaired exposures also show ~0.16 mag star scatter, versus ~0.03 mag for roll-matched pairs.
+            (14) 6-DETECTOR ROLL-LOCKED SEARCH (step9t) AND PAPER VERDICT. Independent-date +365.25d pairs on D1-D6 (10 per detector, 12-day spacing). Strict QA (star MAD at most 0.06) keeps D1-D4 with 0 star hits on every detector. Multi-detector SW+LW coherent hits: 1 galaxy / 0 stars. That galaxy (J175104.89+672910.4) is a DESI GALAXY at z = 0.060 with W1-W2 = 0.159 (not an AGN). RX J1747.4+6626: multi-det Z_coh = +8.05 (D1-D4), SW+LW agree, 0 stars; ALeRCE ZTF g/r re-brighten 0.42/0.30 mag from 2024.5 to 2026.0; DESI DR1 virial M_BH gives Lyu+2019 tau_W1 = 107.6 d matching the measured 105.6 d. This is the paper-worthy case study (known Sy1, not a new discovery). Caveats: D3 has only 2 pairs; D5 needs MAD at most 0.12 and has 8 stars at its SNR; aperture ratios are mixed (0.3-1.6). See PAPER_ASSESSMENT_2026-11-29.md. Fink conesearch returned empty for all three named targets.
           </Callout>
         </Stack>
       </Grid>
