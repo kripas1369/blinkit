@@ -85,8 +85,9 @@ Z_coh (D1–D4) = +8.05, all positive. Paper should quote D1/D2/D4 + D6; caveat 
 
 Remaining for a submission-ready draft: expand Discussion timescales (t_th / t_front numbers), polish prose, add references, retry SIMBAD.
 
-### B3. Optional upgrade (does not block submission)
-- Request a **2026 optical spectrum** (NOT / Palomar / Keck) for a spectroscopic CL confirmation.
+### B3. Optional upgrade — NOTE WRITTEN 30 Nov (does not block submission)
+
+**File:** `B3_SPECTRUM_REQUEST_NOTE.md` — request text + facilities for a 2026 spectrum (DESI is 2021 only). Submission can proceed without it.
 
 ---
 
