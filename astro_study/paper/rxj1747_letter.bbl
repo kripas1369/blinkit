@@ -1,0 +1,99 @@
+\begin{thebibliography}{}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\providecommand{\url}[1]{\href{#1}{#1}}
+\providecommand{\dodoi}[1]{doi:~\href{http://doi.org/#1}{\nolinkurl{#1}}}
+\providecommand{\doeprint}[1]{\href{http://ascl.net/#1}{\nolinkurl{http://ascl.net/#1}}}
+\providecommand{\doarXiv}[1]{\href{https://arxiv.org/abs/#1}{\nolinkurl{https://arxiv.org/abs/#1}}}
+
+% type= article
+\bibitem[{E.~C. {Bellm} {et~al.}(2019){Bellm} {et~al.}}]{Bellm2019}
+{Bellm}, E.~C., {et~al.} 2019, \bibinfo{title}{{The Zwicky Transient Facility:
+  System Overview, Performance, and First Results},} \pasp, 131, 018002,
+  \dodoi{10.1088/1538-3873/aaecbe}
+
+% type= inproceedings
+\bibitem[{B.~P. {Crill} {et~al.}(2020){Crill} {et~al.}}]{Crill2020}
+{Crill}, B.~P., {et~al.} 2020, \bibinfo{title}{{SPHEREx: NASA's near-infrared
+  spectrophotometric all-sky survey},} in Society of Photo-Optical
+  Instrumentation Engineers (SPIE) Conference Series, Vol. 11443, Space
+  Telescopes and Instrumentation 2020: Optical, Infrared, and Millimeter Wave,
+  114430I, \dodoi{10.1117/12.2567224}
+
+% type= article
+\bibitem[{ {DESI Collaboration}(2025){DESI Collaboration}}]{DESIDR1}
+{DESI Collaboration}. 2025, \bibinfo{title}{{Data Release 1 of the Dark Energy
+  Spectroscopic Instrument},} \aj
+
+% type= article
+\bibitem[{F. {F{\"o}rster} {et~al.}(2021){F{\"o}rster} {et~al.}}]{Forster2021}
+{F{\"o}rster}, F., {et~al.} 2021, \bibinfo{title}{{The Automatic Learning for
+  the Rapid Classification of Events (ALeRCE) Alert Broker},} \aj, 161, 242,
+  \dodoi{10.3847/1538-3881/abe9bc}
+
+% type= article
+\bibitem[{I.~M. {Gioia} {et~al.}(2003){Gioia}, {Henry}, {Mullis},
+  {et~al.}}]{Gioia2003}
+{Gioia}, I.~M., {Henry}, J.~P., {Mullis}, C.~R., {et~al.} 2003,
+  \bibinfo{title}{{The ROSAT North Ecliptic Pole Survey: The X-Ray Catalog},}
+  \apjs, 149, 29, \dodoi{10.1086/378305}
+
+% type= article
+\bibitem[{J.~E. {Greene} \& L.~C. {Ho}(2005){Greene} \& {Ho}}]{GreeneHo2005}
+{Greene}, J.~E., \& {Ho}, L.~C. 2005, \bibinfo{title}{{Estimating Black Hole
+  Masses in Active Galactic Nuclei Using the Broad Lines},} \apj, 630, 122,
+  \dodoi{10.1086/431897}
+
+% type= article
+\bibitem[{J.~P. {Henry} {et~al.}(2006){Henry} {et~al.}}]{Henry2006}
+{Henry}, J.~P., {et~al.} 2006, \bibinfo{title}{{The ROSAT North Ecliptic Pole
+  Survey: Optical Identifications},} \apjs, 162, 304, \dodoi{10.1086/498749}
+
+% type= article
+\bibitem[{J. {Lyu} {et~al.}(2019){Lyu}, {Rieke}, \& {Smith}}]{Lyu2019}
+{Lyu}, J., {Rieke}, G.~H., \& {Smith}, P.~S. 2019,
+  \bibinfo{title}{{Mid-infrared Variability of Nearby Galaxies},} \apj, 886,
+  33, \dodoi{10.3847/1538-4357/ab498b}
+
+% type= article
+\bibitem[{A. {Mainzer} {et~al.}(2014){Mainzer} {et~al.}}]{Mainzer2014}
+{Mainzer}, A., {et~al.} 2014, \bibinfo{title}{{Initial Performance of the
+  NEOWISE Reactivation Mission},} \apj, 792, 30,
+  \dodoi{10.1088/0004-637X/792/1/30}
+
+% type= article
+\bibitem[{C.~R. {Mullis} {et~al.}(2004){Mullis} {et~al.}}]{Mullis2004}
+{Mullis}, C.~R., {et~al.} 2004, \bibinfo{title}{{The Northern ROSAT All-Sky
+  (NORAS) Galaxy Cluster Survey. I. X-Ray Properties of Clusters Detected as
+  Extended X-Ray Sources},} \apj, 617, 192
+
+% type= article
+\bibitem[{B.~M. {Peterson} {et~al.}(1998){Peterson}, {Wanders}, {Horne},
+  {Collier}, {Alexander}, {Kaspi}, \& {Maoz}}]{Peterson1998}
+{Peterson}, B.~M., {Wanders}, I., {Horne}, K., {et~al.} 1998,
+  \bibinfo{title}{{On Uncertainties in Cross-Correlation Lags and the Reality
+  of Wavelength-dependent Continuum Lags in Active Galactic Nuclei},} \pasp,
+  110, 660, \dodoi{10.1086/316177}
+
+% type= article
+\bibitem[{J. {Souchay} {et~al.}(2009){Souchay} {et~al.}}]{Souchay2009}
+{Souchay}, J., {et~al.} 2009, \bibinfo{title}{{The large quasar astrometric
+  catalogue (LQAC)},} \aap, 494, 799
+
+% type= article
+\bibitem[{J. {Souchay} {et~al.}(2012){Souchay} {et~al.}}]{Souchay2012}
+{Souchay}, J., {et~al.} 2012, \bibinfo{title}{{The second release of the Large
+  Quasar Astrometric Catalogue (LQAC-2)},} \aap, 537, A99
+
+% type= article
+\bibitem[{J. {Souchay} {et~al.}(2015){Souchay} {et~al.}}]{Souchay2015}
+{Souchay}, J., {et~al.} 2015, \bibinfo{title}{{The third release of the Large
+  Quasar Astrometric Catalogue (LQAC-3)},} \aap, 583, A75
+
+% type= article
+\bibitem[{M.-P. {V{\'e}ron-Cetty} \& P. {V{\'e}ron}(2010){V{\'e}ron-Cetty} \&
+  {V{\'e}ron}}]{VeronCetty2010}
+{V{\'e}ron-Cetty}, M.-P., \& {V{\'e}ron}, P. 2010, \bibinfo{title}{{A catalogue
+  of quasars and active nuclei: 13th edition},} \aap, 518, A10,
+  \dodoi{10.1051/0004-6361/201014188}
+
+\end{thebibliography}

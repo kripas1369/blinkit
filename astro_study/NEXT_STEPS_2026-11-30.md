@@ -115,11 +115,17 @@ Roll-locked vs unpaired systematics (0.03 vs 0.16 mag), multi-det false-positive
 | A3 optical–D1 overlay | **Done** |
 | A4 literature | **Done** (arXiv clean; SIMBAD still down) |
 
+## Phase B polish — DONE 30 Nov
+
+- Submission-candidate AASTeX Letter: `paper/rxj1747_letter.tex` + `paper/rxj1747_letter.bib`
+- Markdown twin updated: `PAPER1_DRAFT_RXJ1747.md`
+- B3 spectrum request note already written
+
 ## Suggested order for the next working session
 
-1. Polish `PAPER1_DRAFT_RXJ1747.md` prose toward submission (Discussion + refs now filled; NED catalog refs added).
-2. Retry SIMBAD when CDS is back (NED already recovered 8 catalog refs; none are lag/CL papers).
-3. Optional B3: request 2026 spectrum.
-4. Optional: journal-style figure polish / LaTeX conversion.
+1. Fill real author list / affiliations; compile on Overleaf or local AASTeX.
+2. Retry SIMBAD when CDS is back.
+3. Optionally send B3 spectrum request.
+4. Final figure polish if a journal requests changes.
 
-**Immediate next action:** prose polish / LaTeX, or B3 spectrum request text.
+**Immediate next action:** author metadata + Overleaf compile / coauthor review.

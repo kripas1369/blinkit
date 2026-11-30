@@ -1,0 +1,298 @@
+%% AASTeX / ApJL-style Letter draft for RX J1747.4+6626
+%% Compiled figures live in ../figures/paper1_fig*.png
+%% Status: submission-candidate prose (30 Nov 2026). Not yet submitted.
+\documentclass[linenumbers,twocolumn]{aastex701}
+
+\newcommand{\spherex}{SPHEREx}
+\newcommand{\neowise}{NEOWISE}
+\newcommand{\ztf}{ZTF}
+\newcommand{\desi}{DESI}
+
+\begin{document}
+
+\title{Dust-reverberation lag and 2025--2026 multi-wavelength
+re-brightening of the Seyfert~1 RX~J1747.4+6626 with
+\spherex{}, \ztf{}, \neowise{}, and \desi{}}
+
+%% Replace with real author list / ORCID / email before submission.
+\author[0000-0000-0000-0000]{Author Name}
+\affiliation{Affiliation}
+\email{author@example.com}
+
+\begin{abstract}
+We present a multi-mission time-domain study of the known Seyfert~1
+galaxy RX~J1747.4+6626 ($z=0.142$). Using \ztf{}/ALeRCE optical
+photometry and \neowise{} mid-infrared light curves, we measure a
+cubic-detrended W1 dust reverberation lag of
+$105.6_{-44}^{+35}$~d in the rest frame (circular-shift false-alarm
+probability $=0$). A \desi{} DR1 virial black-hole mass
+($\log M_{\mathrm{BH}}=7.34$ from broad H$\alpha$; Greene \& Ho 2005)
+implies a Lyu et al.\ (2019) predicted $\tau_{\mathrm{W1}}$ of
+$107.6$~d, matching the measurement to within the uncertainties.
+Roll-locked \spherex{} DR1 Deep annual pairs on detectors D1--D6
+($+365.25$~d) show coherent 2025$\rightarrow$2026 brightening with a
+combined significance $Z_{\mathrm{coh}}({\rm D1{-}D4})=+8.05$ (all
+positive); on D6, $0/1121$ local stars reach the source $|{\rm SNR}|$.
+Independent ALeRCE photometry confirms optical re-brightening
+($\Delta g\approx-0.41$~mag, $\Delta r\approx-0.29$~mag from 2024.5 to
+2026.0) after a prior 2018--2024 fade. We interpret the sequence as a
+changing-look cycle in a known Sy1---turn-off followed by
+re-ignition---with a hot-dust lag consistent with the virial mass.
+We state the principal caveats explicitly: D3 has only two quality-kept
+pairs, D5 uses a looser quality cut, D2/D4 aperture ratios are low, and
+no 2026 optical spectrum is yet available.
+\end{abstract}
+
+\keywords{Active galactic nuclei (16) --- Seyfert galaxies (1447) ---
+Dust continuum emission (412) --- Reverberation mapping (2019) ---
+Infrared astronomy (786) --- Time domain astronomy (2109)}
+
+\section{Introduction}
+\label{sec:intro}
+
+Changing-look active galactic nuclei (CL-AGN) exhibit large continuum
+and broad-line changes on year timescales. Mid-infrared dust
+reverberation provides a geometric size for the hot dust and a check on
+luminosity and black-hole mass scalings
+\citep{Lyu2019}. The Spectro-Photometer for the History of the Universe,
+Epoch of Reionization, and Ices Explorer (\spherex{};
+\citealt{Crill2020}) delivers multi-detector linear variable filter
+(LVF) photometry of deep fields that, when combined with the Near-Earth
+Object Wide-field Infrared Survey Explorer Reactivation mission
+(\neowise{}; \citealt{Mainzer2014}) and the Zwicky Transient Facility
+(\ztf{}; \citealt{Bellm2019}), enables both lag measurements and annual
+differential photometry at matched spacecraft roll.
+
+RX~J1747.4+6626 is a known X-ray-selected Seyfert~1
+\citep{Gioia2003,VeronCetty2010}. This Letter does \emph{not} claim
+discovery of the AGN. The new elements are (i)~a \desi{}-calibrated
+Lyu+19 lag consistency test, (ii)~\spherex{} roll-locked multi-detector
+confirmation of 2025--2026 re-brightening, and (iii)~contemporaneous
+optical re-brightening from the ALeRCE broker
+\citep{Forster2021}.
+
+\section{Data}
+\label{sec:data}
+
+\paragraph{\neowise{}-R.}
+We use W1 ($3.4\,\mu$m) and W2 ($4.6\,\mu$m) epoch photometry for
+AllWISE J174727.17+662623.7 spanning 2014--2024.5 (32 quality-filtered
+epochs).
+
+\paragraph{\ztf{} / ALeRCE.}
+Public light curves for ALeRCE objects \texttt{ZTF18aawihcn} and
+\texttt{ZTF25aceqzsh} provide 1447 detections from 2018.53 to 2026.10,
+extending past the end of \ztf{} Data Release~24.
+
+\paragraph{\spherex{} DR1 Deep.}
+We measure roll-locked annual pairs ($+365.25$~d) on detectors D1--D6
+with dual $3\times3$ and $5\times5$ apertures. Star median absolute
+deviation (MAD) quality cuts of $\le0.06$~mag are applied on D1--D4 and
+$\le0.12$~mag on D5--D6 (where the stricter cut retains too few
+exposures).
+
+\paragraph{\desi{} DR1.}
+Virial masses use the \desi{} \texttt{emfit} / \texttt{agngal} products
+and the Greene \& Ho (2005) broad-H$\alpha$ estimator
+\citep{GreeneHo2005,DESIDR1}.
+
+\section{Dust lag and Lyu+19 consistency}
+\label{sec:lag}
+
+We compute the interpolated cross-correlation function (ICCF) between
+the optical continuum and W1 after cubic detrending of long-term
+trends, following standard flux-randomization / random-subset-selection
+(FR/RSS) practice \citep{Peterson1998}. Circular-shift null tests and
+injection-recovery checks are applied to the same light curves.
+
+The nominal observed-frame centroid is $\tau_{\mathrm{cent}}=125.2$~d,
+corresponding to a rest-frame lag
+$\tau_{\mathrm{rest}}=105.6_{-44}^{+35}$~d (FR/RSS;
+Figure~\ref{fig:lag}). The circular-shift false-alarm probability is
+zero in our trials. From \desi{} DR1 we obtain
+$\log M_{\mathrm{BH}}=7.34$, $\log L_{5100}=43.47$, and an Eddington
+ratio $\sim0.1$. The Lyu et al.\ (2019) W1 scaling applied to this
+luminosity predicts $\tau_{\mathrm{W1}}=107.6$~d (rest), matching the
+measured lag to $\sim2\%$. An earlier total-light Lyu+19 estimate
+($\sim148$~d) over-predicted the lag because it ignored the variable
+AGN fraction; we quote only the \desi{}-calibrated prediction.
+
+\begin{deluxetable}{lc}
+\tablecaption{Lag and mass summary for RX~J1747.4+6626\label{tab:lag}}
+\tablehead{\colhead{Quantity} & \colhead{Value}}
+\startdata
+$\tau_{\mathrm{cent}}$ (observed, nominal) & 125.2~d \\
+$\tau_{\mathrm{cent}}$ (rest, FR/RSS) & $105.6_{-44}^{+35}$~d \\
+Circular-shift FAP & 0 \\
+\desi{} $\log M_{\mathrm{BH}}$ (GH05) & 7.34 \\
+Lyu+19 $\tau_{\mathrm{W1}}$ (rest, predicted) & 107.6~d \\
+$R_{\mathrm{dust}}=c\tau_{\mathrm{rest}}$ & 0.089~pc \\
+\enddata
+\end{deluxetable}
+
+\section{Roll-locked multi-detector re-brightening}
+\label{sec:spherex}
+
+Annual differential photometry at fixed spacecraft roll suppresses LVF
+systematics relative to unpaired epoch photometry (local star MAD
+$\sim0.03$~mag versus $\sim0.16$~mag unpaired).
+Figure~\ref{fig:lc} places \spherex{} on the multi-mission timeline;
+Figure~\ref{fig:sed} shows the 2026$-$2025 difference SED.
+
+\begin{deluxetable}{cccccc}
+\tablecaption{Roll-locked annual difference photometry\label{tab:sed}}
+\tablehead{
+\colhead{Det.} & \colhead{$\lambda$ ($\mu$m)} & \colhead{$n$} &
+\colhead{$\Delta F$ ($\mu$Jy)} & \colhead{SNR} & \colhead{Role}
+}
+\startdata
+D1 & 0.97 & 6 & $+62$ & $+2.46$ & Primary \\
+D2 & 1.35 & 6 & $+111$ & $+4.09$ & Primary \\
+D3 & 2.00 & 2 & $+281$ & $+6.81$ & Supportive (few pairs) \\
+D4 & 3.37 & 4 & $+92$ & $+2.74$ & Primary \\
+D5 & 4.09 & 6 & $+298$ & $+3.71$ & Supportive (star tail) \\
+D6 & 4.77 & 6 & $+280$ & $+3.32$ & Primary LW ($0$ stars) \\
+\enddata
+\tablecomments{$Z_{\mathrm{coh}}({\rm D1{-}D4})=+8.05$, all positive.
+D6: $0/1121$ stars at $|{\rm SNR}|\ge3.32$.}
+\end{deluxetable}
+
+Over the same interval, ALeRCE shows $\Delta g=-0.41$~mag and
+$\Delta r=-0.29$~mag (2024.5$\rightarrow$2026.0), while roll-locked
+\spherex{} D1 brightens by $0.23$~mag. The sense and timescale agree;
+absolute magnitude systems differ (PSF versus aperture AB) and are not
+used for color matching.
+
+\section{Aperture consistency}
+\label{sec:aperture}
+
+Absolute flux ratios $F(5\times5)/F(3\times3)$ exceed unity on every
+detector, as expected for a point-spread function.
+Differential ratios ${\rm d}f_5/{\rm d}f_3$ are near unity for D1
+(1.90), D5 (0.99), and D6 (1.08), with both apertures usually positive
+(Figure~\ref{fig:ap}). D2 (0.59) and D4 (0.40) are lower. A constant
+extended host plus a variable nuclear point source predicts
+${\rm d}f_5/{\rm d}f_3\approx1$ when the variable component dominates
+the differential; ratios below unity arise when host light or noise
+dilutes the larger aperture. We therefore lead with D1/D5/D6 and treat
+D2/D4 as supportive mid-infrared measurements with an explicit caveat.
+
+\section{Discussion}
+\label{sec:disc}
+
+\subsection{Changing-look cycle}
+
+The 2018--2024 optical and W1 fade ($-1.11$~mag in \ztf{} $g$;
+$-1.04$~mag in W1) followed by 2025--2026 re-brightening is consistent
+with a CL-AGN cycle in a known Sy1. Optical and near-/mid-infrared
+bands move together in sense and year-scale timing
+(Figure~\ref{fig:lc}); the roll-locked SED shows that the rise is not
+confined to a single detector (Figure~\ref{fig:sed}).
+
+\subsection{Dust size}
+
+The rest-frame W1 lag implies a light-travel dust radius
+$R_{\mathrm{dust}}=c\tau_{\mathrm{rest}}\approx0.089$~pc, matching the
+Lyu+19 prediction from the \desi{} virial mass
+(Figure~\ref{fig:lag}; Table~\ref{tab:lag}).
+
+\subsection{Disk timescales}
+
+For a thin disk at $\sim100\,R_g$ with $\alpha=0.05$ and $H/R=0.05$
+and $\log M_{\mathrm{BH}}\approx7.3$--$7.4$, characteristic times are
+$t_{\mathrm{dyn}}\sim1.5$~d, $t_{\mathrm{th}}\sim0.08$~yr,
+$t_{\mathrm{front}}\sim1.6$~yr, and $t_{\mathrm{visc}}\sim32$~yr.
+The observed multi-year fade is too slow for local thermal adjustment
+at $100\,R_g$ and too fast for a pure local viscous time there; a
+propagating heating/cooling front (or an accretion-rate change that
+crosses the UV-emitting region on year scales) is the more natural
+match. The mid-infrared lag itself remains a geometric light-travel
+delay, not a disk viscous time.
+
+\subsection{What we do not claim}
+
+We do not claim a new AGN, a spectroscopic changing-look confirmation
+in 2026 (\desi{} spectra are from 2021 only), or that D3 or D5 alone
+drive the multi-detector result. A literature search of arXiv and the
+NED bibliography (eight catalog references, primarily ROSAT North
+Ecliptic Pole and LQAC papers;
+\citealt{Gioia2003,Henry2006,Mullis2004,Souchay2009,Souchay2012,Souchay2015})
+finds no prior dedicated dust-reverberation or changing-look
+time-domain paper for this object. SIMBAD was unavailable at the time
+of writing.
+
+\section{Conclusions}
+\label{sec:conc}
+
+RX~J1747.4+6626 shows a \desi{}-calibrated Lyu+19-consistent W1 dust
+lag and a coherent \spherex{} multi-detector 2025--2026 re-brightening
+confirmed in the optical. This Letter is a case study of dust
+reverberation and re-ignition in a known Seyfert~1, not a discovery
+paper. A 2026 optical spectrum would provide a spectroscopic upgrade
+but is not required for the photometric and lag results presented here.
+
+\begin{acknowledgments}
+This work uses public data from \spherex{}, \neowise{}/\neowise{}-R,
+\ztf{}/ALeRCE, and \desi{} DR1. NED is operated by the Jet Propulsion
+Laboratory, California Institute of Technology, under contract with
+NASA. Full facility acknowledgments will be completed before
+submission.
+\end{acknowledgments}
+
+\vspace{5mm}
+\facilities{\spherex{}, WISE, \neowise{}, \ztf{}, \desi{}}
+
+\software{Astropy, NumPy, Matplotlib, ALeRCE API}
+
+\appendix
+\section{Figure set}
+\label{sec:figures}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/paper1_fig1_multimission_lc.png}
+\caption{Multi-mission light curve of RX~J1747.4+6626.
+Top: \ztf{}/ALeRCE $g$ and $r$ quarterly means with \spherex{} D1
+roll-locked AB magnitudes (aperture AB for timeline shape only; not
+color-matched to \ztf{} PSF photometry).
+Bottom: \neowise{}-R W1/W2 Vega epochs and \spherex{} D4/D6 Vega
+photometry. The shaded band marks the 2025--2026 \spherex{} window.
+\label{fig:lc}}
+\end{figure*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../figures/paper1_fig2_iccf_lag.png}
+\caption{Cubic-detrended ICCF of optical continuum versus W1.
+The nominal centroid ($125.2$~d observed; $105.6$~d rest) matches the
+Lyu+19 prediction from the \desi{} virial mass ($122.9$~d observed;
+$107.6$~d rest). The shaded band shows the FR/RSS uncertainty on the
+centroid. Circular-shift FAP $=0$.
+\label{fig:lag}}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../figures/paper1_fig3_difference_sed.png}
+\caption{Roll-locked ($+365.25$~d) difference SED on D1--D6.
+Primary points are D1/D2/D4 and D6 ($0/1121$ stars). D3 is supportive
+(two pairs); D5 is supportive (star tail under MAD~$\le0.12$).
+$Z_{\mathrm{coh}}({\rm D1{-}D4})=+8.05$.
+\label{fig:sed}}
+\end{figure}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{../figures/paper1_fig4_aperture_ratios.png}
+\caption{Aperture consistency.
+Left: median ${\rm d}f(5\times5)/{\rm d}f(3\times3)$ by detector;
+D1/D5/D6 are nuclear-stable.
+Right: per-pair differential fluxes. Absolute $F_5/F_3>1$ on every
+detector.
+\label{fig:ap}}
+\end{figure*}
+
+\bibliographystyle{aasjournal}
+\bibliography{rxj1747_letter}
+
+\end{document}

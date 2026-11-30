@@ -50,11 +50,14 @@ Coherent 6-detector Z_coh (D1–D4 strict QA) = **+8.05**, rank 6 of 3,780 galax
 6. **No new broad-line spectrum at the 2026 epoch.** DESI spectra are from 2021 (MJD ~59311–59343). A 2026 spectrum would upgrade the paper from “re-brightening” to “changing-look confirmation.”
 
 ### What still needs doing before submission
-- [ ] Recompute the difference SED with a consistent MAD cut and report star percentiles per detector.
-- [ ] Host-subtracted aperture test (or PSF photometry) to settle the df5/df3 ratios.
-- [ ] Compare the 2026 ZTF brightening amplitude with the SPHEREx D1 amplitude on a common AB/Vega system.
-- [ ] Literature search specifically for prior dust-lag papers on RX J1747 (SIMBAD bibliography still blocked as of this session).
-- [x] Draft figures (B1, 30 Nov): `figures/paper1_fig1_multimission_lc.png`, `fig2_iccf_lag.png`, `fig3_difference_sed.png`, `fig4_aperture_ratios.png` (+ captions JSON).
+- [x] Difference SED with star percentiles (step9v).
+- [x] Aperture test + host/noise note (step9u; lead D1/D5/D6).
+- [x] ZTF vs SPHEREx D1 amplitude comparison (step9w; systems differ — stated in caption).
+- [x] Literature search: arXiv clear; NED 8 catalog refs, no prior lag/CL paper; SIMBAD still down.
+- [x] Draft figures (B1, 30 Nov).
+- [x] Submission-candidate LaTeX Letter (`paper/rxj1747_letter.tex`, 30 Nov).
+- [ ] Author list / affiliations; Overleaf compile; coauthor review.
+- [ ] Optional: 2026 spectrum (B3).
 
 ### Estimated paper type
 ApJL / MNRAS Letter / RNAAS (if shortened) / PASP technical+science note. Roughly 4–6 pages.
