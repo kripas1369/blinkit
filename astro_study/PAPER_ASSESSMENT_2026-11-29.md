@@ -45,7 +45,7 @@ Coherent 6-detector Z_coh (D1–D4 strict QA) = **+8.05**, rank 6 of 3,780 galax
 1. **RX J1747 is a known Sy1** (ROSAT, Veron-Cetty). The novelty is the lag–mass consistency and the 2025–2026 re-brightening, not the AGN itself.
 2. **D3 has only 2 independent pairs** under the 12-day spacing rule. Do not quote D3 as a single-detector detection.
 3. **D5 QA** required a looser star-MAD cut (0.12 mag vs 0.06). Eight stars reach \|SNR\| ≥ 3.71 on D5; D5 is supportive, not decisive. D6 with the same cut has 0 stars at the RX J1747 level.
-4. **Aperture ratios are mixed** (0.3–1.6). A clean point-source nuclear change should give ~1. The D2/D4 ratios < 0.5 need an explicit host/PSF discussion before submission.
+4. **Aperture ratios are mixed** (0.3–1.6), but the 30 Nov per-pair check (`step9u`) softens this: D1 (1.90), D5 (0.99), and D6 (1.08) are nuclear-stable with both apertures positive in nearly every pair. D2 (0.59) and D4 (0.40) are lower; lead the paper with D1/D5/D6 and caveat D2/D4. Absolute F5/F3 > 1 on every detector (PSF photometry is not broken).
 5. **The earlier −10.9σ split-epoch coadd is withdrawn** (not roll-locked). Only the roll-locked numbers go in the paper.
 6. **No new broad-line spectrum at the 2026 epoch.** DESI spectra are from 2021 (MJD ~59311–59343). A 2026 spectrum would upgrade the paper from “re-brightening” to “changing-look confirmation.”
 
